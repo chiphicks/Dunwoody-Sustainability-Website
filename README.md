@@ -21,6 +21,7 @@ You don't need to install anything to review or publish changes.
 | Policies and grants | `content/programs.json` |
 | Sustainable businesses | `content/shops.json` |
 | Groups and meetings | `content/groups.json` |
+| Helpful links | `content/links.json` |
 | Photos | `content/gallery.json`, with the photo files in `public/gallery` |
 | Learn page guides | `content/guides.json` for titles and sources, `content/guides/` for the text |
 

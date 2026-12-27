@@ -4,6 +4,7 @@ import events from "@/content/events.json";
 import gallery from "@/content/gallery.json";
 import groups from "@/content/groups.json";
 import guides from "@/content/guides.json";
+import links from "@/content/links.json";
 import programs from "@/content/programs.json";
 import shops from "@/content/shops.json";
 import siteFile from "@/content/site.json";
@@ -28,6 +29,7 @@ export type Program = Base & Sourced & {
 };
 export type Shop = Base & Sourced & { category: string; city?: string; address?: string; website?: string };
 export type Group = Base & Sourced & { city?: string; signUpUrl?: string };
+export type HelpfulLink = Base & { url?: string; facebook?: string; instagram?: string; lastChecked?: string };
 export type Photo = Pick<Base, "id" | "status"> & { title?: string; file?: string; alt?: string; credit?: string };
 export type Guide = Base & { lastChecked?: string; sources?: { title: string; url: string }[] };
 type Site = {
@@ -43,6 +45,7 @@ export const allEvents = events as SiteEvent[];
 export const allPrograms = programs as Program[];
 export const allShops = shops as Shop[];
 export const allGroups = groups as Group[];
+export const allLinks = links as HelpfulLink[];
 export const allPhotos = gallery as Photo[];
 export const allGuides = guides as Guide[];
 

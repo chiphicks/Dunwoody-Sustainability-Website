@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHeader, PlaceholderTag } from "@/components/ui";
-import { aboutText, allEvents, allGroups, allGuides, allPrograms, allShops, guideText, site } from "@/lib/content";
+import { aboutText, allEvents, allGroups, allGuides, allLinks, allPrograms, allShops, guideText, site } from "@/lib/content";
 import { upcoming } from "@/lib/content-rules.mjs";
 import { formatWhen } from "@/lib/dates";
 import { search } from "@/lib/search.mjs";
@@ -33,6 +33,7 @@ async function allEntries(): Promise<Entry[]> {
     { href: "/policy-and-grants", title: "Policy & Grants", summary: "Rules, plans and funding that affect Dunwoody residents." },
     { href: "/local-shops", title: "Sustainable Businesses", summary: "Places to refill, reuse, buy better and go solar." },
     { href: "/get-involved", title: "Get Involved", summary: "Local groups and public meetings." },
+    { href: "/helpful-links", title: "Helpful Links", summary: "Local and Georgia groups to follow." },
     { href: "/gallery", title: "Gallery", summary: "Photos from the community." },
     { href: "/about-me", title: "About Anne", summary: `${name}, ${role}. Contact and email.`, text: await aboutText() },
   ];
@@ -73,6 +74,14 @@ async function allEntries(): Promise<Entry[]> {
       label: join("Group", group.city),
       text: `group ${group.summary} ${group.city}`,
       placeholder: group.status === "placeholder",
+    })),
+    ...allLinks.map((link) => ({
+      href: `/helpful-links#${link.id}`,
+      title: link.title,
+      summary: link.summary,
+      label: "Helpful link",
+      text: `link ${link.summary}`,
+      placeholder: link.status === "placeholder",
     })),
     ...pages.map((page) => ({ ...page, label: "Page", text: `${page.summary} ${page.text ?? ""}` })),
   ];

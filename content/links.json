@@ -1,0 +1,101 @@
+[
+  {
+    "id": "dunwoody-sustainability-committee",
+    "status": "verified",
+    "title": "Dunwoody Sustainability Committee",
+    "summary": "The advisory committee that recommends sustainability policies and plans to Dunwoody City Council.",
+    "url": "https://www.dunwoodyga.gov/government/departments/community-development/about/sustainability-committee",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "bike-walk-dunwoody",
+    "status": "verified",
+    "title": "Bike Walk Dunwoody",
+    "summary": "An all-volunteer group working to make it safer and easier to walk and bike in Dunwoody.",
+    "url": "https://bikewalkdunwoody.org/welcome/",
+    "facebook": "https://www.facebook.com/BikeWalkDunwoody/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "gipl",
+    "status": "verified",
+    "title": "Georgia Interfaith Power & Light (GIPL)",
+    "summary": "Helps faith communities across Georgia take practical climate action, including energy, solar, water and waste assessments.",
+    "url": "https://gipl.org/",
+    "facebook": "https://www.facebook.com/GeorgiaIPL",
+    "instagram": "https://www.instagram.com/GeorgiaIPL/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "dunwoody-nature-center",
+    "status": "verified",
+    "title": "Dunwoody Nature Center",
+    "summary": "22 acres of forest and wetlands in Dunwoody, with classes, camps and events.",
+    "url": "https://dunwoodynature.org/",
+    "facebook": "https://www.facebook.com/DunwoodyNature",
+    "instagram": "https://www.instagram.com/dunwoodynaturecenter/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "atlanta-climate-week",
+    "status": "verified",
+    "title": "Atlanta Climate Week",
+    "summary": "A week of climate events around Atlanta. The first one ran October 10 to 15, 2026.",
+    "url": "https://atlantacw.org/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "dekalb-office-of-resilience",
+    "status": "verified",
+    "title": "DeKalb County Office of Resilience",
+    "summary": "The county office for energy efficiency, water conservation, waste, tree canopy and community resilience.",
+    "url": "https://dekalbcountyga.gov/government/chief-executive-officer/executive-cabinet/office-of-resilience",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "resilient-dekalb",
+    "status": "verified",
+    "title": "Resilient DeKalb",
+    "summary": "DeKalb County's 2040 resilience plan and progress tracker, with a goal of net zero county operations by 2040.",
+    "url": "https://redkb2040.com/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "clean-cities-georgia",
+    "status": "verified",
+    "title": "Clean Cities Georgia",
+    "summary": "Promotes cleaner fuels and vehicles in Georgia, including a beginner's guide to electric cars.",
+    "url": "https://www.cleancitiesgeorgia.org/",
+    "facebook": "https://www.facebook.com/cleancitiesga",
+    "instagram": "https://www.instagram.com/cleancitiesgeorgia/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "drawdown-georgia",
+    "status": "verified",
+    "title": "Drawdown Georgia",
+    "summary": "Research-based climate solutions for Georgia in electricity, buildings, food, land and transportation.",
+    "url": "https://www.drawdownga.org/",
+    "facebook": "https://www.facebook.com/drawdownGA/",
+    "instagram": "https://www.instagram.com/drawdownga/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "georgia-native-plant-society",
+    "status": "verified",
+    "title": "Georgia Native Plant Society",
+    "summary": "Promotes Georgia's native plants and their habitats through education, restoration and volunteer workdays.",
+    "url": "https://gnps.org/",
+    "facebook": "https://www.facebook.com/GeorgiaNativePlant/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "georgia-solar-blog",
+    "status": "verified",
+    "title": "GA Solar Blog",
+    "summary": "News and solar policy updates from the Georgia Solar Energy Association.",
+    "url": "https://www.gasolar.org/blog",
+    "facebook": "https://www.facebook.com/georgiasolar/",
+    "lastChecked": "2026-12-27"
+  }
+]

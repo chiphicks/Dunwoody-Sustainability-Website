@@ -8,7 +8,7 @@ Never invent an event, business, law, grant, date or quote. If it can't be confi
 - `status`: `verified` or `placeholder`.
 - `title` and `summary`: plain language, one or two sentences.
 
-A verified item in any list except the gallery and guides also needs:
+A verified item in any list except links, the gallery and guides also needs:
 
 - `sourceUrl`: the `https://` page that confirms it. Prefer the organizer's or agency's own page.
 - `lastChecked`: the date someone last opened that page and confirmed the details, as `YYYY-MM-DD`.
@@ -23,6 +23,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 | `programs.json` | `level`, `kind`, `state`, `appliesTo` | `deadline` |
 | `shops.json` | `category`, `city`, `address`, `website` | `address` for solar companies, which come to you |
 | `groups.json` | `city`, `signUpUrl` | |
+| `links.json` | `url`, `lastChecked` (no `sourceUrl`) | `facebook`, `instagram` |
 | `gallery.json` | `file`, `alt`, `permission` | `title`, `credit` |
 | `guides.json` | `sources` (a list of `title` and `url`), `lastChecked` | |
 
@@ -32,6 +33,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 - **`kind`**: grant, incentive, regulation, plan.
 - **`state`**: open, limited, closed (may reopen), ended, in effect, proposed.
 - **`category`**: refillery, sustainable goods, secondhand, solar.
+- **`facebook`** and **`instagram`**: only accounts the organization links to from its own site.
 - **`title`** in the gallery is the caption. Leave it out to show a caption placeholder.
 - **`alt`** describes the photo for people who can't see it. Don't name anyone unless they agreed.
 - **Photo files** are public as soon as they reach GitHub. Get permission and remove location data first.

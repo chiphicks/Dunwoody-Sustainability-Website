@@ -170,6 +170,7 @@ ul { padding-left: 1.2rem; }
 .label::first-letter { text-transform: uppercase; }
 .when { font-weight: 650; margin-bottom: 0.35rem; }
 .source { display: flex; flex-wrap: wrap; gap: 0 1.25rem; font-size: 1rem; color: var(--soft); }
+.social { display: flex; gap: 1.25rem; }
 .empty { color: var(--soft); }
 
 .placeholder-tag {
