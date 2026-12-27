@@ -1,3 +1,5 @@
+import { BoxTurtle, BumbleBee, Cardinal, Dogwood, Hummingbird, Monarch, Pine, Swallowtail } from "@/components/wildlife";
+
 // Four wildflowers native to Georgia, drawn to be recognizable:
 // purple coneflower (Echinacea purpurea), brown-eyed Susan (Rudbeckia triloba),
 // butterfly weed (Asclepias tuberosa) and Georgia aster (Symphyotrichum georgianum).
@@ -146,22 +148,48 @@ function GeorgiaAster({ x, y }: Point) {
   );
 }
 
+const PINES = [
+  [-300, 0.7], [-255, 0.55], [-96, 0.72], [-50, 0.95], [6, 0.7], [60, 0.85],
+  [330, 0.6], [372, 0.78], [690, 0.8], [745, 0.65],
+] as const;
+
+/**
+ * The Home page scene. The hills run far past both sides of the drawing, so they
+ * fill the full width of the page behind the text.
+ */
 export function Meadow() {
   return (
     <svg
       className="meadow"
-      viewBox={`0 0 640 ${GROUND}`}
+      viewBox="0 0 640 600"
       role="img"
-      aria-label="Drawing of Georgia wildflowers: purple coneflower, brown-eyed Susan, butterfly weed and Georgia aster"
+      aria-label="Drawing of a sunny Georgia meadow. A cardinal sits in a flowering dogwood while a hummingbird, two butterflies and a bumble bee visit purple coneflowers, brown-eyed Susans, butterfly weed and Georgia asters. A box turtle walks below, with pines on the hills behind."
     >
-      <GeorgiaAster x={42} y={150} />
-      <Coneflower x={132} y={92} />
-      <ButterflyWeed x={205} y={238} />
-      <BrownEyedSusan x={278} y={80} />
-      <Coneflower x={376} y={135} />
-      <GeorgiaAster x={456} y={82} />
-      <ButterflyWeed x={510} y={248} />
-      <Coneflower x={580} y={100} />
+      <circle className="sun-glow" cx="196" cy="168" r="118" />
+      <circle className="sun-glow" cx="196" cy="168" r="86" />
+      <circle className="sun" cx="196" cy="168" r="56" />
+      {PINES.map(([x, scale]) => (
+        <Pine key={x} x={x} y={490} scale={scale} />
+      ))}
+      <path className="hill-far" d="M-1600 500 C-1200 440 -900 520 -560 486 C-300 460 -120 500 80 466 C260 436 420 480 620 456 C900 430 1300 490 2200 460 V620 H-1600 Z" />
+      <path className="hill-mid" d="M-1600 540 C-1000 510 -500 560 -160 536 C80 520 240 500 420 516 C640 530 1000 490 2200 520 V620 H-1600 Z" />
+      <Dogwood />
+      <Cardinal x={424} y={294} scale={0.95} />
+      <g transform="translate(4 331) scale(0.72)">
+        <GeorgiaAster x={52} y={140} />
+        <Coneflower x={150} y={82} />
+        <ButterflyWeed x={236} y={238} />
+        <BrownEyedSusan x={330} y={96} />
+        <Coneflower x={446} y={132} />
+        <ButterflyWeed x={534} y={262} />
+        <GeorgiaAster x={606} y={130} />
+      </g>
+      <path className="hill-near" d="M-1600 586 C-900 566 -400 594 0 576 C200 568 420 584 640 572 C1000 560 1500 584 2200 570 V620 H-1600 Z" />
+      <Hummingbird x={176} y={344} scale={0.95} />
+      <Swallowtail x={330} y={318} scale={0.8} turn={28} />
+      <Monarch x={166} y={482} scale={0.62} turn={-24} />
+      <BumbleBee x={378} y={392} scale={0.8} turn={-12} />
+      <BoxTurtle x={520} y={590} scale={0.95} />
     </svg>
   );
 }

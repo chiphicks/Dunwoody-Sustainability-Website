@@ -78,14 +78,14 @@ ul { padding-left: 1.2rem; }
 /* Home */
 .hero { background: var(--pine); color: #fff; overflow: hidden; }
 .hero .wrap { display: grid; grid-template-columns: 1.1fr 1fr; align-items: end; gap: 2rem; }
-.hero .wrap > div { padding-block: clamp(2.5rem, 7vw, 6rem); }
+.hero .wrap > div { padding-block: clamp(2.5rem, 7vw, 6rem) clamp(4rem, 10vw, 9rem); position: relative; z-index: 1; }
 .hero h1 { margin-bottom: 1.25rem; }
 .hero p { font-size: 1.3rem; line-height: 1.45; max-width: 34ch; }
 .hero a { color: #fff; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin-top: 2rem; }
 .hero .button { background: var(--susan); color: var(--bark); font-weight: 650; text-decoration: none; padding: 0.7rem 1.4rem; border-radius: 6px; }
 .hero .button:hover { background: #ffcd3c; }
-.meadow { display: block; width: 100%; height: auto; }
+.meadow { display: block; width: 100%; height: auto; overflow: visible; }
 .meadow .stem { fill: none; stroke: #6fa287; stroke-width: 3.5; }
 .meadow .leaf { fill: #4f8a6d; }
 .meadow .cone-petal { fill: #e58ac0; }
@@ -99,13 +99,51 @@ ul { padding-left: 1.2rem; }
 .meadow .aster-petal { fill: #a48bea; }
 .meadow .aster-center { fill: #fbf3e4; }
 .meadow .aster-dot { fill: #9a4d7c; }
+/* Home page scene: sky and land */
+.sun { fill: #ffc933; }
+.sun-glow { fill: #f4b90f; opacity: 0.13; }
+.pine-tree { fill: #1c5a4a; }
+.hill-far { fill: #1f6350; }
+.hill-mid { fill: #2a7259; }
+.hill-near { fill: #3b8a69; }
+.canopy { fill: #2f7a5b; }
+.trunk { fill: #7a5236; }
+.branch { fill: none; stroke: #7a5236; stroke-width: 9; stroke-linecap: round; }
+.branch.is-thin { stroke-width: 4.5; }
+.bract { fill: #fff8ec; }
+.bloom-center { fill: #a9b93c; }
+/* Home page scene: animals */
+.ink { fill: #1d1512; }
+.ink-line { fill: none; stroke: #1d1512; stroke-width: 2.6; stroke-linecap: round; }
+.twig-foot { stroke: #3b2417; stroke-width: 2.4; }
+.cardinal { fill: #e0332c; }
+.cardinal-wing { fill: #b3221f; }
+.cardinal-mask { fill: #1d1512; }
+.cardinal-beak { fill: #ff8f3a; }
+.hummer-back { fill: #35b07a; }
+.hummer-belly { fill: #f3efe2; }
+.hummer-throat { fill: #d8213f; }
+.hummer-bill { stroke: #1d1512; stroke-width: 2.2; stroke-linecap: round; }
+.hummer-wing { fill: #cfe6dc; opacity: 0.85; }
+.hummer-wing.is-back { opacity: 0.5; }
+.swallowtail { fill: #ffd94a; }
+.swallowtail-edge { fill: #1d1512; }
+.swallowtail-stripe { stroke: #1d1512; stroke-width: 3; stroke-linecap: round; }
+.monarch { fill: #f57c1f; stroke: #1d1512; stroke-width: 4; stroke-linejoin: round; }
+.monarch-vein { stroke: #1d1512; stroke-width: 1.4; }
+.dots { stroke: #fff; stroke-width: 2.2; stroke-linecap: round; }
+.bee-wing { fill: #e4f1ea; opacity: 0.8; }
+.bee-fuzz { fill: #ffc933; }
+.turtle-skin { fill: #b98b3e; }
+.turtle-shell { fill: #56351f; }
+.turtle-rays { stroke: #f0b83a; stroke-width: 2.6; stroke-linecap: round; }
 .band { background: var(--mist); }
 .two-up { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
 
 @media (max-width: 48rem) {
   .hero .wrap, .two-up { grid-template-columns: 1fr; }
   .hero .wrap { gap: 0; }
-  .hero .wrap > div { padding-bottom: 1rem; }
+  .hero .wrap > div { padding-bottom: 0; }
 }
 
 /* Shared page parts */
