@@ -29,14 +29,14 @@ export type Program = Base & Sourced & {
 };
 export type Shop = Base & Sourced & { category: string; city?: string; address?: string; website?: string };
 export type Group = Base & Sourced & { city?: string; signUpUrl?: string };
-export type HelpfulLink = Base & { url?: string; facebook?: string; instagram?: string; lastChecked?: string };
+export type HelpfulLink = Base & { category: string; url?: string; facebook?: string; instagram?: string; lastChecked?: string };
 export type Photo = Pick<Base, "id" | "status"> & { title?: string; file?: string; alt?: string; credit?: string };
 export type Guide = Base & { lastChecked?: string; sources?: { title: string; url: string }[] };
 type Site = {
   name: string;
   tagline: string;
   launched: boolean;
-  contact: { name: string; role: string; email: string | null };
+  contact: { name: string; role: string; email: string | null; social: Record<string, string> };
   cities: Record<string, string[]>;
 };
 
@@ -48,6 +48,11 @@ export const allGroups = groups as Group[];
 export const allLinks = links as HelpfulLink[];
 export const allPhotos = gallery as Photo[];
 export const allGuides = guides as Guide[];
+
+/** What the page calls each area in site.json. */
+export function areaName(area: string) {
+  return { Nearby: "Nearby cities", Elsewhere: "Elsewhere in Georgia" }[area] ?? area;
+}
 
 export function areaOf(city: string) {
   return Object.keys(site.cities).find((area) => site.cities[area].includes(city));

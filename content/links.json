@@ -4,6 +4,7 @@
     "status": "verified",
     "title": "Dunwoody Sustainability Committee",
     "summary": "The advisory committee that recommends sustainability policies and plans to Dunwoody City Council.",
+    "category": "government",
     "url": "https://www.dunwoodyga.gov/government/departments/community-development/about/sustainability-committee",
     "lastChecked": "2026-12-27"
   },
@@ -12,6 +13,7 @@
     "status": "verified",
     "title": "Bike Walk Dunwoody",
     "summary": "An all-volunteer group working to make it safer and easier to walk and bike in Dunwoody.",
+    "category": "groups",
     "url": "https://bikewalkdunwoody.org/welcome/",
     "facebook": "https://www.facebook.com/BikeWalkDunwoody/",
     "lastChecked": "2026-12-27"
@@ -21,6 +23,7 @@
     "status": "verified",
     "title": "Georgia Interfaith Power & Light (GIPL)",
     "summary": "Helps faith communities across Georgia take practical climate action, including energy, solar, water and waste assessments.",
+    "category": "groups",
     "url": "https://gipl.org/",
     "facebook": "https://www.facebook.com/GeorgiaIPL",
     "instagram": "https://www.instagram.com/GeorgiaIPL/",
@@ -31,6 +34,7 @@
     "status": "verified",
     "title": "Dunwoody Nature Center",
     "summary": "22 acres of forest and wetlands in Dunwoody, with classes, camps and events.",
+    "category": "groups",
     "url": "https://dunwoodynature.org/",
     "facebook": "https://www.facebook.com/DunwoodyNature",
     "instagram": "https://www.instagram.com/dunwoodynaturecenter/",
@@ -41,6 +45,7 @@
     "status": "verified",
     "title": "Atlanta Climate Week",
     "summary": "A week of climate events around Atlanta. The first one ran October 10 to 15, 2026.",
+    "category": "groups",
     "url": "https://atlantacw.org/",
     "lastChecked": "2026-12-27"
   },
@@ -49,6 +54,7 @@
     "status": "verified",
     "title": "DeKalb County Office of Resilience",
     "summary": "The county office for energy efficiency, water conservation, waste, tree canopy and community resilience.",
+    "category": "government",
     "url": "https://dekalbcountyga.gov/government/chief-executive-officer/executive-cabinet/office-of-resilience",
     "lastChecked": "2026-12-27"
   },
@@ -57,6 +63,7 @@
     "status": "verified",
     "title": "Resilient DeKalb",
     "summary": "DeKalb County's 2040 resilience plan and progress tracker, with a goal of net zero county operations by 2040.",
+    "category": "government",
     "url": "https://redkb2040.com/",
     "lastChecked": "2026-12-27"
   },
@@ -65,6 +72,7 @@
     "status": "verified",
     "title": "Clean Cities Georgia",
     "summary": "Promotes cleaner fuels and vehicles in Georgia, including a beginner's guide to electric cars.",
+    "category": "groups",
     "url": "https://www.cleancitiesgeorgia.org/",
     "facebook": "https://www.facebook.com/cleancitiesga",
     "instagram": "https://www.instagram.com/cleancitiesgeorgia/",
@@ -75,6 +83,7 @@
     "status": "verified",
     "title": "Drawdown Georgia",
     "summary": "Research-based climate solutions for Georgia in electricity, buildings, food, land and transportation.",
+    "category": "groups",
     "url": "https://www.drawdownga.org/",
     "facebook": "https://www.facebook.com/drawdownGA/",
     "instagram": "https://www.instagram.com/drawdownga/",
@@ -85,6 +94,7 @@
     "status": "verified",
     "title": "Georgia Native Plant Society",
     "summary": "Promotes Georgia's native plants and their habitats through education, restoration and volunteer workdays.",
+    "category": "groups",
     "url": "https://gnps.org/",
     "facebook": "https://www.facebook.com/GeorgiaNativePlant/",
     "lastChecked": "2026-12-27"
@@ -94,8 +104,80 @@
     "status": "verified",
     "title": "GA Solar Blog",
     "summary": "News and solar policy updates from the Georgia Solar Energy Association.",
+    "category": "groups",
     "url": "https://www.gasolar.org/blog",
     "facebook": "https://www.facebook.com/georgiasolar/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "sustainability-matters-va",
+    "status": "verified",
+    "title": "Sustainability Matters (@sustainabilitymattersva)",
+    "summary": "Short Instagram videos with realistic tips for decluttering, wasting less food and buying less.",
+    "category": "groups",
+    "url": "https://www.instagram.com/sustainabilitymattersva/reels/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "uga-extension",
+    "status": "verified",
+    "title": "University of Georgia Extension",
+    "summary": "Workshops, publications and local experts on gardening, home and more, with an office for every Georgia county.",
+    "category": "groups",
+    "url": "https://extension.uga.edu/",
+    "facebook": "https://www.facebook.com/UGA.Extension",
+    "instagram": "https://www.instagram.com/ugaextension/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "kendeda-building",
+    "status": "verified",
+    "title": "The Kendeda Building at Georgia Tech",
+    "summary": "The first building in Georgia certified under the Living Building Challenge. It makes more energy than it uses.",
+    "category": "groups",
+    "url": "https://livingbuilding.gatech.edu/",
+    "facebook": "https://www.facebook.com/KendedaBuilding",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "dunwoody-umc-creation-care",
+    "status": "verified",
+    "title": "Dunwoody United Methodist Church Creation Care",
+    "summary": "The church's Environmental Stewardship Committee and its work on solar, composting and recycling. Everyone is welcome to join.",
+    "category": "groups",
+    "url": "https://www.dunwoodyumc.org/environment",
+    "facebook": "https://www.facebook.com/DunwoodyUMC",
+    "instagram": "https://www.instagram.com/dunwoodyumc/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "dunwoody-community-garden",
+    "status": "verified",
+    "title": "Dunwoody Community Garden and Orchard",
+    "summary": "Garden plots, classes and volunteering in Brook Run Park, for all ages and experience levels.",
+    "category": "groups",
+    "url": "https://dcgo.org/",
+    "facebook": "https://www.facebook.com/Dunwoody-Community-Garden-and-Orchard-at-Brook-Run-107709045924228/",
+    "instagram": "https://www.instagram.com/dcgobrookrun/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "dunwoody-garden-club",
+    "status": "verified",
+    "title": "Dunwoody Garden Club",
+    "summary": "Gardeners who care for public gardens around Dunwoody. Meets the second Wednesday of the month, September through May.",
+    "category": "groups",
+    "url": "https://www.dunwoodygardenclub.com/",
+    "facebook": "https://www.facebook.com/groups/215435241817275",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "georgia-psc",
+    "status": "verified",
+    "title": "Georgia Public Service Commission",
+    "summary": "The state commission that oversees electric, natural gas and telephone companies, including Georgia Power's rates.",
+    "category": "government",
+    "url": "https://psc.ga.gov/",
     "lastChecked": "2026-12-27"
   }
 ]

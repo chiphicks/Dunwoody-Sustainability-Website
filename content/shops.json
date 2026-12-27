@@ -36,18 +36,6 @@
     "lastChecked": "2026-12-27"
   },
   {
-    "id": "goodwill-dunwoody-donations",
-    "status": "verified",
-    "title": "Goodwill Dunwoody Donation Center",
-    "summary": "Drop off gently used clothing, books, furniture and computers. This location takes donations only and has no store. Open daily 10 a.m. to 8 p.m.",
-    "category": "secondhand",
-    "city": "Dunwoody",
-    "address": "2482 Jett Ferry Rd",
-    "website": "https://goodwillng.org/gw-locations/dunwoody-donation-center-30338/",
-    "sourceUrl": "https://goodwillng.org/gw-locations/dunwoody-donation-center-30338/",
-    "lastChecked": "2026-12-27"
-  },
-  {
     "id": "goodwill-perimeter",
     "status": "verified",
     "title": "Goodwill Perimeter Center",
@@ -57,54 +45,6 @@
     "address": "1165 Perimeter Center West",
     "website": "https://goodwillng.org/gw-locations/perimeter-center-store-donation-center-30338/",
     "sourceUrl": "https://goodwillng.org/gw-locations/perimeter-center-store-donation-center-30338/",
-    "lastChecked": "2026-12-27"
-  },
-  {
-    "id": "goodwill-sandy-springs",
-    "status": "verified",
-    "title": "Goodwill Sandy Springs",
-    "summary": "Thrift store and donation center. The store is open Monday to Saturday 9 a.m. to 9 p.m. and Sunday 10 a.m. to 8 p.m.",
-    "category": "secondhand",
-    "city": "Sandy Springs",
-    "address": "6650 Roswell Rd",
-    "website": "https://goodwillng.org/gw-locations/sandy-springs-store-donation-center-30328/",
-    "sourceUrl": "https://goodwillng.org/gw-locations/sandy-springs-store-donation-center-30328/",
-    "lastChecked": "2026-12-27"
-  },
-  {
-    "id": "goodwill-peachtree-corners",
-    "status": "verified",
-    "title": "Goodwill Peachtree Corners",
-    "summary": "Thrift store and donation center. The store is open Monday to Saturday 9 a.m. to 9 p.m. and Sunday 10 a.m. to 8 p.m.",
-    "category": "secondhand",
-    "city": "Peachtree Corners",
-    "address": "5450 Peachtree Pkwy, Suite 1",
-    "website": "https://goodwillng.org/gw-locations/peachtree-corners-store-donation-center-30092/",
-    "sourceUrl": "https://goodwillng.org/gw-locations/peachtree-corners-store-donation-center-30092/",
-    "lastChecked": "2026-12-27"
-  },
-  {
-    "id": "habitat-restore-atlanta",
-    "status": "verified",
-    "title": "Atlanta Habitat ReStore",
-    "summary": "Donated home goods and building materials. Sales support affordable housing. Open Tuesday to Saturday 11 a.m. to 5 p.m.",
-    "category": "secondhand",
-    "city": "Atlanta",
-    "address": "271 Chester Ave SE",
-    "website": "https://www.atlantahabitat.org/restore/visit-a-restore",
-    "sourceUrl": "https://www.atlantahabitat.org/restore/visit-a-restore",
-    "lastChecked": "2026-12-27"
-  },
-  {
-    "id": "lifecycle-building-center",
-    "status": "verified",
-    "title": "Lifecycle Building Center",
-    "summary": "A nonprofit store selling reclaimed building materials kept out of the landfill. Open five days a week, so check the hours before you go.",
-    "category": "secondhand",
-    "city": "Atlanta",
-    "address": "1116 Murphy Ave SW",
-    "website": "https://www.lifecyclebuildingcenter.org/",
-    "sourceUrl": "https://www.lifecyclebuildingcenter.org/",
     "lastChecked": "2026-12-27"
   },
   {
@@ -140,6 +80,77 @@
     "city": "Atlanta",
     "website": "https://sunpath.solar/",
     "sourceUrl": "https://www.solarpowerworldonline.com/suppliers/sunpath-solar/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "canopy-thrift",
+    "status": "verified",
+    "title": "Canopy Thrift Shop",
+    "summary": "Clothing, toys, housewares and furniture. Sales fund the Community Assistance Center's help for families in Sandy Springs and Dunwoody. Open Monday to Friday 9:30 a.m. to 4 p.m. and Saturday 9:30 a.m. to 12:30 p.m.",
+    "category": "secondhand",
+    "city": "Sandy Springs",
+    "address": "8607 Roswell Rd",
+    "website": "https://ourcac.org/canopythrift/",
+    "sourceUrl": "https://ourcac.org/canopythrift/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "svdp-chamblee",
+    "status": "verified",
+    "title": "St. Vincent de Paul Thrift Store, Chamblee",
+    "summary": "Clothing, shoes, housewares and furniture. Sales fund local help for people in need. Open Monday to Saturday 10 a.m. to 6 p.m. and Sunday 11 a.m. to 5 p.m.",
+    "category": "secondhand",
+    "city": "Chamblee",
+    "address": "5463 Peachtree Rd",
+    "website": "https://svdpgeorgia.org/what-we-do/thrift-stores/",
+    "sourceUrl": "https://svdpgeorgia.org/what-we-do/thrift-stores/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "attic-treasures",
+    "status": "verified",
+    "title": "Attic Treasures Thrift Shop",
+    "summary": "Clothing, shoes, linens and home goods. Sales fund Assistance League of Atlanta's community programs. Open Tuesday, Thursday, Friday and Saturday 10 a.m. to 4 p.m. Closed for the holidays until January 5.",
+    "category": "secondhand",
+    "city": "Chamblee",
+    "address": "3534 Broad St",
+    "website": "https://www.assistanceleague.org/chapter/atlanta/attic-treasures-thrift-shop-2/",
+    "sourceUrl": "https://www.assistanceleague.org/chapter/atlanta/attic-treasures-thrift-shop-2/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "shades-of-green",
+    "status": "verified",
+    "title": "Shades of Green Permaculture",
+    "summary": "Designs, builds and cares for edible and ecological landscapes, and teaches classes. A certified B Corporation.",
+    "category": "regenerative landscaping",
+    "city": "Avondale Estates",
+    "address": "2835 Washington St, Unit H",
+    "website": "https://shadesofgreenpermaculture.com/",
+    "sourceUrl": "https://shadesofgreenpermaculture.com/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "roots-down",
+    "status": "verified",
+    "title": "Roots Down",
+    "summary": "Helps cities and other land managers replace mowed lawns with native gardens and other regenerative landscapes. A certified B Corporation.",
+    "category": "regenerative landscaping",
+    "city": "Georgia",
+    "website": "https://www.rootsdownregen.com/",
+    "sourceUrl": "https://www.bcorporation.net/en-us/find-a-b-corp/company/roots-down-llc/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "stellar-roots",
+    "status": "verified",
+    "title": "Stellar Roots Herb Farm",
+    "summary": "A certified organic medicinal herb farm in the north Georgia mountains, with herbal products, classes and workshops. Open by appointment and for events.",
+    "category": "regenerative landscaping",
+    "city": "Tiger",
+    "address": "105 Covecrest Dr",
+    "website": "https://www.stellarrootsherbs.com/",
+    "sourceUrl": "https://www.stellarrootsherbs.com/hours",
     "lastChecked": "2026-12-27"
   }
 ]

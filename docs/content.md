@@ -21,18 +21,18 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 | --- | --- | --- |
 | `events.json` | `start`, `city`, `place`, `organizer` | `end` |
 | `programs.json` | `level`, `kind`, `state`, `appliesTo` | `deadline` |
-| `shops.json` | `category`, `city`, `address`, `website` | `address` for solar companies, which come to you |
+| `shops.json` | `category`, `city`, `address`, `website` | `address` for solar and regenerative landscaping, which come to you |
 | `groups.json` | `city`, `signUpUrl` | |
-| `links.json` | `url`, `lastChecked` (no `sourceUrl`) | `facebook`, `instagram` |
+| `links.json` | `category`, `url`, `lastChecked` (no `sourceUrl`) | `facebook`, `instagram` |
 | `gallery.json` | `file`, `alt`, `permission` | `title`, `credit` |
 | `guides.json` | `sources` (a list of `title` and `url`), `lastChecked` | |
 
 - **Times** are Dunwoody local time: `2027-04-10T09:00`, or `2027-04-10` for all day.
-- **`city`** must be listed in `site.json`, which also sets its area.
+- **`city`** must be listed in `site.json`, which also sets its area. Use `Online` for online events.
 - **`level`**: local, state, national.
 - **`kind`**: grant, incentive, regulation, plan.
 - **`state`**: open, limited, closed (may reopen), ended, in effect, proposed.
-- **`category`**: refillery, sustainable goods, secondhand, solar.
+- **`category`**: refillery, sustainable goods, secondhand, solar or regenerative landscaping for businesses; groups or government for links.
 - **`facebook`** and **`instagram`**: only accounts the organization links to from its own site.
 - **`title`** in the gallery is the caption. Leave it out to show a caption placeholder.
 - **`alt`** describes the photo for people who can't see it. Don't name anyone unless they agreed.

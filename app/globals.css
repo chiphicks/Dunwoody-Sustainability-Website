@@ -170,7 +170,7 @@ ul { padding-left: 1.2rem; }
 .label::first-letter { text-transform: uppercase; }
 .when { font-weight: 650; margin-bottom: 0.35rem; }
 .source { display: flex; flex-wrap: wrap; gap: 0 1.25rem; font-size: 1rem; color: var(--soft); }
-.social { display: flex; gap: 1.25rem; }
+.social { display: flex; flex-wrap: wrap; gap: 1.25rem; }
 .empty { color: var(--soft); }
 
 .placeholder-tag {
@@ -191,6 +191,7 @@ ul { padding-left: 1.2rem; }
 
 .contact { background: var(--mist); border-radius: 10px; padding: clamp(1.25rem, 4vw, 2.25rem); }
 .contact > :last-child, .contact .placeholder-tag { margin-bottom: 0; }
+.contact h3 { margin-top: 1.5rem; }
 .about { display: flex; flex-wrap: wrap; gap: 2rem 3rem; align-items: flex-start; }
 .about img { display: block; width: 20rem; max-width: 100%; height: auto; border-radius: 6px; }
 .about > div { flex: 1 1 20rem; }

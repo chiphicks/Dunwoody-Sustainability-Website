@@ -9,7 +9,7 @@ import portrait from "@/public/about/anne-hicks.jpg";
 export const metadata: Metadata = { title: "About Anne" };
 
 export default async function AboutMe() {
-  const { name, role } = site.contact;
+  const { name, role, social } = site.contact;
   const profile = (await aboutText()).trim();
 
   return (
@@ -40,6 +40,14 @@ export default async function AboutMe() {
           <p>Write with a question, an idea, or an event or business we should list.</p>
           <p>
             <ContactEmail />
+          </p>
+          <h3>Follow {name}</h3>
+          <p className="social">
+            {Object.entries(social).map(([network, url]) => (
+              <a key={network} href={url} aria-label={`${network}: ${name}`}>
+                {network}
+              </a>
+            ))}
           </p>
         </section>
       </div>

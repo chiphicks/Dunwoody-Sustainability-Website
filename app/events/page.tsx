@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { EventList } from "@/components/event-list";
 import { PageHeader } from "@/components/ui";
-import { allEvents, areaOf, site } from "@/lib/content";
+import { allEvents, areaName, areaOf, site } from "@/lib/content";
 import { upcoming } from "@/lib/content-rules.mjs";
 
 export const metadata: Metadata = { title: "Events" };
@@ -19,7 +19,7 @@ export default async function Events({ searchParams }: PageProps<"/events">) {
   return (
     <>
       <PageHeader title="Events">
-        Dunwoody first, then nearby cities and Atlanta. Check the organizer&apos;s page before you go.
+        Dunwoody first, then nearby cities, Atlanta, the rest of Georgia and online. Check the organizer&apos;s page before you go.
       </PageHeader>
       <div className="wrap section">
         <nav aria-label="Filter events by area" className="filters">
@@ -32,13 +32,13 @@ export default async function Events({ searchParams }: PageProps<"/events">) {
               href={`/events?area=${name.toLowerCase()}`}
               aria-current={selected === name ? "true" : undefined}
             >
-              {name === "Nearby" ? "Nearby cities" : name}
+              {areaName(name)}
             </Link>
           ))}
         </nav>
         {AREAS.filter((name) => !selected || name === selected).map((name) => (
           <section key={name}>
-            <h2>{name === "Nearby" ? "Nearby cities" : name}</h2>
+            <h2>{areaName(name)}</h2>
             {name === "Nearby" && <p>{site.cities.Nearby.join(", ")}</p>}
             <EventList events={events.filter((event) => areaOf(event.city) === name)} />
           </section>

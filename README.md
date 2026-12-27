@@ -16,10 +16,10 @@ You don't need to install anything to review or publish changes.
 | --- | --- |
 | Anne's profile on the About Anne page | `content/about.md` |
 | Anne's photo on the About Anne page | `public/about/anne-hicks.jpg` |
-| Site name, contact email, list of cities | `content/site.json` |
+| Site name, contact email, Anne's social media links, list of cities | `content/site.json` |
 | Events | `content/events.json` |
 | Policies and grants | `content/programs.json` |
-| Sustainable businesses | `content/shops.json` |
+| Green businesses | `content/shops.json` |
 | Groups and meetings | `content/groups.json` |
 | Helpful links | `content/links.json` |
 | Photos | `content/gallery.json`, with the photo files in `public/gallery` |

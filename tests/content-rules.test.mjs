@@ -69,7 +69,7 @@ test("bad dates and links are caught", () => {
   assert.match(check("events", { ...event, sorceUrl: "x" }), /doesn't use/);
 });
 
-test("only solar companies can leave out the address", () => {
+test("only businesses that come to you can leave out the address", () => {
   const shop = {
     id: "s", status: "verified", title: "S", summary: "S", category: "solar", city: event.city,
     website: "https://example.com", sourceUrl: "https://example.com", lastChecked: event.lastChecked,
@@ -80,7 +80,7 @@ test("only solar companies can leave out the address", () => {
 });
 
 test("helpful links need a web address, and social links go to the right site", () => {
-  const link = { id: "l", status: "verified", title: "L", summary: "L", url: "https://example.com", lastChecked: event.lastChecked };
+  const link = { id: "l", status: "verified", title: "L", summary: "L", category: "groups", url: "https://example.com", lastChecked: event.lastChecked };
   assert.equal(check("links", { ...link, facebook: "https://www.facebook.com/example" }), "");
   assert.match(check("links", { ...link, url: undefined }), /missing url/);
   assert.match(check("links", { ...link, instagram: "https://www.facebook.com/example" }), /doesn't go to www.instagram.com/);

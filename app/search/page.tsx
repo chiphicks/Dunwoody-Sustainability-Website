@@ -28,10 +28,10 @@ async function allEntries(): Promise<Entry[]> {
     })),
   );
   const pages = [
-    { href: "/events", title: "Events", summary: "What's coming up in Dunwoody, nearby cities and Atlanta." },
+    { href: "/events", title: "Events", summary: "What's coming up in Dunwoody, nearby cities, Atlanta and online." },
     { href: "/learn", title: "Learn", summary: "Practical help for homes, yards and apartments in Dunwoody." },
     { href: "/policy-and-grants", title: "Policy & Grants", summary: "Rules, plans and funding that affect Dunwoody residents." },
-    { href: "/local-shops", title: "Sustainable Businesses", summary: "Places to refill, reuse, buy better and go solar." },
+    { href: "/local-shops", title: "Green Businesses", summary: "Refilleries, thrift stores, solar companies and regenerative landscapers." },
     { href: "/get-involved", title: "Get Involved", summary: "Local groups and public meetings." },
     { href: "/helpful-links", title: "Helpful Links", summary: "Local and Georgia groups to follow." },
     { href: "/gallery", title: "Gallery", summary: "Photos from the community." },
@@ -80,7 +80,7 @@ async function allEntries(): Promise<Entry[]> {
       title: link.title,
       summary: link.summary,
       label: "Helpful link",
-      text: `link ${link.summary}`,
+      text: `link ${link.category} ${link.summary}`,
       placeholder: link.status === "placeholder",
     })),
     ...pages.map((page) => ({ ...page, label: "Page", text: `${page.summary} ${page.text ?? ""}` })),

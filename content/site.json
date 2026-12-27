@@ -5,7 +5,12 @@
   "contact": {
     "name": "Anne Hicks",
     "role": "Sustainability Advocate",
-    "email": null
+    "email": null,
+    "social": {
+      "LinkedIn": "https://www.linkedin.com/in/anne-hicks-9bbb669/",
+      "Facebook": "https://www.facebook.com/anne.h.hicks.7",
+      "Instagram": "https://www.instagram.com/annehicks3810/"
+    }
   },
   "cities": {
     "Dunwoody": [
@@ -22,6 +27,15 @@
     ],
     "Atlanta": [
       "Atlanta"
+    ],
+    "Elsewhere": [
+      "Athens",
+      "St. Simons Island",
+      "Tiger",
+      "Georgia"
+    ],
+    "Online": [
+      "Online"
     ]
   }
 }
