@@ -31,7 +31,7 @@ export default async function AboutMe() {
           </>
         }
       >
-        {name}, {role}
+        {role}
       </PageHeader>
       <div className="wrap section">
         <section className="about">

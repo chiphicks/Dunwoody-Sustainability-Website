@@ -36,7 +36,7 @@ type Site = {
   name: string;
   tagline: string;
   launched: boolean;
-  contact: { name: string; role: string; email: string | null; social: Record<string, string> };
+  contact: { name: string; role: string; email: string; social: Record<string, string> };
   cities: Record<string, string[]>;
 };
 

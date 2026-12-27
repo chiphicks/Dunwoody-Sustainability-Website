@@ -20,7 +20,7 @@ type Entry = {
 const join = (...parts: (string | undefined)[]) => parts.filter(Boolean).join(", ");
 
 async function allEntries(): Promise<Entry[]> {
-  const { name, role } = site.contact;
+  const { role } = site.contact;
   const guides = await Promise.all(
     allGuides.map(async (guide) => ({
       ...guide,
@@ -35,7 +35,7 @@ async function allEntries(): Promise<Entry[]> {
     { href: "/get-involved", title: "Get Involved", summary: "Local groups and public meetings." },
     { href: "/helpful-links", title: "Helpful Links", summary: "Local and Georgia groups to follow." },
     { href: "/gallery", title: "Gallery", summary: "Photos from the community." },
-    { href: "/about-me", title: "About Anne", summary: `${name}, ${role}. Contact and email.`, text: await aboutText() },
+    { href: "/about-me", title: "About Anne", summary: `${role}. Contact and email.`, text: await aboutText() },
   ];
 
   return [
