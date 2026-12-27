@@ -92,20 +92,26 @@ ul { padding-left: 1.2rem; }
 .meadow .cone-petal.is-back { fill: #cf6ba6; }
 .meadow .cone { fill: #8f3d14; }
 .meadow .cone-tip { fill: #f59a3c; }
-.meadow .susan-petal { fill: var(--susan); stroke: #c98a00; stroke-width: 0.8; }
+.meadow .susan-petal { fill: var(--susan); }
+.meadow .susan-petal.is-back { fill: #dd9a0a; }
 .meadow .susan-eye { fill: var(--bark); }
 .meadow .weed-petal { fill: #ff8a1f; }
 .meadow .weed-center { fill: #ffc04d; }
 .meadow .aster-petal { fill: #a48bea; }
+.meadow .aster-petal.is-back { fill: #8567d6; }
 .meadow .aster-center { fill: #fbf3e4; }
 .meadow .aster-dot { fill: #9a4d7c; }
 /* Home page scene: sky and land */
-.sun { fill: #ffc933; }
+.sun-light { fill: #ffce45; }
+.sun-shade { fill: #f2a51e; }
 .pine-tree { fill: #1c5a4a; }
 .hill-far { fill: #1f6350; }
 .hill-mid { fill: #2a7259; }
 .hill-near { fill: #3b8a69; }
 .canopy { fill: #2f7a5b; }
+.canopy-light { fill: #3f9270; }
+.pine-light { fill: #266b58; }
+.trunk-shade { fill: #5f3d27; }
 .trunk { fill: #7a5236; }
 .branch { fill: none; stroke: #7a5236; stroke-width: 9; stroke-linecap: round; }
 .branch.is-thin { stroke-width: 4.5; }
@@ -119,6 +125,7 @@ ul { padding-left: 1.2rem; }
 .ink-line { fill: none; stroke: #1d1512; stroke-width: 2.6; stroke-linecap: round; }
 .twig-foot { stroke: #3b2417; stroke-width: 2.4; }
 .cardinal { fill: #e0332c; }
+.cardinal-light { fill: #f0564a; }
 .cardinal-wing { fill: #b3221f; }
 .cardinal-mask { fill: #1d1512; }
 .cardinal-beak { fill: #ff8f3a; }
@@ -138,6 +145,7 @@ ul { padding-left: 1.2rem; }
 .bee-fuzz { fill: #ffc933; }
 .turtle-skin { fill: #b98b3e; }
 .turtle-shell { fill: #56351f; }
+.turtle-light { fill: #74492c; }
 .turtle-rays { stroke: #f0b83a; stroke-width: 2.6; stroke-linecap: round; }
 .band { background: var(--mist); }
 .two-up { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
@@ -145,7 +153,7 @@ ul { padding-left: 1.2rem; }
 @media (max-width: 48rem) {
   .hero .wrap, .two-up { grid-template-columns: 1fr; }
   .hero .wrap { gap: 0; }
-  .hero .wrap > div { padding-bottom: 0; }
+  .hero .wrap > div { padding-bottom: 2.5rem; }
 }
 
 /* Shared page parts */

@@ -71,7 +71,7 @@ function BrownEyedSusan({ x, y }: Point) {
           {range(8).map((i) => (
             <path
               key={i}
-              className="susan-petal"
+              className={i % 2 ? "susan-petal is-back" : "susan-petal"}
               transform={`rotate(${i * 45})`}
               d="M-3 -5 Q-9 -15 -5 -21 Q0 -25 5 -21 Q9 -15 3 -5 Z"
             />
@@ -136,7 +136,7 @@ function GeorgiaAster({ x, y }: Point) {
       {flowers.map((flower) => (
         <g key={flower.x} transform={`translate(${flower.x} ${flower.y})`}>
           {range(18).map((i) => (
-            <ellipse key={i} className="aster-petal" cy="-18" rx="2.9" ry="12" transform={`rotate(${i * 20})`} />
+            <ellipse key={i} className={i % 2 ? "aster-petal is-back" : "aster-petal"} cy="-18" rx="2.9" ry="12" transform={`rotate(${i * 20})`} />
           ))}
           <circle className="aster-center" r="7.5" />
           {range(6).map((i) => (
@@ -148,14 +148,24 @@ function GeorgiaAster({ x, y }: Point) {
   );
 }
 
-/** A bright disc with long and short rays. */
+/** A shaded disc with short rounded rays. */
 function Sun({ x, y }: Point) {
   return (
-    <g className="sun" transform={`translate(${x} ${y})`}>
-      <circle r="47" />
-      {range(16).map((i) => (
-        <path key={i} transform={`rotate(${i * 22.5})`} d={i % 2 ? "M-5 -60 L0 -82 L5 -60 Z" : "M-7 -60 L0 -106 L7 -60 Z"} />
+    <g transform={`translate(${x} ${y})`}>
+      {range(14).map((i) => (
+        <rect
+          key={i}
+          className={i % 2 ? "sun-shade" : "sun-light"}
+          transform={`rotate(${(i * 360) / 14})`}
+          x="-5"
+          y={i % 2 ? -84 : -92}
+          width="10"
+          height={i % 2 ? 18 : 26}
+          rx="5"
+        />
       ))}
+      <circle className="sun-light" r="54" />
+      <path className="sun-shade" d="M38 -38 A54 54 0 1 1 -38 38 A62 62 0 0 0 38 -38 Z" />
     </g>
   );
 }
@@ -177,7 +187,7 @@ export function Meadow() {
       role="img"
       aria-label="Drawing of a sunny Georgia meadow. A cardinal sits in a red oak while a hummingbird, two butterflies and a bumble bee visit purple coneflowers, brown-eyed Susans, butterfly weed and Georgia asters. A box turtle walks below, with pines on the hills behind."
     >
-      <Sun x={196} y={168} />
+      <Sun x={196} y={72} />
       {PINES.map(([x, scale]) => (
         <Pine key={x} x={x} y={490} scale={scale} />
       ))}
