@@ -36,6 +36,7 @@ export default async function PolicyAndGrants() {
                   return (
                     <Item
                       key={program.id}
+                      id={program.id}
                       title={program.title}
                       placeholder={program.status === "placeholder"}
                       label={program.kind && `${program.kind}: ${closed ? "deadline passed" : program.state}`}

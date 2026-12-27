@@ -3,6 +3,7 @@ import { Bricolage_Grotesque, Source_Sans_3 } from "next/font/google";
 import Link from "next/link";
 import { ContactEmail } from "@/components/contact";
 import { Nav } from "@/components/nav";
+import { SearchBar } from "@/components/search-bar";
 import { site } from "@/lib/content";
 import "./globals.css";
 
@@ -29,6 +30,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Link href="/" className="site-name">
               {site.name}
             </Link>
+            <SearchBar />
             <Nav />
           </div>
         </header>

@@ -30,18 +30,20 @@ export function Source({ url, checked }: { url?: string; checked?: string }) {
 }
 
 export function Item({
+  id,
   title,
   placeholder,
   label,
   children,
 }: {
+  id: string;
   title: string;
   placeholder: boolean;
   label?: string;
   children: ReactNode;
 }) {
   return (
-    <li className={placeholder ? "item is-placeholder" : "item"}>
+    <li id={id} className={placeholder ? "item is-placeholder" : "item"}>
       {placeholder && <PlaceholderTag />}
       <h3>{title}</h3>
       {label && <p className="label">{label}</p>}

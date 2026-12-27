@@ -14,7 +14,13 @@ export default function GetInvolved() {
           <p>Links go to each organizer&apos;s own page.</p>
           <ul className="rows">
             {allGroups.map((group) => (
-              <Item key={group.id} title={group.title} placeholder={group.status === "placeholder"} label={group.city}>
+              <Item
+                key={group.id}
+                id={group.id}
+                title={group.title}
+                placeholder={group.status === "placeholder"}
+                label={group.city}
+              >
                 <p>{group.summary}</p>
                 {group.signUpUrl && (
                   <p>

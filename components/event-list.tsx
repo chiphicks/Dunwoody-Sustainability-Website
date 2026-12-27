@@ -9,7 +9,7 @@ export function EventList({ events }: { events: SiteEvent[] }) {
   return (
     <ul className="rows">
       {events.map((event) => (
-        <Item key={event.id} title={event.title} placeholder={event.status === "placeholder"} label={event.city}>
+        <Item key={event.id} id={event.id} title={event.title} placeholder={event.status === "placeholder"} label={event.city}>
           {event.start && (
             <p className="when">
               <time dateTime={event.start}>{formatWhen(event.start, event.end)}</time>
@@ -21,6 +21,13 @@ export function EventList({ events }: { events: SiteEvent[] }) {
             </p>
           )}
           <p>{event.summary}</p>
+          {event.start && (
+            <p>
+              <a href={`/events/${event.id}/calendar.ics`} aria-label={`Add to calendar: ${event.title}`}>
+                Add to calendar
+              </a>
+            </p>
+          )}
           <Source url={event.sourceUrl} checked={event.lastChecked} />
         </Item>
       ))}

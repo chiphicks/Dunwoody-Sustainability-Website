@@ -31,7 +31,13 @@ export default function LocalShops() {
               {shops.length === 0 && <p className="empty">Nothing confirmed here yet.</p>}
               <ul className="rows">
                 {shops.map((shop) => (
-                  <Item key={shop.id} title={shop.title} placeholder={shop.status === "placeholder"} label={shop.city}>
+                  <Item
+                    key={shop.id}
+                    id={shop.id}
+                    title={shop.title}
+                    placeholder={shop.status === "placeholder"}
+                    label={shop.city}
+                  >
                     <p>{shop.summary}</p>
                     {shop.address && <p>{shop.address}</p>}
                     {shop.website && (

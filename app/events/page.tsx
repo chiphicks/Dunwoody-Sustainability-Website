@@ -32,7 +32,7 @@ export default async function Events({ searchParams }: PageProps<"/events">) {
               href={`/events?area=${name.toLowerCase()}`}
               aria-current={selected === name ? "true" : undefined}
             >
-              {name}
+              {name === "Nearby" ? "Nearby cities" : name}
             </Link>
           ))}
         </nav>
