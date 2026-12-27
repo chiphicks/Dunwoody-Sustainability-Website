@@ -1,53 +1,40 @@
 [
   {
-    "id": "committee-table",
-    "status": "verified",
-    "file": "committee-table.jpg",
-    "alt": "Two people stand on either side of a Dunwoody Sustainability Committee information table at an outdoor market. The banner reads: Join us for a greener tomorrow.",
-    "permission": true
-  },
-  {
-    "id": "butterfly-wings-sculpture",
-    "status": "verified",
-    "file": "butterfly-wings-sculpture.jpg",
-    "alt": "Two people smile beside a tall metal sculpture of butterfly wings, decorated with painted flowers and leaves, in a newly mulched garden.",
-    "permission": true
-  },
-  {
     "id": "qcells-group",
     "status": "verified",
+    "title": "In September 2026, members of Dunwoody's Sustainability Committee and Georgia Public Service Commissioner Peter Hubbard visited the Qcells solar panel manufacturing plant in north Georgia, the largest in North America.",
     "file": "qcells-group.jpg",
     "alt": "Nine people in orange safety vests and blue Qcells caps stand on the lawn outside a Qcells building.",
     "permission": true
   },
   {
-    "id": "solar-ribbon-cutting",
-    "status": "verified",
-    "title": "Dunwoody United Methodist Church solar ribbon cutting",
-    "file": "solar-ribbon-cutting.jpg",
-    "alt": "A large group stands on the front steps of a white-columned building at a ribbon cutting. A person in front holds oversized scissors.",
-    "permission": true
-  },
-  {
-    "id": "church-roof-solar",
-    "status": "verified",
-    "title": "Anne on the Dunwoody United Methodist Church roof",
-    "file": "church-roof-solar.jpg",
-    "alt": "A person in a patterned top smiles on a flat white roof dotted with metal mounting frames, while three workers in hard hats and safety vests stand behind.",
-    "permission": true
-  },
-  {
     "id": "farmers-market-table",
     "status": "verified",
-    "title": "Sustainability Committee table at the farmers market",
+    "title": "Dunwoody Sustainability Committee members tabling at a Brook Run Farmers Market in June 2026.",
     "file": "farmers-market-table.jpg",
     "alt": "Three people smile behind a Dunwoody Sustainability Committee table covered with handouts at an outdoor market. The banner reads: Join us for a greener tomorrow.",
     "permission": true
   },
   {
+    "id": "butterfly-wings-sculpture",
+    "status": "verified",
+    "title": "Anne with local artist and fellow Georgia Master Gardener Shannon Willow at her Mother Earth Lungs exhibit along the Compassion Corridor in DeKalb County.",
+    "file": "butterfly-wings-sculpture.jpg",
+    "alt": "Two people smile beside a tall metal sculpture of butterfly wings, decorated with painted flowers and leaves, in a newly mulched garden.",
+    "permission": true
+  },
+  {
+    "id": "solar-ribbon-cutting",
+    "status": "verified",
+    "title": "Ribbon cutting in June 2025, celebrating the installation of solar panels on flat rooftops at Dunwoody United Methodist Church.",
+    "file": "solar-ribbon-cutting.jpg",
+    "alt": "A large group stands on the front steps of a white-columned building at a ribbon cutting. A person in front holds oversized scissors.",
+    "permission": true
+  },
+  {
     "id": "july-4-parade",
     "status": "verified",
-    "title": "4th of July parade",
+    "title": "Anne and friend walking in the Dunwoody 4th of July parade in 2026, the largest in the state.",
     "file": "july-4-parade.jpg",
     "alt": "Two people pose in the street at a Fourth of July parade. One holds a purple fan and small American flags. The other wears a model solar panel and holds a sign that reads: I'm a clean energy fan.",
     "permission": true
@@ -55,7 +42,7 @@
   {
     "id": "permaculture-talk",
     "status": "verified",
-    "title": "Brandy Hall speaking",
+    "title": "Brandy Hall, founder of Shades of Green Permaculture, speaking at a City GreenSpeak program at the Dunwoody Nature Center in October 2026.",
     "file": "permaculture-talk.jpg",
     "alt": "A speaker at a microphone gestures beside a laptop, below a large screen showing a definition of permaculture.",
     "permission": true
