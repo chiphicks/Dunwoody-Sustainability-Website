@@ -1,6 +1,6 @@
-# Dunwoody sustainability website
+# Dunwoody Green Guide
 
-Events, guides, grants, shops and ways to get involved in Dunwoody, Georgia, and nearby cities. "Dunwoody Sustainability" is a working title.
+Events, guides, grants, shops and ways to get involved in Dunwoody, Georgia, and nearby cities.
 
 ## How the site gets updated
 
