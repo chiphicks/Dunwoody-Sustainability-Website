@@ -6,7 +6,7 @@ Events, guides, grants, shops and ways to get involved in Dunwoody, Georgia, and
 
 1. Changes are proposed in a **pull request**, which is a set of edits waiting for approval.
 2. Vercel adds a link to a private preview of the site with those edits.
-3. Choosing **Merge pull request** publishes them. Until then, the live site stays the same. The first published version is waiting for the owner's go-ahead.
+3. Choosing **Merge pull request** publishes them. Until then, the live site stays the same.
 
 You don't need to install anything to review or publish changes.
 
