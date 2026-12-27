@@ -54,7 +54,7 @@ export function guideText(id: string) {
   return readFile(path.join(process.cwd(), "content", "guides", `${id}.md`), "utf8");
 }
 
-/** The profile on the About Me page. Empty until it has been written. */
+/** The profile on the About Anne page. Empty until it has been written. */
 export function aboutText() {
   return readFile(path.join(process.cwd(), "content", "about.md"), "utf8");
 }

@@ -34,7 +34,7 @@ async function allEntries(): Promise<Entry[]> {
     { href: "/local-shops", title: "Local Shops", summary: "Places to refill, repair, reuse and buy better." },
     { href: "/get-involved", title: "Get Involved", summary: "Local groups and public meetings." },
     { href: "/gallery", title: "Gallery", summary: "Photos from the community." },
-    { href: "/about-me", title: "About Me", summary: `${name}, ${role}. Contact and email.`, text: await aboutText() },
+    { href: "/about-me", title: "About Anne", summary: `${name}, ${role}. Contact and email.`, text: await aboutText() },
   ];
 
   return [

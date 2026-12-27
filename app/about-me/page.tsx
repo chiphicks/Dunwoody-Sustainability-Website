@@ -6,7 +6,7 @@ import { PageHeader } from "@/components/ui";
 import { aboutText, site } from "@/lib/content";
 import portrait from "@/public/about/anne-hicks.jpg";
 
-export const metadata: Metadata = { title: "About Me" };
+export const metadata: Metadata = { title: "About Anne" };
 
 export default async function AboutMe() {
   const { name, role } = site.contact;
@@ -14,7 +14,7 @@ export default async function AboutMe() {
 
   return (
     <>
-      <PageHeader title="About Me">
+      <PageHeader title="About Anne">
         {name}, {role}
       </PageHeader>
       <div className="wrap section">
@@ -25,7 +25,7 @@ export default async function AboutMe() {
             sizes="(max-width: 48rem) 100vw, 320px"
           />
           <div>
-            <h2>My background</h2>
+            <h2>Background</h2>
             {profile ? (
               <div className="prose">
                 <Markdown>{profile}</Markdown>
