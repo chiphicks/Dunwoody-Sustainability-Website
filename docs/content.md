@@ -21,7 +21,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 | --- | --- | --- |
 | `events.json` | `start`, `city`, `place`, `organizer` | `end` |
 | `programs.json` | `level`, `kind`, `state`, `appliesTo` | `deadline` |
-| `shops.json` | `category`, `city`, `address`, `website` | |
+| `shops.json` | `category`, `city`, `address`, `website` | `address` for solar companies, which come to you |
 | `groups.json` | `city`, `signUpUrl` | |
 | `gallery.json` | `file`, `alt`, `permission` | `title`, `credit` |
 | `guides.json` | `sources` (a list of `title` and `url`), `lastChecked` | |
@@ -31,7 +31,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 - **`level`**: local, state, national.
 - **`kind`**: grant, incentive, regulation, plan.
 - **`state`**: open, limited, closed (may reopen), ended, in effect, proposed.
-- **`category`**: refillery, sustainable goods, repair, secondhand.
+- **`category`**: refillery, sustainable goods, secondhand, solar.
 - **`title`** in the gallery is the caption. Leave it out to show a caption placeholder.
 - **`alt`** describes the photo for people who can't see it. Don't name anyone unless they agreed.
 - **Photo files** are public as soon as they reach GitHub. Get permission and remove location data first.

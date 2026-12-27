@@ -2,23 +2,23 @@ import type { Metadata } from "next";
 import { Item, PageHeader, Source } from "@/components/ui";
 import { allShops, areaOf, site } from "@/lib/content";
 
-export const metadata: Metadata = { title: "Local Shops" };
+export const metadata: Metadata = { title: "Sustainable Businesses" };
 
 const CATEGORIES = [
   ["refillery", "Refilleries"],
   ["sustainable goods", "Sustainable goods"],
-  ["repair", "Repair"],
   ["secondhand", "Secondhand"],
+  ["solar", "Solar"],
 ] as const;
 
 const AREAS = Object.keys(site.cities);
 const distance = (city?: string) => (city ? AREAS.indexOf(areaOf(city) ?? "") : AREAS.length);
 
-export default function LocalShops() {
+export default function SustainableBusinesses() {
   return (
     <>
-      <PageHeader title="Local Shops">
-        Places to refill, repair, reuse and buy better, with Dunwoody shops listed first.
+      <PageHeader title="Sustainable Businesses">
+        Places to refill, reuse, buy better and go solar, with Dunwoody businesses listed first.
       </PageHeader>
       <div className="wrap section">
         {CATEGORIES.map(([category, title]) => {

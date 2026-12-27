@@ -37,7 +37,7 @@ export default async function AboutMe() {
         </section>
         <section className="contact">
           <h2>Email {name}</h2>
-          <p>Write with a question, an idea, or an event or shop we should list.</p>
+          <p>Write with a question, an idea, or an event or business we should list.</p>
           <p>
             <ContactEmail />
           </p>

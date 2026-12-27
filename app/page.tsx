@@ -64,10 +64,10 @@ export default async function Home() {
           </p>
         </div>
         <div>
-          <h2>Shop with less waste</h2>
-          <p>Refilleries, repair, secondhand and sustainable goods, closest to Dunwoody first.</p>
+          <h2>Buy better, close to home</h2>
+          <p>Refilleries, secondhand stores, sustainable goods and solar companies, closest to Dunwoody first.</p>
           <p>
-            <Link href="/local-shops">Local shops</Link>
+            <Link href="/local-shops">Sustainable businesses</Link>
           </p>
         </div>
       </section>

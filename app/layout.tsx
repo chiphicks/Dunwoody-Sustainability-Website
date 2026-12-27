@@ -13,7 +13,7 @@ const body = Source_Sans_3({ subsets: ["latin"], variable: "--font-body" });
 export const metadata: Metadata = {
   title: { default: `${site.name}: ${site.tagline}`, template: `%s | ${site.name}` },
   description:
-    "Events, guides, grants, shops and ways to get involved in sustainability in Dunwoody, Georgia and nearby cities.",
+    "Events, guides, grants, businesses and ways to get involved in sustainability in Dunwoody, Georgia and nearby cities.",
   // Keeps search engines away until "launched" is set to true in content/site.json.
   robots: site.launched ? undefined : { index: false, follow: false },
 };

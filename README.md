@@ -1,6 +1,6 @@
 # Dunwoody Green Guide
 
-Events, guides, grants, shops and ways to get involved in Dunwoody, Georgia, and nearby cities.
+Events, guides, grants, businesses and ways to get involved in Dunwoody, Georgia, and nearby cities.
 
 ## How the site gets updated
 
@@ -19,7 +19,7 @@ You don't need to install anything to review or publish changes.
 | Site name, contact email, list of cities | `content/site.json` |
 | Events | `content/events.json` |
 | Policies and grants | `content/programs.json` |
-| Shops | `content/shops.json` |
+| Sustainable businesses | `content/shops.json` |
 | Groups and meetings | `content/groups.json` |
 | Photos | `content/gallery.json`, with the photo files in `public/gallery` |
 | Learn page guides | `content/guides.json` for titles and sources, `content/guides/` for the text |

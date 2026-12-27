@@ -36,30 +36,6 @@
     "lastChecked": "2026-12-27"
   },
   {
-    "id": "rei-perimeter",
-    "status": "verified",
-    "title": "REI Perimeter",
-    "summary": "Bike, ski and snowboard repair. REI members can also trade in and buy used outdoor gear here.",
-    "category": "repair",
-    "city": "Sandy Springs",
-    "address": "1165 Perimeter Center West, Suite 200",
-    "website": "https://www.rei.com/stores/perimeter",
-    "sourceUrl": "https://www.rei.com/stores/perimeter",
-    "lastChecked": "2026-12-27"
-  },
-  {
-    "id": "peachtree-bikes",
-    "status": "verified",
-    "title": "Peachtree Bikes",
-    "summary": "Bike tune-ups and repairs, from flat tires to restorations. Open Tuesday to Friday 10 a.m. to 6 p.m. and Saturday 10 a.m. to 5 p.m.",
-    "category": "repair",
-    "city": "Sandy Springs",
-    "address": "4540 Roswell Rd",
-    "website": "https://peachtreebikes.com/",
-    "sourceUrl": "https://peachtreebikes.com/pages/service",
-    "lastChecked": "2026-12-27"
-  },
-  {
     "id": "goodwill-dunwoody-donations",
     "status": "verified",
     "title": "Goodwill Dunwoody Donation Center",
@@ -129,6 +105,41 @@
     "address": "1116 Murphy Ave SW",
     "website": "https://www.lifecyclebuildingcenter.org/",
     "sourceUrl": "https://www.lifecyclebuildingcenter.org/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "better-tomorrow-solar",
+    "status": "verified",
+    "title": "Better Tomorrow Solar",
+    "summary": "Installs solar panels, batteries and home EV chargers for homes and businesses in Atlanta and the surrounding metro area. Free estimates. Office open Monday to Friday 9 a.m. to 5 p.m.",
+    "category": "solar",
+    "city": "Atlanta",
+    "address": "1074 Memorial Dr SE",
+    "website": "https://www.bettertomorrowsolar.com/",
+    "sourceUrl": "https://www.bettertomorrowsolar.com/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "cherry-street-energy",
+    "status": "verified",
+    "title": "Cherry Street Energy",
+    "summary": "For organizations such as businesses, schools and local governments, not homes. It builds, owns and maintains the solar system, and the customer buys the power at a fixed rate.",
+    "category": "solar",
+    "city": "Atlanta",
+    "address": "1000 Marietta St NW, Suite 290",
+    "website": "https://www.cherrystreet.com/",
+    "sourceUrl": "https://www.cherrystreet.com/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "sunpath-solar",
+    "status": "verified",
+    "title": "Sunpath Solar",
+    "summary": "Installs solar for homes, nonprofits and businesses. It also maintains and repairs systems, including ones installed by companies that have closed.",
+    "category": "solar",
+    "city": "Atlanta",
+    "website": "https://sunpath.solar/",
+    "sourceUrl": "https://www.solarpowerworldonline.com/suppliers/sunpath-solar/",
     "lastChecked": "2026-12-27"
   }
 ]

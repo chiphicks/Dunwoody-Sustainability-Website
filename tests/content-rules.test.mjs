@@ -69,6 +69,16 @@ test("bad dates and links are caught", () => {
   assert.match(check("events", { ...event, sorceUrl: "x" }), /doesn't use/);
 });
 
+test("only solar companies can leave out the address", () => {
+  const shop = {
+    id: "s", status: "verified", title: "S", summary: "S", category: "solar", city: event.city,
+    website: "https://example.com", sourceUrl: "https://example.com", lastChecked: event.lastChecked,
+  };
+  assert.equal(check("shops", shop), "");
+  assert.match(check("shops", { ...shop, category: "secondhand" }), /missing address/);
+  assert.match(check("shops", { ...shop, category: "repair" }), /Use one of/);
+});
+
 test("placeholders can't look like real listings", () => {
   const placeholder = { id: "p", status: "placeholder", title: "Placeholder event", summary: "x" };
   assert.equal(check("events", placeholder), "");

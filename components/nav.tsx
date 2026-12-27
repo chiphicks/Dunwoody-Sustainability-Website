@@ -9,7 +9,7 @@ const PAGES = [
   ["/events", "Events"],
   ["/learn", "Learn"],
   ["/policy-and-grants", "Policy & Grants"],
-  ["/local-shops", "Local Shops"],
+  ["/local-shops", "Sustainable Businesses"],
   ["/get-involved", "Get Involved"],
   ["/gallery", "Gallery"],
   ["/about-me", "About Anne"],
