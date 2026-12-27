@@ -23,7 +23,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 | `programs.json` | `level`, `kind`, `state`, `appliesTo` | `deadline` |
 | `shops.json` | `category`, `city`, `address`, `website` | |
 | `groups.json` | `city`, `signUpUrl` | |
-| `gallery.json` | `file`, `alt`, `credit`, `permission` | |
+| `gallery.json` | `file`, `alt`, `permission` | `title`, `credit` |
 | `guides.json` | `sources` (a list of `title` and `url`), `lastChecked` | |
 
 - **Times** are Dunwoody local time: `2027-04-10T09:00`, or `2027-04-10` for all day.
@@ -32,6 +32,9 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 - **`kind`**: grant, incentive, regulation, plan.
 - **`state`**: open, limited, ended, in effect, proposed.
 - **`category`**: refillery, sustainable goods, repair, secondhand.
+- **`title`** in the gallery is the caption. Leave it out to show a caption placeholder.
+- **`alt`** describes the photo for people who can't see it. Don't name anyone unless they agreed.
+- **Photo files** are public as soon as they reach GitHub. Get permission and remove location data first.
 - **`permission`** is `true` only when the photographer, and any recognizable person, has agreed to publication.
 
 An event leaves the site when its `end` passes, or at midnight on its last day if it has no end time. Repeating events need one item per confirmed date.

@@ -1,20 +1,30 @@
 [
   {
-    "id": "placeholder-photo-1",
-    "status": "placeholder",
-    "title": "Placeholder photo 1",
-    "summary": "A community photo will go here."
+    "id": "committee-table",
+    "status": "verified",
+    "file": "committee-table.jpg",
+    "alt": "Two people stand on either side of a Dunwoody Sustainability Committee information table at an outdoor market. The banner reads: Join us for a greener tomorrow.",
+    "permission": true
   },
   {
-    "id": "placeholder-photo-2",
-    "status": "placeholder",
-    "title": "Placeholder photo 2",
-    "summary": "A community photo will go here."
+    "id": "butterfly-wings-sculpture",
+    "status": "verified",
+    "file": "butterfly-wings-sculpture.jpg",
+    "alt": "Two people smile beside a tall metal sculpture of butterfly wings, decorated with painted flowers and leaves, in a newly mulched garden.",
+    "permission": true
   },
   {
-    "id": "placeholder-photo-3",
-    "status": "placeholder",
-    "title": "Placeholder photo 3",
-    "summary": "A community photo will go here."
+    "id": "qcells-group",
+    "status": "verified",
+    "file": "qcells-group.jpg",
+    "alt": "Nine people in orange safety vests and blue Qcells caps stand on the lawn outside a Qcells building.",
+    "permission": true
+  },
+  {
+    "id": "ribbon-cutting",
+    "status": "verified",
+    "file": "ribbon-cutting.jpg",
+    "alt": "Six people stand behind a green ribbon outside a brick building as one of them cuts it with large scissors.",
+    "permission": true
   }
 ]

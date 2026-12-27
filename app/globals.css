@@ -128,10 +128,11 @@ ul { padding-left: 1.2rem; }
 .prose h2 { margin-top: 2rem; }
 .prose li { max-width: 62ch; margin-bottom: 0.4rem; }
 
-.photos { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 2rem; padding-inline: 0; margin-block: 0; }
+.photos { list-style: none; columns: 3 17rem; column-gap: 2rem; padding-inline: 0; margin-block: 0; }
+.photos li { break-inside: avoid; margin-bottom: 2rem; }
+.photos img { display: block; width: 100%; height: auto; border-radius: 6px; }
 figure { margin: 0; }
-.frame { position: relative; aspect-ratio: 4 / 3; background: var(--mist); display: grid; place-items: center; border-radius: 6px; overflow: hidden; }
-.frame img { object-fit: cover; }
+.frame { aspect-ratio: 4 / 3; background: var(--mist); display: grid; place-items: center; border-radius: 6px; }
 figcaption { margin-top: 0.6rem; }
 
 footer { background: var(--pine); color: #fff; padding-block: 2.5rem; }
