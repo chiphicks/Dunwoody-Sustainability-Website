@@ -193,8 +193,10 @@ ul { padding-left: 1.2rem; }
 .contact > :last-child, .contact .placeholder-tag { margin-bottom: 0; }
 .contact h3 { margin-top: 1.5rem; }
 .about { display: flex; flex-wrap: wrap; gap: 2rem 3rem; align-items: flex-start; }
-.about img { display: block; width: 20rem; max-width: 100%; height: auto; border-radius: 6px; }
-.about > div { flex: 1 1 20rem; }
+.about-photos { display: grid; gap: 1.5rem; width: 20rem; max-width: 100%; }
+.about img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.about img + img { width: 65%; }
+.about-text { flex: 1 1 20rem; }
 .prose h2 { margin-top: 2rem; }
 .prose li { max-width: 62ch; margin-bottom: 0.4rem; }
 
