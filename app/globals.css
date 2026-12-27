@@ -7,7 +7,6 @@
   --line: #c4d5cd;
   --susan: #f4b90f;
   --aster: #5a3d94;
-  --aster-light: #a78bd6;
   --bark: #3b2417;
   color-scheme: light;
 }
@@ -78,12 +77,19 @@ ul { padding-left: 1.2rem; }
 .hero .button { background: var(--susan); color: var(--bark); font-weight: 650; text-decoration: none; padding: 0.7rem 1.4rem; border-radius: 6px; }
 .hero .button:hover { background: #ffcd3c; }
 .meadow { display: block; width: 100%; height: auto; }
-.meadow .stem { fill: none; stroke: #6fa287; stroke-width: 4; }
+.meadow .stem { fill: none; stroke: #6fa287; stroke-width: 3.5; }
 .meadow .leaf { fill: #4f8a6d; }
-.meadow .susan { fill: var(--susan); }
+.meadow .cone-petal { fill: #e58ac0; }
+.meadow .cone-petal.is-back { fill: #cf6ba6; }
+.meadow .cone { fill: #8f3d14; }
+.meadow .cone-tip { fill: #f59a3c; }
+.meadow .susan-petal { fill: var(--susan); stroke: #c98a00; stroke-width: 0.8; }
 .meadow .susan-eye { fill: var(--bark); }
-.meadow .aster { fill: var(--aster-light); }
-.meadow .aster-eye { fill: #ffdc6b; }
+.meadow .weed-petal { fill: #ff8a1f; }
+.meadow .weed-center { fill: #ffc04d; }
+.meadow .aster-petal { fill: #a48bea; }
+.meadow .aster-center { fill: #fbf3e4; }
+.meadow .aster-dot { fill: #9a4d7c; }
 .band { background: var(--mist); }
 .two-up { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
 
