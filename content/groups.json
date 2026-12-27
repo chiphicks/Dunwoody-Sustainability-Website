@@ -1,14 +1,42 @@
 [
   {
-    "id": "placeholder-volunteer",
-    "status": "placeholder",
-    "title": "Placeholder volunteer group",
-    "summary": "A local group that welcomes volunteers will go here, with a link to its own sign-up page."
+    "id": "nature-center-volunteers",
+    "status": "verified",
+    "title": "Dunwoody Nature Center volunteers",
+    "summary": "Care for trails and native plants on the second Saturday of each month. All ages are welcome, and children need an adult with them.",
+    "city": "Dunwoody",
+    "signUpUrl": "https://dunwoodynature.org/volunteer/",
+    "sourceUrl": "https://dunwoodynature.org/volunteer/",
+    "lastChecked": "2026-12-27"
   },
   {
-    "id": "placeholder-meeting",
-    "status": "placeholder",
-    "title": "Placeholder public meeting",
-    "summary": "A public meeting where residents can speak up will go here, with a link to the official schedule."
+    "id": "dunwoody-vips",
+    "status": "verified",
+    "title": "Dunwoody Volunteers in Public Service",
+    "summary": "Register with the city to help at events and with local nonprofits, and get a monthly email of volunteer opportunities.",
+    "city": "Dunwoody",
+    "signUpUrl": "https://www.dunwoodyga.gov/community/volunteer-dunwoody-vips",
+    "sourceUrl": "https://www.dunwoodyga.gov/community/volunteer-dunwoody-vips",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "sustainability-committee",
+    "status": "verified",
+    "title": "Dunwoody Sustainability Committee meetings",
+    "summary": "This city committee advises City Council. It meets on the second Thursday of each month at 8 a.m. in the Georgetown Room at City Hall, 4800 Ashford Dunwoody Rd.",
+    "city": "Dunwoody",
+    "signUpUrl": "https://www.dunwoodyga.gov/government/departments/community-development/about/sustainability-committee",
+    "sourceUrl": "https://www.dunwoodyga.gov/government/departments/community-development/about/sustainability-committee",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "trees-atlanta",
+    "status": "verified",
+    "title": "Trees Atlanta volunteers",
+    "summary": "Plant and care for trees across metro Atlanta. The calendar lists projects most days of the week.",
+    "city": "Atlanta",
+    "signUpUrl": "https://www.treesatlanta.org/get-involved/events/",
+    "sourceUrl": "https://www.treesatlanta.org/get-involved/events/",
+    "lastChecked": "2026-12-27"
   }
 ]

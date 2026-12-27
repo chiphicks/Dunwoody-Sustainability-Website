@@ -22,14 +22,14 @@ export default function GetInvolved() {
         </section>
         <section>
           <h2>Groups and meetings</h2>
-          <p>Sign-up links go to each organizer&apos;s own page.</p>
+          <p>Links go to each organizer&apos;s own page.</p>
           <ul className="rows">
             {allGroups.map((group) => (
               <Item key={group.id} title={group.title} placeholder={group.status === "placeholder"} label={group.city}>
                 <p>{group.summary}</p>
                 {group.signUpUrl && (
                   <p>
-                    <a href={group.signUpUrl}>Sign up with {group.title}</a>
+                    <a href={group.signUpUrl}>Visit {group.title}</a>
                   </p>
                 )}
                 <Source url={group.sourceUrl} checked={group.lastChecked} />
