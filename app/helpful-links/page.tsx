@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SocialLinks } from "@/components/social-links";
 import { PageHeader, PlaceholderTag } from "@/components/ui";
 import { allLinks } from "@/lib/content";
 import { formatDate } from "@/lib/dates";
@@ -25,10 +26,7 @@ export default function HelpfulLinks() {
                   <h3>{url ? <a href={url}>{title}</a> : title}</h3>
                   <p>{summary}</p>
                   {(facebook || instagram) && (
-                    <p className="social">
-                      {facebook && <a href={facebook} aria-label={`Facebook: ${title}`}>Facebook</a>}
-                      {instagram && <a href={instagram} aria-label={`Instagram: ${title}`}>Instagram</a>}
-                    </p>
+                    <SocialLinks owner={title} links={{ Facebook: facebook, Instagram: instagram }} />
                   )}
                   {lastChecked && (
                     <p className="source">

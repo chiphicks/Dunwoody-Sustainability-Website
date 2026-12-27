@@ -3,6 +3,7 @@ import Image from "next/image";
 import Markdown from "react-markdown";
 import { ContactEmail } from "@/components/contact";
 import { WildflowerBand } from "@/components/meadow";
+import { SocialLinks } from "@/components/social-links";
 import { PageHeader } from "@/components/ui";
 import { aboutText, site } from "@/lib/content";
 import portrait from "@/public/about/anne-hicks.jpg";
@@ -58,13 +59,7 @@ export default async function AboutMe() {
             <ContactEmail />
           </p>
           <h3>Follow {name}</h3>
-          <p className="social">
-            {Object.entries(social).map(([network, url]) => (
-              <a key={network} href={url} aria-label={`${network}: ${name}`}>
-                {network}
-              </a>
-            ))}
-          </p>
+          <SocialLinks owner={name} links={social} />
         </section>
       </div>
     </>
