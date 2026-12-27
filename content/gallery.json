@@ -1,0 +1,20 @@
+[
+  {
+    "id": "placeholder-photo-1",
+    "status": "placeholder",
+    "title": "Placeholder photo 1",
+    "summary": "A community photo will go here."
+  },
+  {
+    "id": "placeholder-photo-2",
+    "status": "placeholder",
+    "title": "Placeholder photo 2",
+    "summary": "A community photo will go here."
+  },
+  {
+    "id": "placeholder-photo-3",
+    "status": "placeholder",
+    "title": "Placeholder photo 3",
+    "summary": "A community photo will go here."
+  }
+]

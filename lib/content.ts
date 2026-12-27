@@ -1,0 +1,55 @@
+import { readFile } from "node:fs/promises";
+import path from "node:path";
+import events from "@/content/events.json";
+import gallery from "@/content/gallery.json";
+import groups from "@/content/groups.json";
+import guides from "@/content/guides.json";
+import programs from "@/content/programs.json";
+import shops from "@/content/shops.json";
+import siteFile from "@/content/site.json";
+
+type Base = { id: string; status: "verified" | "placeholder"; title: string; summary: string };
+// Placeholders leave these out. The content check makes sure verified items have them.
+type Sourced = { sourceUrl?: string; lastChecked?: string };
+
+export type SiteEvent = Base & Sourced & {
+  city: string;
+  start?: string;
+  end?: string;
+  place?: string;
+  organizer?: string;
+};
+export type Program = Base & Sourced & {
+  level: "local" | "state" | "national";
+  kind?: string;
+  state?: string;
+  appliesTo?: string;
+  deadline?: string;
+};
+export type Shop = Base & Sourced & { category: string; city?: string; address?: string; website?: string };
+export type Group = Base & Sourced & { city?: string; signUpUrl?: string };
+export type Photo = Partial<Base> & { id: string; title: string; status: Base["status"]; file?: string; alt?: string; credit?: string };
+export type Guide = Base & { lastChecked?: string; sources?: { title: string; url: string }[] };
+type Site = {
+  name: string;
+  tagline: string;
+  launched: boolean;
+  contact: { name: string; role: string; email: string | null };
+  cities: Record<string, string[]>;
+};
+
+export const site = siteFile as Site;
+export const allEvents = events as SiteEvent[];
+export const allPrograms = programs as Program[];
+export const allShops = shops as Shop[];
+export const allGroups = groups as Group[];
+export const allPhotos = gallery as Photo[];
+export const allGuides = guides as Guide[];
+
+export function areaOf(city: string) {
+  return Object.keys(site.cities).find((area) => site.cities[area].includes(city));
+}
+
+export function guideText(id: string) {
+  return readFile(path.join(process.cwd(), "content", "guides", `${id}.md`), "utf8");
+}

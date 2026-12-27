@@ -1,0 +1,14 @@
+[
+  {
+    "id": "placeholder-volunteer",
+    "status": "placeholder",
+    "title": "Placeholder volunteer group",
+    "summary": "A local group that welcomes volunteers will go here, with a link to its own sign-up page."
+  },
+  {
+    "id": "placeholder-meeting",
+    "status": "placeholder",
+    "title": "Placeholder public meeting",
+    "summary": "A public meeting where residents can speak up will go here, with a link to the official schedule."
+  }
+]

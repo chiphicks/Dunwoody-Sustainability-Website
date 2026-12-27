@@ -1,0 +1,23 @@
+[
+  {
+    "id": "placeholder-dunwoody",
+    "status": "placeholder",
+    "title": "Placeholder Dunwoody event",
+    "summary": "A confirmed Dunwoody event will go here, with its date, place and organizer.",
+    "city": "Dunwoody"
+  },
+  {
+    "id": "placeholder-nearby",
+    "status": "placeholder",
+    "title": "Placeholder neighboring city event",
+    "summary": "A confirmed event from a neighboring city will go here.",
+    "city": "Decatur"
+  },
+  {
+    "id": "placeholder-atlanta",
+    "status": "placeholder",
+    "title": "Placeholder Atlanta event",
+    "summary": "A confirmed Atlanta event will go here.",
+    "city": "Atlanta"
+  }
+]

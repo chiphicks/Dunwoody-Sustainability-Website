@@ -1,1 +1,1 @@
-{ "$schema": "https://openapi.vercel.sh/vercel.json", "git": { "deploymentEnabled": { "main": false } } }
+{ "$schema": "https://openapi.vercel.sh/vercel.json", "framework": "nextjs" }

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "placeholder-refillery",
+    "status": "placeholder",
+    "title": "Placeholder refillery",
+    "summary": "A shop where you refill your own containers will go here once its address is confirmed.",
+    "category": "refillery"
+  },
+  {
+    "id": "placeholder-goods",
+    "status": "placeholder",
+    "title": "Placeholder sustainable goods shop",
+    "summary": "A shop selling lower-waste goods will go here once its address is confirmed.",
+    "category": "sustainable goods"
+  },
+  {
+    "id": "placeholder-repair",
+    "status": "placeholder",
+    "title": "Placeholder repair shop",
+    "summary": "A shop that repairs things will go here once its address is confirmed.",
+    "category": "repair"
+  },
+  {
+    "id": "placeholder-secondhand",
+    "status": "placeholder",
+    "title": "Placeholder secondhand shop",
+    "summary": "A resale or thrift shop will go here once its address is confirmed.",
+    "category": "secondhand"
+  }
+]

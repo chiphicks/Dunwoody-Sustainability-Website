@@ -1,0 +1,37 @@
+# Content rules
+
+Never invent an event, business, law, grant, date or quote. If it can't be confirmed on a page you opened, use a placeholder or leave it out.
+
+## Every item
+
+- `id`: lowercase letters, numbers and dashes, never reused.
+- `status`: `verified` or `placeholder`.
+- `title` and `summary`: plain language, one or two sentences.
+
+A verified item in any list except the gallery and guides also needs:
+
+- `sourceUrl`: the `https://` page that confirms it. Prefer the organizer's or agency's own page.
+- `lastChecked`: the date someone last opened that page and confirmed the details, as `YYYY-MM-DD`.
+
+A placeholder's title starts with "Placeholder", except for guides. It has no dates, addresses or links.
+
+## Extra fields for verified items
+
+| File | Required | Optional |
+| --- | --- | --- |
+| `events.json` | `start`, `city`, `place`, `organizer` | `end` |
+| `programs.json` | `level`, `kind`, `state`, `appliesTo` | `deadline` |
+| `shops.json` | `category`, `city`, `address`, `website` | |
+| `groups.json` | `city`, `signUpUrl` | |
+| `gallery.json` | `file`, `alt`, `credit`, `permission` | |
+| `guides.json` | `sources` (a list of `title` and `url`), `lastChecked` | |
+
+- **Times** are Dunwoody local time: `2027-04-10T09:00`, or `2027-04-10` for all day.
+- **`city`** must be listed in `site.json`, which also sets its area.
+- **`level`**: local, state, national.
+- **`kind`**: grant, incentive, regulation, plan.
+- **`state`**: open, limited, ended, in effect, proposed.
+- **`category`**: refillery, sustainable goods, repair, secondhand.
+- **`permission`** is `true` only when the photographer, and any recognizable person, has agreed to publication.
+
+An event leaves the site when its `end` passes, or at midnight on its last day if it has no end time. Repeating events need one item per confirmed date.

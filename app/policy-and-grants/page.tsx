@@ -1,0 +1,61 @@
+import type { Metadata } from "next";
+import { connection } from "next/server";
+import { Item, PageHeader, Source } from "@/components/ui";
+import { allPrograms } from "@/lib/content";
+import { todayInDunwoody } from "@/lib/content-rules.mjs";
+import { formatDate } from "@/lib/dates";
+
+export const metadata: Metadata = { title: "Policy & Grants" };
+
+const LEVELS = [
+  ["local", "Local", "Dunwoody and DeKalb County"],
+  ["state", "State", "Georgia"],
+  ["national", "National", "United States"],
+] as const;
+
+export default async function PolicyAndGrants() {
+  await connection(); // Build this page for each visit, so passed deadlines are marked on time.
+  const today = todayInDunwoody(new Date());
+
+  return (
+    <>
+      <PageHeader title="Policy & Grants">
+        Rules, plans and funding that affect Dunwoody residents. Always confirm the details on the official page.
+      </PageHeader>
+      <div className="wrap section">
+        {LEVELS.map(([level, title, area]) => {
+          const programs = allPrograms.filter((program) => program.level === level);
+          return (
+            <section key={level}>
+              <h2>{title}</h2>
+              <p>{area}</p>
+              {programs.length === 0 && <p className="empty">Nothing confirmed here yet.</p>}
+              <ul className="rows">
+                {programs.map((program) => {
+                  const closed = program.deadline !== undefined && program.deadline < today;
+                  return (
+                    <Item
+                      key={program.id}
+                      title={program.title}
+                      placeholder={program.status === "placeholder"}
+                      label={program.kind && `${program.kind}: ${closed ? "deadline passed" : program.state}`}
+                    >
+                      <p>{program.summary}</p>
+                      {program.appliesTo && <p>Who it applies to: {program.appliesTo}</p>}
+                      {program.deadline && (
+                        <p>
+                          Deadline: <time dateTime={program.deadline}>{formatDate(program.deadline)}</time>
+                        </p>
+                      )}
+                      <Source url={program.sourceUrl} checked={program.lastChecked} />
+                    </Item>
+                  );
+                })}
+              </ul>
+            </section>
+          );
+        })}
+      </div>
+    </>
+  );
+}

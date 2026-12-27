@@ -1,0 +1,38 @@
+[
+  {
+    "id": "native-plants",
+    "status": "placeholder",
+    "title": "Native plants",
+    "summary": "Which plants belong here, and how to start a small patch."
+  },
+  {
+    "id": "composting",
+    "status": "placeholder",
+    "title": "Composting",
+    "summary": "Turning kitchen scraps and leaves into soil, with or without a yard."
+  },
+  {
+    "id": "recycling",
+    "status": "placeholder",
+    "title": "Recycling",
+    "summary": "What goes in the bin here, and where to take everything else."
+  },
+  {
+    "id": "energy-efficiency",
+    "status": "placeholder",
+    "title": "Energy efficiency",
+    "summary": "Ways to use less energy at home, from quick fixes to bigger projects."
+  },
+  {
+    "id": "electric-vehicles",
+    "status": "placeholder",
+    "title": "Electric vehicles",
+    "summary": "Charging, costs and what to know before you switch."
+  },
+  {
+    "id": "solar",
+    "status": "placeholder",
+    "title": "Solar",
+    "summary": "How home solar works in Georgia and what to ask an installer."
+  }
+]

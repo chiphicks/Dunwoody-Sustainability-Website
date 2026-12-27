@@ -1,0 +1,27 @@
+{
+  "name": "Dunwoody Sustainability",
+  "tagline": "Local ways to live lighter in Dunwoody, Georgia",
+  "launched": false,
+  "contact": {
+    "name": "Anne Hicks",
+    "role": "Sustainability Advocate",
+    "email": null
+  },
+  "cities": {
+    "Dunwoody": [
+      "Dunwoody"
+    ],
+    "Nearby": [
+      "Sandy Springs",
+      "Brookhaven",
+      "Chamblee",
+      "Doraville",
+      "Peachtree Corners",
+      "Decatur",
+      "Avondale Estates"
+    ],
+    "Atlanta": [
+      "Atlanta"
+    ]
+  }
+}

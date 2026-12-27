@@ -1,0 +1,23 @@
+[
+  {
+    "id": "placeholder-local",
+    "status": "placeholder",
+    "title": "Placeholder local policy",
+    "summary": "A Dunwoody or DeKalb County plan, rule or grant will go here after its official page is checked.",
+    "level": "local"
+  },
+  {
+    "id": "placeholder-state",
+    "status": "placeholder",
+    "title": "Placeholder Georgia program",
+    "summary": "A State of Georgia program or rule will go here after its official page is checked.",
+    "level": "state"
+  },
+  {
+    "id": "placeholder-national",
+    "status": "placeholder",
+    "title": "Placeholder national program",
+    "summary": "A federal program or rule will go here after its official page is checked.",
+    "level": "national"
+  }
+]
