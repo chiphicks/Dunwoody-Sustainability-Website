@@ -14,6 +14,7 @@ You don't need to install anything to review or publish changes.
 
 | To change | Edit |
 | --- | --- |
+| Anne's profile on the About Me page | `content/about.md` |
 | Site name, contact email, list of cities | `content/site.json` |
 | Events | `content/events.json` |
 | Policies and grants | `content/programs.json` |

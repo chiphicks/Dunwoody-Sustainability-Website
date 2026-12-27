@@ -1,25 +1,14 @@
 import type { Metadata } from "next";
-import { ContactEmail } from "@/components/contact";
 import { Item, PageHeader, Source } from "@/components/ui";
-import { allGroups, site } from "@/lib/content";
+import { allGroups } from "@/lib/content";
 
 export const metadata: Metadata = { title: "Get Involved" };
 
 export default function GetInvolved() {
   return (
     <>
-      <PageHeader title="Get Involved">Write to us, join a local group, or speak up at a public meeting.</PageHeader>
+      <PageHeader title="Get Involved">Join a local group or speak up at a public meeting.</PageHeader>
       <div className="wrap section">
-        <section className="contact">
-          <h2>Email {site.contact.name}</h2>
-          <p>
-            {site.contact.name} is a {site.contact.role}. Write with a question, an idea, or an event or shop we should
-            list.
-          </p>
-          <p>
-            <ContactEmail />
-          </p>
-        </section>
         <section>
           <h2>Groups and meetings</h2>
           <p>Links go to each organizer&apos;s own page.</p>

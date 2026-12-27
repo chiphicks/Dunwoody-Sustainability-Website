@@ -12,6 +12,7 @@ const PAGES = [
   ["/local-shops", "Local Shops"],
   ["/get-involved", "Get Involved"],
   ["/gallery", "Gallery"],
+  ["/about-me", "About Me"],
 ] as const;
 
 export function Nav() {
