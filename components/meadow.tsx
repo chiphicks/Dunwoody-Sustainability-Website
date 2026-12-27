@@ -24,7 +24,7 @@ function Leaf({ x, y, length, angle, width = 9 }: Point & { length: number; angl
 }
 
 /** Drooping pink-purple petals under a tall, spiny, coppery cone. */
-function Coneflower({ x, y }: Point) {
+export function Coneflower({ x, y }: Point) {
   return (
     <g>
       <Stem x={x} y={y} />
@@ -51,7 +51,7 @@ function Coneflower({ x, y }: Point) {
 }
 
 /** Many small flowers on one branching plant, each with eight short, broad petals. */
-function BrownEyedSusan({ x, y }: Point) {
+export function BrownEyedSusan({ x, y }: Point) {
   const flowers = [
     { x, y },
     { x: x - 36, y: y + 38 },
@@ -84,7 +84,7 @@ function BrownEyedSusan({ x, y }: Point) {
 }
 
 /** Low, with narrow leaves and flat-topped clusters of tiny orange flowers. */
-function ButterflyWeed({ x, y }: Point) {
+export function ButterflyWeed({ x, y }: Point) {
   const heads = [
     { x: x - 30, y: y + 14 },
     { x, y },
@@ -120,7 +120,7 @@ function ButterflyWeed({ x, y }: Point) {
 }
 
 /** Narrow blue-violet petals around a pale center. */
-function GeorgiaAster({ x, y }: Point) {
+export function GeorgiaAster({ x, y }: Point) {
   const flowers = [
     { x, y },
     { x: x + 34, y: y + 46 },

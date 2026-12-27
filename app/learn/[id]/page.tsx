@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Markdown from "react-markdown";
+import { BandArt } from "@/components/band-art";
 import { PageHeader } from "@/components/ui";
 import { allGuides, guideText } from "@/lib/content";
 import { formatDate } from "@/lib/dates";
@@ -25,7 +26,7 @@ export default async function GuidePage({ params }: PageProps<"/learn/[id]">) {
 
   return (
     <>
-      <PageHeader title={guide.title}>{guide.summary}</PageHeader>
+      <PageHeader title={guide.title} art={<BandArt scene="learn" />}>{guide.summary}</PageHeader>
       <article className="wrap section prose">
         {guide.status === "placeholder" && (
           <p className="placeholder-tag">Placeholder, guide not written yet</p>

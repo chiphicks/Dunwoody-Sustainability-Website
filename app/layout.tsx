@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import { Bricolage_Grotesque, Source_Sans_3 } from "next/font/google";
+import Image from "next/image";
 import Link from "next/link";
 import { ContactEmail } from "@/components/contact";
 import { Nav } from "@/components/nav";
 import { SearchBar } from "@/components/search-bar";
 import { site } from "@/lib/content";
+import logo from "./icon.svg";
 import "./globals.css";
 
 const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-display" });
@@ -28,6 +30,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <header className="site-header">
           <div className="wrap">
             <Link href="/" className="site-name">
+              <Image src={logo} alt="" width={40} height={40} />
               {site.name}
             </Link>
             <SearchBar />

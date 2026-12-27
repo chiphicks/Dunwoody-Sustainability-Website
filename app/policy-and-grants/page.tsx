@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { connection } from "next/server";
+import { BandArt } from "@/components/band-art";
 import { Item, PageHeader, Source } from "@/components/ui";
 import { allPrograms } from "@/lib/content";
 import { todayInDunwoody } from "@/lib/content-rules.mjs";
@@ -19,7 +20,7 @@ export default async function PolicyAndGrants() {
 
   return (
     <>
-      <PageHeader title="Policy & Grants">
+      <PageHeader title="Policy & Grants" art={<BandArt scene="policy" />}>
         Rules, plans and funding that affect Dunwoody residents. Always confirm the details on the official page.
       </PageHeader>
       <div className="wrap section">
@@ -30,7 +31,7 @@ export default async function PolicyAndGrants() {
               <h2>{title}</h2>
               <p>{area}</p>
               {programs.length === 0 && <p className="empty">Nothing confirmed here yet.</p>}
-              <ul className="rows">
+              <ul className="cards">
                 {programs.map((program) => {
                   const closed = program.deadline !== undefined && program.deadline < today;
                   return (

@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
-import Image, { type StaticImageData } from "next/image";
+import type { StaticImageData } from "next/image";
+import { BandArt } from "@/components/band-art";
+import { PhotoGrid } from "@/components/photo-grid";
 import { PageHeader } from "@/components/ui";
 import { allPhotos } from "@/lib/content";
 
@@ -12,31 +14,16 @@ async function loadPhoto(file: string): Promise<StaticImageData> {
 
 export default async function Gallery() {
   const photos = await Promise.all(
-    allPhotos.map(async (photo) => ({ ...photo, image: photo.file ? await loadPhoto(photo.file) : null })),
+    allPhotos.map(async ({ id, title, alt, credit, file }) => ({
+      id, title, alt, credit,
+      image: file ? await loadPhoto(file) : null,
+    })),
   );
 
   return (
     <>
-      <PageHeader title="Gallery">Photos from the community, shared with permission.</PageHeader>
-      <ul className="wrap section photos">
-        {photos.map((photo) => (
-          <li key={photo.id}>
-            <figure>
-              {photo.image ? (
-                <Image src={photo.image} alt={photo.alt ?? ""} sizes="(max-width: 640px) 100vw, 360px" />
-              ) : (
-                <div className="frame">
-                  <p className="placeholder-tag">Placeholder, photo to come</p>
-                </div>
-              )}
-              <figcaption>
-                {photo.title ?? <span className="placeholder-tag">Placeholder: caption to come</span>}
-                {photo.credit && <span> Photo: {photo.credit}</span>}
-              </figcaption>
-            </figure>
-          </li>
-        ))}
-      </ul>
+      <PageHeader title="Gallery" art={<BandArt scene="gallery" />}>Photos from the community, shared with permission.</PageHeader>
+      <PhotoGrid photos={photos} />
     </>
   );
 }

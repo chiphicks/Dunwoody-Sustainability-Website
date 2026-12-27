@@ -33,7 +33,7 @@ export default async function Home() {
         </div>
       </section>
 
-      <section className="wrap section">
+      <section className="wrap section coming-up">
         <h2>Coming up</h2>
         <EventList events={next} />
         <p>

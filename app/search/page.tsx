@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { BandArt } from "@/components/band-art";
 import { PageHeader, PlaceholderTag } from "@/components/ui";
 import { aboutText, allEvents, allGroups, allGuides, allLinks, allPrograms, allShops, guideText, site } from "@/lib/content";
 import { upcoming } from "@/lib/content-rules.mjs";
@@ -96,7 +97,7 @@ export default async function Search({ searchParams }: PageProps<"/search">) {
 
   return (
     <>
-      <PageHeader title="Search">
+      <PageHeader title="Search" art={<BandArt scene="search" />}>
         {query
           ? `${results.length} ${results.length === 1 ? "result" : "results"} for “${query}”`
           : "Type a word in the search bar, such as compost, solar or Decatur."}

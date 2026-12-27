@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { BandArt } from "@/components/band-art";
 import { PageHeader } from "@/components/ui";
 import { allGuides } from "@/lib/content";
 
@@ -8,7 +9,7 @@ export const metadata: Metadata = { title: "Learn" };
 export default function Learn() {
   return (
     <>
-      <PageHeader title="Learn">Practical help for homes, yards and apartments in Dunwoody.</PageHeader>
+      <PageHeader title="Learn" art={<BandArt scene="learn" />}>Practical help for homes, yards and apartments in Dunwoody.</PageHeader>
       <div className="wrap section">
         <ul className="guide-links">
           {allGuides.map((guide) => (

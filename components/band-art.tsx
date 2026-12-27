@@ -1,0 +1,100 @@
+import type { ReactNode } from "react";
+import { BrownEyedSusan, ButterflyWeed, Coneflower, GeorgiaAster } from "@/components/meadow";
+import { BoxTurtle, BumbleBee, Cardinal, Hummingbird, Monarch, Pine, RedOak, Swallowtail } from "@/components/wildlife";
+
+/** Sets wildflowers, which are drawn with their roots at y = 360, onto the hill. */
+function Flowers({ children }: { children: ReactNode }) {
+  return <g transform="translate(0 -52) scale(0.72)">{children}</g>;
+}
+
+// One scene for each page, from the plants and animals in the Home page drawing.
+const SCENES = {
+  events: (
+    <>
+      <Flowers>
+        <ButterflyWeed x={92} y={222} />
+        <ButterflyWeed x={222} y={182} />
+        <ButterflyWeed x={352} y={232} />
+      </Flowers>
+      <Monarch x={92} y={62} scale={0.95} turn={-20} />
+      <Monarch x={246} y={62} scale={0.7} turn={26} />
+    </>
+  ),
+  learn: (
+    <>
+      <Flowers>
+        <Coneflower x={106} y={160} />
+        <Coneflower x={226} y={112} />
+        <Coneflower x={346} y={176} />
+      </Flowers>
+      <BumbleBee x={78} y={32} turn={-10} />
+    </>
+  ),
+  policy: (
+    <>
+      <Pine x={222} y={206} scale={1.05} />
+      <Pine x={272} y={206} scale={0.8} />
+      <Pine x={176} y={206} scale={0.7} />
+      <BoxTurtle x={104} y={208} scale={1.35} />
+    </>
+  ),
+  businesses: (
+    <>
+      <Flowers>
+        <BrownEyedSusan x={128} y={150} />
+        <BrownEyedSusan x={262} y={110} />
+        <BrownEyedSusan x={384} y={172} />
+      </Flowers>
+      <Swallowtail x={284} y={32} scale={0.72} turn={20} />
+    </>
+  ),
+  involved: (
+    <>
+      <Flowers>
+        <GeorgiaAster x={70} y={176} />
+        <GeorgiaAster x={176} y={112} />
+        <GeorgiaAster x={282} y={150} />
+        <GeorgiaAster x={376} y={196} />
+      </Flowers>
+      <BumbleBee x={64} y={44} scale={0.85} turn={-8} />
+      <BumbleBee x={196} y={32} scale={0.7} turn={10} />
+    </>
+  ),
+  links: (
+    <>
+      <Flowers>
+        <ButterflyWeed x={76} y={226} />
+        <Coneflower x={170} y={146} />
+        <ButterflyWeed x={262} y={240} />
+      </Flowers>
+      <Hummingbird x={206} y={66} scale={1.1} />
+    </>
+  ),
+  gallery: (
+    <>
+      <g transform="translate(-70 -4) scale(0.36)">
+        <RedOak />
+      </g>
+      <Cardinal x={74} y={103} scale={0.55} />
+    </>
+  ),
+  search: (
+    <>
+      <Pine x={196} y={206} scale={0.9} />
+      <Pine x={250} y={206} scale={1.1} />
+      <path className="trunk" d="M82 146 H132 L140 212 H74 Z" />
+      <Cardinal x={106} y={139} scale={0.9} />
+    </>
+  ),
+};
+
+/** The drawing at the right of a page's green band. It is decoration, so screen readers skip it. */
+export function BandArt({ scene }: { scene: keyof typeof SCENES }) {
+  return (
+    <svg className="meadow band-art" viewBox="0 0 320 220" aria-hidden="true">
+      <path className="band-hill" d="M-1600 200 C-1000 178 -500 206 0 194 C120 190 220 200 320 192 C900 178 1500 204 2200 190 V240 H-1600 Z" />
+      {SCENES[scene]}
+      <path className="band-hill-near" d="M-1600 210 C-900 198 -400 214 0 205 C100 202 220 210 320 204 C900 194 1500 212 2200 202 V240 H-1600 Z" />
+    </svg>
+  );
+}

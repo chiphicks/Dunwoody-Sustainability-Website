@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { BandArt } from "@/components/band-art";
 import { Item, PageHeader, Source } from "@/components/ui";
 import { allShops, areaOf, site } from "@/lib/content";
 
@@ -18,7 +19,7 @@ const distance = (city?: string) => (city ? AREAS.indexOf(areaOf(city) ?? "") : 
 export default function GreenBusinesses() {
   return (
     <>
-      <PageHeader title="Green Businesses">
+      <PageHeader title="Green Businesses" art={<BandArt scene="businesses" />}>
         Places to refill, reuse, go solar and grow a greener yard, with the closest to Dunwoody first.
       </PageHeader>
       <div className="wrap section">
@@ -30,7 +31,7 @@ export default function GreenBusinesses() {
             <section key={category}>
               <h2>{title}</h2>
               {shops.length === 0 && <p className="empty">Nothing confirmed here yet.</p>}
-              <ul className="rows">
+              <ul className="cards">
                 {shops.map((shop) => (
                   <Item
                     key={shop.id}

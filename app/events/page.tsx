@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { EventList } from "@/components/event-list";
+import { BandArt } from "@/components/band-art";
 import { PageHeader } from "@/components/ui";
 import { allEvents, areaName, areaOf, site } from "@/lib/content";
 import { upcoming } from "@/lib/content-rules.mjs";
@@ -18,7 +19,7 @@ export default async function Events({ searchParams }: PageProps<"/events">) {
 
   return (
     <>
-      <PageHeader title="Events">
+      <PageHeader title="Events" art={<BandArt scene="events" />}>
         Dunwoody first, then nearby cities, Atlanta, the rest of Georgia and online. Check the organizer&apos;s page before you go.
       </PageHeader>
       <div className="wrap section">

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SocialLinks } from "@/components/social-links";
+import { BandArt } from "@/components/band-art";
 import { PageHeader, PlaceholderTag } from "@/components/ui";
 import { allLinks } from "@/lib/content";
 import { formatDate } from "@/lib/dates";
@@ -14,12 +15,12 @@ const CATEGORIES = [
 export default function HelpfulLinks() {
   return (
     <>
-      <PageHeader title="Helpful Links">Groups, resources and government offices to follow and learn from.</PageHeader>
+      <PageHeader title="Helpful Links" art={<BandArt scene="links" />}>Groups, resources and government offices to follow and learn from.</PageHeader>
       <div className="wrap section">
         {CATEGORIES.map(([category, heading]) => (
           <section key={category}>
             <h2>{heading}</h2>
-            <ul className="rows">
+            <ul className="cards">
               {allLinks.filter((link) => link.category === category).map(({ id, status, title, summary, url, facebook, instagram, lastChecked }) => (
                 <li key={id} id={id} className={status === "placeholder" ? "item is-placeholder" : "item"}>
                   {status === "placeholder" && <PlaceholderTag />}
