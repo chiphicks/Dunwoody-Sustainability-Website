@@ -43,9 +43,9 @@ const SCENES = {
       <Flowers>
         <BrownEyedSusan x={128} y={150} />
         <BrownEyedSusan x={262} y={110} />
-        <BrownEyedSusan x={384} y={172} />
+        <BrownEyedSusan x={384} y={206} />
       </Flowers>
-      <Swallowtail x={284} y={32} scale={0.72} turn={20} />
+      <Swallowtail x={282} y={42} scale={0.64} turn={16} />
     </>
   ),
   involved: (
