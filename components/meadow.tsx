@@ -1,4 +1,4 @@
-import { BoxTurtle, BumbleBee, Cardinal, Dogwood, Hummingbird, Monarch, Pine, Swallowtail } from "@/components/wildlife";
+import { BoxTurtle, BumbleBee, Cardinal, Hummingbird, Monarch, Pine, RedOak, Swallowtail } from "@/components/wildlife";
 
 // Four wildflowers native to Georgia, drawn to be recognizable:
 // purple coneflower (Echinacea purpurea), brown-eyed Susan (Rudbeckia triloba),
@@ -148,6 +148,18 @@ function GeorgiaAster({ x, y }: Point) {
   );
 }
 
+/** A bright disc with long and short rays. */
+function Sun({ x, y }: Point) {
+  return (
+    <g className="sun" transform={`translate(${x} ${y})`}>
+      <circle r="47" />
+      {range(16).map((i) => (
+        <path key={i} transform={`rotate(${i * 22.5})`} d={i % 2 ? "M-5 -60 L0 -82 L5 -60 Z" : "M-7 -60 L0 -106 L7 -60 Z"} />
+      ))}
+    </g>
+  );
+}
+
 const PINES = [
   [-300, 0.7], [-255, 0.55], [-96, 0.72], [-50, 0.95], [6, 0.7], [60, 0.85],
   [330, 0.6], [372, 0.78], [690, 0.8], [745, 0.65],
@@ -163,17 +175,15 @@ export function Meadow() {
       className="meadow"
       viewBox="0 0 640 600"
       role="img"
-      aria-label="Drawing of a sunny Georgia meadow. A cardinal sits in a flowering dogwood while a hummingbird, two butterflies and a bumble bee visit purple coneflowers, brown-eyed Susans, butterfly weed and Georgia asters. A box turtle walks below, with pines on the hills behind."
+      aria-label="Drawing of a sunny Georgia meadow. A cardinal sits in a red oak while a hummingbird, two butterflies and a bumble bee visit purple coneflowers, brown-eyed Susans, butterfly weed and Georgia asters. A box turtle walks below, with pines on the hills behind."
     >
-      <circle className="sun-glow" cx="196" cy="168" r="118" />
-      <circle className="sun-glow" cx="196" cy="168" r="86" />
-      <circle className="sun" cx="196" cy="168" r="56" />
+      <Sun x={196} y={168} />
       {PINES.map(([x, scale]) => (
         <Pine key={x} x={x} y={490} scale={scale} />
       ))}
       <path className="hill-far" d="M-1600 500 C-1200 440 -900 520 -560 486 C-300 460 -120 500 80 466 C260 436 420 480 620 456 C900 430 1300 490 2200 460 V620 H-1600 Z" />
       <path className="hill-mid" d="M-1600 540 C-1000 510 -500 560 -160 536 C80 520 240 500 420 516 C640 530 1000 490 2200 520 V620 H-1600 Z" />
-      <Dogwood />
+      <RedOak />
       <Cardinal x={424} y={294} scale={0.95} />
       <g transform="translate(4 331) scale(0.72)">
         <GeorgiaAster x={52} y={140} />

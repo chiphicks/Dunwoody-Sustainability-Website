@@ -1,6 +1,6 @@
 // Animals and trees native to the Atlanta area, drawn to be recognizable:
 // northern cardinal, ruby-throated hummingbird, eastern tiger swallowtail (Georgia's
-// state butterfly), monarch, bumble bee, eastern box turtle, flowering dogwood and
+// state butterfly), monarch, bumble bee, eastern box turtle, northern red oak and
 // loblolly pine.
 type Place = { x: number; y: number; scale?: number; turn?: number };
 
@@ -107,38 +107,52 @@ export function BoxTurtle(at: Place) {
   );
 }
 
-/** Four notched white bracts around a small green center. */
-function DogwoodBloom({ x, y, scale = 1, turn = 0 }: Place) {
+/** A red oak leaf: deep lobes that end in sharp points. */
+function OakLeaf({ autumn, ...at }: Place & { autumn: boolean }) {
   return (
-    <g transform={place({ x, y, scale, turn })}>
-      {[0, 90, 180, 270].map((angle) => (
-        <path key={angle} className="bract" transform={`rotate(${angle})`} d="M0 0 C-13 -8 -12 -22 -4 -25 L0 -21 L4 -25 C12 -22 13 -8 0 0 Z" />
-      ))}
-      <circle className="bloom-center" r="4.5" />
+    <g transform={place(at)}>
+      <path
+        className={autumn ? "oak-leaf is-autumn" : "oak-leaf"}
+        d="M0 0 Q9 -3 12 -9 Q6 -11 7 -15 Q14 -14 20 -21 L15 -26 Q8 -24 8 -28 Q14 -30 19 -38 L12 -40 Q6 -38 6 -42 Q9 -45 9 -51 Q4 -50 0 -58 Q-4 -50 -9 -51 Q-9 -45 -6 -42 Q-6 -38 -12 -40 L-19 -38 Q-14 -30 -8 -28 Q-8 -24 -15 -26 L-20 -21 Q-14 -14 -7 -15 Q-6 -11 -12 -9 Q-9 -3 0 0 Z"
+      />
+      <path className="oak-vein" d="M0 9 V-46 M0 -14 L10 -18 M0 -14 L-10 -18 M0 -26 L11 -32 M0 -26 L-11 -32" />
     </g>
   );
 }
 
-const BLOOMS = [
-  [352, 208, 0.8, 10], [398, 168, 0.95, 40], [452, 128, 0.85, 20], [506, 176, 1, 0],
-  [524, 92, 0.9, 35], [586, 134, 0.8, 15], [602, 62, 0.95, 50], [566, 232, 0.9, 25], [636, 190, 1, 5],
-  [672, 108, 0.85, 30], [664, 268, 0.8, 45], [716, 172, 0.95, 20], [742, 246, 0.8, 0], [470, 262, 0.75, 35],
-] as const;
+/** A round nut in the shallow, flat cap that sets red oak acorns apart. */
+function Acorn(at: Place) {
+  return (
+    <g transform={place(at)}>
+      <path className="acorn" d="M-9 0 C-10 13 -4 20 0 23 C4 20 10 13 9 0 Z" />
+      <path className="acorn-cap" d="M-11 2 C-11 -6 11 -6 11 2 Q0 5 -11 2 Z M-1.2 -4 L-0.5 -12 H1.5 L1.2 -4 Z" />
+    </g>
+  );
+}
 
-/** Wide, layered branches covered in white flowers. The cardinal's branch is on the left. */
-export function Dogwood() {
+const LEAVES = [
+  [352, 226, -70], [402, 180, -35], [462, 134, -20], [516, 206, -30],
+  [534, 100, 15], [572, 164, 25], [612, 82, -15], [628, 200, -5], [672, 134, 40],
+  [700, 214, 65], [556, 262, -75], [664, 280, 80], [738, 160, 50], [740, 262, 100],
+] as const;
+const AUTUMN: readonly number[] = [2, 7, 10];
+
+/** A broad crown on a thick trunk. The cardinal's branch is on the left. */
+export function RedOak() {
   return (
     <g>
       <path
         className="canopy"
-        d="M322 226 C316 192 352 176 372 172 C376 134 418 118 442 108 C462 68 506 60 530 66 C556 26 616 24 640 48 C684 44 716 76 718 110 C764 128 776 168 760 196 C786 228 762 268 726 266 C706 298 656 300 634 278 C600 270 566 262 540 262 C512 288 462 292 446 268 C416 256 390 244 372 240 C350 246 328 242 322 226 Z"
+        d="M316 234 C300 196 338 166 368 166 C366 122 412 98 444 102 C458 54 512 40 544 56 C566 10 632 8 656 40 C700 26 744 58 742 98 C790 112 804 164 780 194 C808 232 784 282 740 282 C716 318 660 318 636 290 C604 292 570 290 546 280 C514 304 462 300 446 276 C412 276 384 266 368 254 C346 260 324 252 316 234 Z"
       />
-      <path className="trunk" d="M572 625 C584 540 580 450 586 372 C588 330 604 300 620 262 L632 268 C622 306 616 340 614 380 C612 460 614 545 634 625 Z" />
-      <path className="branch" d="M598 366 C566 318 510 306 454 304 C412 302 376 290 346 266" />
-      <path className="branch is-thin" d="M598 340 C590 280 540 236 510 180 M452 304 C430 280 416 250 400 172 M612 310 C606 240 590 170 602 70 M622 290 C650 240 690 220 716 176 M518 310 C500 290 480 276 470 262" />
-      {BLOOMS.map(([x, y, scale, turn]) => (
-        <DogwoodBloom key={`${x}-${y}`} x={x} y={y} scale={scale} turn={turn} />
+      <path className="trunk" d="M548 625 C572 560 572 470 574 392 C574 340 588 310 606 270 L634 276 C628 310 628 340 632 384 C634 470 638 560 668 625 Z" />
+      <path className="branch" d="M594 372 C562 320 510 306 454 304 C412 302 376 290 346 266" />
+      <path className="branch is-thin" d="M592 350 C584 300 550 256 520 216 M612 300 C608 230 600 160 610 92 M622 300 C640 260 680 240 712 204" />
+      {LEAVES.map(([x, y, turn], i) => (
+        <OakLeaf key={`${x}-${y}`} x={x} y={y} turn={turn} autumn={AUTUMN.includes(i)} />
       ))}
+      <Acorn x={492} y={318} scale={0.9} turn={6} />
+      <Acorn x={514} y={322} scale={0.8} turn={-10} />
     </g>
   );
 }

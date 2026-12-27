@@ -101,7 +101,6 @@ ul { padding-left: 1.2rem; }
 .meadow .aster-dot { fill: #9a4d7c; }
 /* Home page scene: sky and land */
 .sun { fill: #ffc933; }
-.sun-glow { fill: #f4b90f; opacity: 0.13; }
 .pine-tree { fill: #1c5a4a; }
 .hill-far { fill: #1f6350; }
 .hill-mid { fill: #2a7259; }
@@ -110,8 +109,11 @@ ul { padding-left: 1.2rem; }
 .trunk { fill: #7a5236; }
 .branch { fill: none; stroke: #7a5236; stroke-width: 9; stroke-linecap: round; }
 .branch.is-thin { stroke-width: 4.5; }
-.bract { fill: #fff8ec; }
-.bloom-center { fill: #a9b93c; }
+.oak-leaf { fill: #6dbb86; }
+.oak-leaf.is-autumn { fill: #e07b3a; }
+.oak-vein { fill: none; stroke: #1f5a43; stroke-width: 1.6; stroke-linecap: round; opacity: 0.7; }
+.acorn { fill: #c98a45; }
+.acorn-cap { fill: #5a3820; }
 /* Home page scene: animals */
 .ink { fill: #1d1512; }
 .ink-line { fill: none; stroke: #1d1512; stroke-width: 2.6; stroke-linecap: round; }
