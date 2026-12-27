@@ -46,5 +46,13 @@
     "file": "permaculture-talk.jpg",
     "alt": "A speaker at a microphone gestures beside a laptop, below a large screen showing a definition of permaculture.",
     "permission": true
+  },
+  {
+    "id": "green-team-summit",
+    "status": "verified",
+    "title": "Anne speaking at the annual GIPL Green Team Summit in February 2026.",
+    "file": "green-team-summit.jpg",
+    "alt": "Anne Hicks smiles at a lectern on a purple-lit stage. The screen behind shows Anne's name, the Dunwoody United Methodist Church logo and the words Flying Together.",
+    "permission": true
   }
 ]
