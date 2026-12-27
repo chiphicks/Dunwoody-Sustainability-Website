@@ -12,13 +12,13 @@ export function generateStaticParams() {
   return allGuides.map(({ id }) => ({ id }));
 }
 
-export async function generateMetadata({ params }: PageProps<"/guides/[id]">): Promise<Metadata> {
+export async function generateMetadata({ params }: PageProps<"/learn/[id]">): Promise<Metadata> {
   const { id } = await params;
   const guide = allGuides.find((item) => item.id === id);
   return { title: guide?.title, description: guide?.summary };
 }
 
-export default async function GuidePage({ params }: PageProps<"/guides/[id]">) {
+export default async function GuidePage({ params }: PageProps<"/learn/[id]">) {
   const { id } = await params;
   const guide = allGuides.find((item) => item.id === id);
   if (!guide) notFound();
@@ -47,7 +47,7 @@ export default async function GuidePage({ params }: PageProps<"/guides/[id]">) {
           </section>
         )}
         <p>
-          <Link href="/guides">All guides</Link>
+          <Link href="/learn">Back to Learn</Link>
         </p>
       </article>
     </>

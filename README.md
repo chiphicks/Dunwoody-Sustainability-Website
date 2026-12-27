@@ -20,7 +20,7 @@ You don't need to install anything to review or publish changes.
 | Shops | `content/shops.json` |
 | Groups and meetings | `content/groups.json` |
 | Photos | `content/gallery.json`, with the photo files in `public/gallery` |
-| Guides | `content/guides.json` for titles and sources, `content/guides/` for the text |
+| Learn page guides | `content/guides.json` for titles and sources, `content/guides/` for the text |
 
 The rules for each file are in [docs/content.md](docs/content.md). Every build checks them, and a build with a problem is not published.
 

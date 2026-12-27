@@ -7,7 +7,7 @@ import { useState } from "react";
 const PAGES = [
   ["/", "Home"],
   ["/events", "Events"],
-  ["/guides", "Guides"],
+  ["/learn", "Learn"],
   ["/policy-and-grants", "Policy & Grants"],
   ["/local-shops", "Local Shops"],
   ["/get-involved", "Get Involved"],
