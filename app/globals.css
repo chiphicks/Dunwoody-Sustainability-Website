@@ -159,6 +159,19 @@ ul { padding-left: 1.2rem; }
 /* Shared page parts */
 .page-header { background: var(--mist); padding-block: clamp(2.25rem, 5vw, 3.75rem); }
 .page-header p { font-size: 1.25rem; line-height: 1.45; margin: 0.9rem 0 0; }
+.has-art { padding-block: 0; overflow: hidden; }
+.has-art .wrap { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 0 2.5rem; }
+.has-art .wrap > :not(svg) { position: relative; z-index: 1; margin-block: 2rem 3rem; }
+.wildflower-band { align-self: end; }
+.band-hill { fill: #cfe3d7; }
+.band-hill-near { fill: #a9cdb9; }
+.header-photo { display: block; width: 10rem; height: auto; border-radius: 6px; }
+@media (max-width: 48rem) {
+  .has-art .wrap { grid-template-columns: 1fr auto; gap: 0 1rem; }
+  .has-art .wrap > :not(svg) { margin-block: 1.5rem 0.75rem; }
+  .wildflower-band { grid-column: 1 / -1; order: 1; max-width: 27rem; justify-self: center; }
+  .header-photo { width: 6.5rem; }
+}
 
 .rows { list-style: none; padding: 0; margin: 1.25rem 0; border-top: 1px solid var(--line); }
 .item { padding: 1.4rem 0; border-bottom: 1px solid var(--line); }
@@ -193,10 +206,8 @@ ul { padding-left: 1.2rem; }
 .contact > :last-child, .contact .placeholder-tag { margin-bottom: 0; }
 .contact h3 { margin-top: 1.5rem; }
 .about { display: flex; flex-wrap: wrap; gap: 2rem 3rem; align-items: flex-start; }
-.about-photos { display: grid; gap: 1.5rem; width: 20rem; max-width: 100%; }
-.about img { display: block; width: 100%; height: auto; border-radius: 6px; }
-.about img + img { width: 65%; }
-.about-text { flex: 1 1 20rem; }
+.about img { display: block; width: 20rem; max-width: 100%; height: auto; border-radius: 6px; }
+.about > div { flex: 1 1 20rem; }
 .prose h2 { margin-top: 2rem; }
 .prose li { max-width: 62ch; margin-bottom: 0.4rem; }
 

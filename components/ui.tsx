@@ -1,12 +1,16 @@
 import type { ReactNode } from "react";
 import { formatDate } from "@/lib/dates";
 
-export function PageHeader({ title, children }: { title: string; children: ReactNode }) {
+/** The pale green band at the top of a page. `art` adds pictures beside the title. */
+export function PageHeader({ title, art, children }: { title: string; art?: ReactNode; children: ReactNode }) {
   return (
-    <header className="page-header">
+    <header className={art ? "page-header has-art" : "page-header"}>
       <div className="wrap">
-        <h1>{title}</h1>
-        <p>{children}</p>
+        <div>
+          <h1>{title}</h1>
+          <p>{children}</p>
+        </div>
+        {art}
       </div>
     </header>
   );

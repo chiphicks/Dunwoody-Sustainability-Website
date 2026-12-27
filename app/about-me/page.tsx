@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Markdown from "react-markdown";
 import { ContactEmail } from "@/components/contact";
+import { WildflowerBand } from "@/components/meadow";
 import { PageHeader } from "@/components/ui";
 import { aboutText, site } from "@/lib/content";
 import portrait from "@/public/about/anne-hicks.jpg";
@@ -15,24 +16,31 @@ export default async function AboutMe() {
 
   return (
     <>
-      <PageHeader title="About Anne">
+      <PageHeader
+        title="About Anne"
+        art={
+          <>
+            <WildflowerBand />
+            <Image
+              className="header-photo"
+              src={portrait}
+              alt={`${name} smiles outdoors in sunglasses and a gray T-shirt that reads Solarize Dunwoody.`}
+              sizes="160px"
+              preload
+            />
+          </>
+        }
+      >
         {name}, {role}
       </PageHeader>
       <div className="wrap section">
         <section className="about">
-          <div className="about-photos">
-            <Image
-              src={bikePhoto}
-              alt={`${name} smiles in a white bike helmet and sunglasses, standing with a bicycle by a lake with mountains behind.`}
-              sizes="(max-width: 48rem) 100vw, 320px"
-            />
-            <Image
-              src={portrait}
-              alt={`${name} smiles outdoors in sunglasses and a gray T-shirt that reads Solarize Dunwoody.`}
-              sizes="208px"
-            />
-          </div>
-          <div className="about-text">
+          <Image
+            src={bikePhoto}
+            alt={`${name} smiles in a white bike helmet and sunglasses, standing with a bicycle by a lake with mountains behind.`}
+            sizes="(max-width: 48rem) 100vw, 320px"
+          />
+          <div>
             <h2>Background</h2>
             {profile ? (
               <div className="prose">
