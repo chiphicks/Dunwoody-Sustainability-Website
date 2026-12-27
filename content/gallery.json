@@ -19,5 +19,45 @@
     "file": "qcells-group.jpg",
     "alt": "Nine people in orange safety vests and blue Qcells caps stand on the lawn outside a Qcells building.",
     "permission": true
+  },
+  {
+    "id": "solar-ribbon-cutting",
+    "status": "verified",
+    "title": "Dunwoody United Methodist Church solar ribbon cutting",
+    "file": "solar-ribbon-cutting.jpg",
+    "alt": "A large group stands on the front steps of a white-columned building at a ribbon cutting. A person in front holds oversized scissors.",
+    "permission": true
+  },
+  {
+    "id": "church-roof-solar",
+    "status": "verified",
+    "title": "Anne on the Dunwoody United Methodist Church roof",
+    "file": "church-roof-solar.jpg",
+    "alt": "A person in a patterned top smiles on a flat white roof dotted with metal mounting frames, while three workers in hard hats and safety vests stand behind.",
+    "permission": true
+  },
+  {
+    "id": "farmers-market-table",
+    "status": "verified",
+    "title": "Sustainability Committee table at the farmers market",
+    "file": "farmers-market-table.jpg",
+    "alt": "Three people smile behind a Dunwoody Sustainability Committee table covered with handouts at an outdoor market. The banner reads: Join us for a greener tomorrow.",
+    "permission": true
+  },
+  {
+    "id": "july-4-parade",
+    "status": "verified",
+    "title": "4th of July parade",
+    "file": "july-4-parade.jpg",
+    "alt": "Two people pose in the street at a Fourth of July parade. One holds a purple fan and small American flags. The other wears a model solar panel and holds a sign that reads: I'm a clean energy fan.",
+    "permission": true
+  },
+  {
+    "id": "permaculture-talk",
+    "status": "verified",
+    "title": "Brandy Hall speaking",
+    "file": "permaculture-talk.jpg",
+    "alt": "A speaker at a microphone gestures beside a laptop, below a large screen showing a definition of permaculture.",
+    "permission": true
   }
 ]

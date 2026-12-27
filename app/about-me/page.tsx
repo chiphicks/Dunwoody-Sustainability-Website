@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Markdown from "react-markdown";
 import { ContactEmail } from "@/components/contact";
 import { PageHeader } from "@/components/ui";
 import { aboutText, site } from "@/lib/content";
+import portrait from "@/public/about/anne-hicks.jpg";
 
 export const metadata: Metadata = { title: "About Me" };
 
@@ -16,15 +18,22 @@ export default async function AboutMe() {
         {name}, {role}
       </PageHeader>
       <div className="wrap section">
-        <section>
-          <h2>My background</h2>
-          {profile ? (
-            <div className="prose">
-              <Markdown>{profile}</Markdown>
-            </div>
-          ) : (
-            <p className="placeholder-tag">Placeholder: profile coming soon</p>
-          )}
+        <section className="about">
+          <Image
+            src={portrait}
+            alt={`${name} smiles outdoors in sunglasses and a gray T-shirt that reads Solarize Dunwoody.`}
+            sizes="(max-width: 48rem) 100vw, 320px"
+          />
+          <div>
+            <h2>My background</h2>
+            {profile ? (
+              <div className="prose">
+                <Markdown>{profile}</Markdown>
+              </div>
+            ) : (
+              <p className="placeholder-tag">Placeholder: profile coming soon</p>
+            )}
+          </div>
         </section>
         <section className="contact">
           <h2>Email {name}</h2>
