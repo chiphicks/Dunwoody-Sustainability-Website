@@ -41,4 +41,4 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 - **Photo files** are public as soon as they reach GitHub. Get permission and remove location data first.
 - **`permission`** is `true` only when the photographer, and any recognizable person, has agreed to publication.
 
-An event leaves the site when its `end` passes, or at midnight on its last day if it has no end time. Repeating events need one item per confirmed date.
+An event shows on the site from two months before its first day, so add confirmed events as early as you like and leave later ones in the file. It leaves the site when its `end` passes, or at midnight on its last day if it has no end time. Repeating events need one item per confirmed date.

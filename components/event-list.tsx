@@ -14,7 +14,7 @@ function DateBadge({ start }: { start: string }) {
 
 export function EventList({ events }: { events: SiteEvent[] }) {
   if (events.length === 0) {
-    return <p className="empty">No upcoming events here right now. New ones are added as we confirm them.</p>;
+    return <p className="empty">Nothing here in the next two months yet. New events are added as we confirm them.</p>;
   }
   return (
     <ul className="cards">

@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { BandArt } from "@/components/band-art";
-import { LastChecked, PageHeader } from "@/components/ui";
+import { ContentLink, LastChecked, PageHeader } from "@/components/ui";
 import { allGuides, guideText } from "@/lib/content";
 
 export const dynamicParams = false;
@@ -31,14 +31,14 @@ export default async function GuidePage({ params }: PageProps<"/learn/[id]">) {
         {guide.status === "placeholder" && (
           <p className="placeholder-tag">Placeholder, guide not written yet</p>
         )}
-        <Markdown remarkPlugins={[remarkGfm]}>{await guideText(id)}</Markdown>
+        <Markdown remarkPlugins={[remarkGfm]} components={{ a: ContentLink }}>{await guideText(id)}</Markdown>
         {guide.sources && (
           <section>
             <h2>Sources</h2>
             <ul>
               {guide.sources.map((source) => (
                 <li key={source.url}>
-                  <a href={source.url}>{source.title}</a>
+                  <ContentLink href={source.url}>{source.title}</ContentLink>
                 </li>
               ))}
             </ul>

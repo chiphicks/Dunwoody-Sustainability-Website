@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { BandArt } from "@/components/band-art";
-import { Item, LastChecked, PageHeader, Source } from "@/components/ui";
+import { ContentLink, Item, LastChecked, PageHeader, Source } from "@/components/ui";
 import { allShops, areaOf, site } from "@/lib/content";
 
 export const metadata: Metadata = { title: "Green Businesses" };
@@ -45,7 +45,7 @@ export default function GreenBusinesses() {
                     {shop.address && <p>{shop.address}</p>}
                     {shop.website && (
                       <p>
-                        <a href={shop.website}>Visit {shop.title}</a>
+                        <ContentLink href={shop.website}>Visit {shop.title}</ContentLink>
                       </p>
                     )}
                     <Source url={shop.sourceUrl} />

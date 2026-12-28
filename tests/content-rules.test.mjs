@@ -47,6 +47,20 @@ test("upcoming drops past events, sorts by date and puts placeholders last", () 
   assert.deepEqual(upcoming(list, now).map((e) => e.id), ["sooner", "later", "placeholder"]);
 });
 
+test("an event is listed from two months before its first day", () => {
+  const listed = (start, time, end) => upcoming([{ start, end }], new Date(time)).length === 1;
+  // Midnight in Dunwoody is 05:00Z in winter and 04:00Z in summer.
+  assert.equal(listed("2027-10-09T10:00", "2027-08-09T03:59:00Z"), false);
+  assert.equal(listed("2027-10-09T10:00", "2027-08-09T04:00:00Z"), true);
+  // Across a new year, and from months with 31 days to shorter ones.
+  assert.equal(listed("2027-01-15", "2026-11-15T04:59:00Z"), false);
+  assert.equal(listed("2027-01-15", "2026-11-15T05:00:00Z"), true);
+  assert.equal(listed("2027-04-30", "2027-02-28T04:59:00Z"), false);
+  assert.equal(listed("2027-04-30", "2027-02-28T05:00:00Z"), true);
+  // A long event stays listed after it has started.
+  assert.equal(listed("2027-01-01", "2027-04-10T16:00:00Z", "2027-06-01"), true);
+});
+
 test("a complete verified event passes", () => {
   assert.equal(check("events", event), "");
   assert.equal(check("events", { ...event, start: "2027-04-10", end: "2027-04-10" }), "");

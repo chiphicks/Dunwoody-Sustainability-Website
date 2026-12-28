@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { SocialLinks } from "@/components/social-links";
 import { BandArt } from "@/components/band-art";
-import { LastChecked, PageHeader, PlaceholderTag } from "@/components/ui";
+import { ContentLink, LastChecked, PageHeader, PlaceholderTag } from "@/components/ui";
 import { allLinks } from "@/lib/content";
 
 export const metadata: Metadata = { title: "Helpful Links" };
@@ -23,7 +23,7 @@ export default function HelpfulLinks() {
               {allLinks.filter((link) => link.category === category).map(({ id, status, title, summary, url, facebook, instagram }) => (
                 <li key={id} id={id} className={status === "placeholder" ? "item is-placeholder" : "item"}>
                   {status === "placeholder" && <PlaceholderTag />}
-                  <h3>{url ? <a href={url}>{title}</a> : title}</h3>
+                  <h3>{url ? <ContentLink href={url}>{title}</ContentLink> : title}</h3>
                   <p>{summary}</p>
                   {(facebook || instagram) && (
                     <SocialLinks owner={title} links={{ Facebook: facebook, Instagram: instagram }} />

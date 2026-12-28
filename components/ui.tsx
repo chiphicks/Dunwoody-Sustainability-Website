@@ -1,5 +1,5 @@
 import Image from "next/image";
-import type { ReactNode } from "react";
+import type { ComponentProps, ReactNode } from "react";
 import { formatDate } from "@/lib/dates";
 
 /** The pale green band at the top of a page, with a drawing beside the title. */
@@ -21,12 +21,32 @@ export function PlaceholderTag() {
   return <p className="placeholder-tag">Placeholder, not a real listing</p>;
 }
 
+/**
+ * A link from the content files. One that leaves this site opens in a new tab,
+ * and tells people using a screen reader so.
+ */
+export function ContentLink({ href, title, children, "aria-label": label }: ComponentProps<"a">) {
+  if (!href?.startsWith("http")) {
+    return (
+      <a href={href} title={title} aria-label={label}>
+        {children}
+      </a>
+    );
+  }
+  return (
+    <a href={href} title={title} aria-label={label && `${label} (opens in a new tab)`} target="_blank" rel="noopener">
+      {children}
+      {!label && <span className="visually-hidden"> (opens in a new tab)</span>}
+    </a>
+  );
+}
+
 /** Links to the page that confirms a listing. */
 export function Source({ url }: { url?: string }) {
   if (!url) return null;
   return (
     <p className="source">
-      <a href={url}>Source: {new URL(url).hostname.replace(/^www\./, "")}</a>
+      <ContentLink href={url}>Source: {new URL(url).hostname.replace(/^www\./, "")}</ContentLink>
     </p>
   );
 }

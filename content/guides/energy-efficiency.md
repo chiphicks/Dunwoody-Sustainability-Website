@@ -37,7 +37,7 @@ Check each program before you start work, because amounts and rules change.
 
 Transportation is the largest source of greenhouse gas emissions in the United States, at 28 percent in 2022.
 
-- Walk or bike to the store for small trips. [Bike Walk Dunwoody](/helpful-links#bike-walk-dunwoody) is a good place to start.
+- Walk or bike to the store for small trips. [Bike Walk Dunwoody](https://bikewalkdunwoody.org/welcome/) is a good place to start.
 - Carpool to work, school and practice.
 - Combine errands into one trip.
 - Thinking about your next car? Read our guide to [electric vehicles](/learn/electric-vehicles).

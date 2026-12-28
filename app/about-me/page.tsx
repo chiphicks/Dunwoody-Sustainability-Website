@@ -4,7 +4,7 @@ import Markdown from "react-markdown";
 import { ContactEmail } from "@/components/contact";
 import { WildflowerBand } from "@/components/meadow";
 import { SocialLinks } from "@/components/social-links";
-import { PageHeader } from "@/components/ui";
+import { ContentLink, PageHeader } from "@/components/ui";
 import { aboutText, site } from "@/lib/content";
 import bikePhoto from "@/public/about/anne-hicks-bike.jpg";
 import creekPhoto from "@/public/about/anne-hicks-creek.jpg";
@@ -50,7 +50,7 @@ export default async function AboutMe() {
           sections.map((text, i) => (
             <section key={text} className="about">
               <div className="prose">
-                <Markdown>{text}</Markdown>
+                <Markdown components={{ a: ContentLink }}>{text}</Markdown>
               </div>
               {PHOTOS[i] && (
                 <Image src={PHOTOS[i].src} alt={`${name} ${PHOTOS[i].alt}`} sizes="(max-width: 48rem) 100vw, 300px" />
