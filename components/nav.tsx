@@ -6,13 +6,13 @@ import { useState } from "react";
 
 const PAGES = [
   ["/", "Home"],
-  ["/events", "Events"],
   ["/learn", "Learn"],
-  ["/policy-and-grants", "Policy & Grants"],
-  ["/local-shops", "Green Businesses"],
+  ["/events", "Events"],
   ["/get-involved", "Get Involved"],
-  ["/helpful-links", "Helpful Links"],
+  ["/local-shops", "Green Businesses"],
+  ["/policy-and-grants", "Policy & Grants"],
   ["/gallery", "Gallery"],
+  ["/helpful-links", "Helpful Links"],
   ["/about-me", "About Anne"],
 ] as const;
 

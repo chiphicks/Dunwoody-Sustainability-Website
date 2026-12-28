@@ -29,13 +29,13 @@ async function allEntries(): Promise<Entry[]> {
     })),
   );
   const pages = [
-    { href: "/events", title: "Events", summary: "What's coming up in Dunwoody, nearby cities, Atlanta and online." },
     { href: "/learn", title: "Learn", summary: "Practical help for homes, yards and apartments in Dunwoody." },
-    { href: "/policy-and-grants", title: "Policy & Grants", summary: "Laws, regulations, ordinances, guidelines and grant opportunities affecting the environment." },
-    { href: "/local-shops", title: "Green Businesses", summary: "Refilleries, thrift stores, solar companies, regenerative landscapers and native plant nurseries." },
+    { href: "/events", title: "Events", summary: "What's coming up in Dunwoody, nearby cities, Atlanta and online." },
     { href: "/get-involved", title: "Get Involved", summary: "Year-round ways to volunteer and take part near Dunwoody." },
-    { href: "/helpful-links", title: "Helpful Links", summary: "Local and Georgia groups to follow." },
+    { href: "/local-shops", title: "Green Businesses", summary: "Refilleries, thrift stores, solar companies, regenerative landscapers and native plant nurseries." },
+    { href: "/policy-and-grants", title: "Policy & Grants", summary: "Laws, regulations, ordinances, guidelines and grant opportunities affecting the environment." },
     { href: "/gallery", title: "Gallery", summary: "Photos from the community." },
+    { href: "/helpful-links", title: "Helpful Links", summary: "Local and Georgia groups to follow." },
     { href: "/about-me", title: "About Anne", summary: `${role}. Contact and email.`, text: await aboutText() },
   ];
 
