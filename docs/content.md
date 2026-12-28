@@ -32,7 +32,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 - **`level`**: local, state, national.
 - **`kind`**: grant, incentive, regulation, plan.
 - **`state`**: open, limited, closed (may reopen), ended, in effect, proposed.
-- **`category`**: refillery, sustainable goods, secondhand, solar or regenerative landscaping for businesses; groups or government for links.
+- **`category`**: refillery, sustainable goods, secondhand, solar, regenerative landscaping or native plant nurseries for businesses; groups or government for links.
 - **`facebook`** and **`instagram`**: only accounts the organization links to from its own site.
 - **`title`** in the gallery is the caption. Leave it out to show a caption placeholder.
 - **`alt`** describes the photo for people who can't see it. Don't name anyone unless they agreed.

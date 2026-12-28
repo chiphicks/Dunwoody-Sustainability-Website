@@ -32,7 +32,7 @@ async function allEntries(): Promise<Entry[]> {
     { href: "/events", title: "Events", summary: "What's coming up in Dunwoody, nearby cities, Atlanta and online." },
     { href: "/learn", title: "Learn", summary: "Practical help for homes, yards and apartments in Dunwoody." },
     { href: "/policy-and-grants", title: "Policy & Grants", summary: "Rules, plans and funding that affect Dunwoody residents." },
-    { href: "/local-shops", title: "Green Businesses", summary: "Refilleries, thrift stores, solar companies and regenerative landscapers." },
+    { href: "/local-shops", title: "Green Businesses", summary: "Refilleries, thrift stores, solar companies, regenerative landscapers and native plant nurseries." },
     { href: "/get-involved", title: "Get Involved", summary: "Local groups and public meetings." },
     { href: "/helpful-links", title: "Helpful Links", summary: "Local and Georgia groups to follow." },
     { href: "/gallery", title: "Gallery", summary: "Photos from the community." },

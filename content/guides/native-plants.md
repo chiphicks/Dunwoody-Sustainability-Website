@@ -1,6 +1,51 @@
-## What this guide will answer
+Native plants are the ones that grew here long before our neighborhoods did. They give native insects, birds and other wildlife the food and shelter they need. Once established, plants suited to their spot need less care, and less mowing, than a lawn.
 
-- Which plants are native to this part of Georgia?
-- What grows in shade, sun and clay soil?
-- Where can you buy or swap native plants nearby?
-- Which invasive plants should you remove first?
+You don't have to redo your whole yard. Converting one small section to native plants makes a real difference, and it adds up when neighbors do the same.
+
+## Start with one small patch
+
+- Pick a corner of lawn, a strip along the driveway or the ground under a tree.
+- Match the plant to the spot. Sun, shade and soil matter more to a plant's survival than anything else.
+- Water new plants until they settle in, even the ones that handle drought later.
+- Add another patch when you're ready.
+
+## Plants to try
+
+| Your spot | Georgia natives that suit it |
+| --- | --- |
+| Full sun | Butterfly milkweed, narrowleaf sunflower, wild bergamot, hoary mountain mint |
+| Part shade | American beautyberry, eastern redbud, sweetshrub, bottlebrush buckeye |
+| Shade | Oakleaf hydrangea, witch hazel |
+| Clay soil, sun or part shade | Golden Alexander, dense blazing star, little bluestem |
+
+Milkweed is the only plant monarch caterpillars eat, and goldenrod feeds monarchs and other pollinators in fall.
+
+## Let a little wildness in
+
+A traditional manicured lawn does very little for wildlife. Rewilding means giving some of that space back to nature: a looser, layered planting where insects and birds can live. A neat mowed edge or a small sign shows it's on purpose. If you have a homeowners association, check its rules first.
+
+## Leave the leaves
+
+- Most butterflies and moths spend winter in fallen leaves, and about 70 percent of bee species nest in the ground.
+- Rake leaves whole into garden beds or around trees. Skip shredding, which harms the insects inside.
+- A thin layer on the grass is fine.
+- Wait until late spring to clean up your beds.
+
+## Look after your trees
+
+Mature trees shade us, clean the air and soak up stormwater. Native oaks alone feed more than 940 kinds of caterpillars across the country, and one brood of chickadees can need 6,000 to 9,000 caterpillars.
+
+- Prune shade trees in winter. Take out dead, diseased, dying or damaged wood first, and don't remove too much at once.
+- Spread mulch 3 to 4 inches deep, and keep it away from the trunk.
+- Water mature trees deeply after two to four weeks without normal rain.
+- Call a certified arborist for anything you can't safely reach from the ground.
+- Before removing a tree, read [Dunwoody's tree rules](/policy-and-grants#dunwoody-tree-rules).
+
+## Plants to remove first
+
+Privet, English ivy, Chinese and Japanese wisteria, Japanese honeysuckle, kudzu and Bradford pear are among the invasive plants found in DeKalb County.
+
+## Learn more and find plants
+
+- The [Georgia Native Plant Society](https://gnps.org) has a wealth of information and frequent plant walks, called rambles, in area parks, led by Board Chair Michael Cowan. Dates are on its [calendar](https://gnps.org/calendar/).
+- See our list of [native plant nurseries](/local-shops#cottage-garden-natives).

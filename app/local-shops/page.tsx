@@ -11,6 +11,7 @@ const CATEGORIES = [
   ["secondhand", "Secondhand"],
   ["solar", "Solar"],
   ["regenerative landscaping", "Regenerative landscaping"],
+  ["native plant nurseries", "Native plant nurseries"],
 ] as const;
 
 const AREAS = Object.keys(site.cities);
@@ -20,7 +21,7 @@ export default function GreenBusinesses() {
   return (
     <>
       <PageHeader title="Green Businesses" art={<BandArt scene="businesses" />}>
-        Places to refill, reuse, go solar and grow a greener yard, with the closest to Dunwoody first.
+        Places to refill, reuse, go solar, buy native plants and grow a greener yard, with the closest to Dunwoody first.
       </PageHeader>
       <div className="wrap section">
         {CATEGORIES.map(([category, title]) => {

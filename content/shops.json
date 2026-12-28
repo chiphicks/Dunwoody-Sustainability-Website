@@ -152,5 +152,29 @@
     "website": "https://www.stellarrootsherbs.com/",
     "sourceUrl": "https://www.stellarrootsherbs.com/hours",
     "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "servescape",
+    "status": "verified",
+    "title": "ServeScape",
+    "summary": "An online plant marketplace with a native plant collection, garden design and installation. Order online for delivery, or pick up in Chamblee on Monday, Wednesday and Friday, 11 a.m. to 4 p.m. It sells non-native plants too, so start with its native collection.",
+    "category": "native plant nurseries",
+    "city": "Chamblee",
+    "address": "3230 Cumberland Drive",
+    "website": "https://servescape.com/collections/native-plants",
+    "sourceUrl": "https://servescape.com/pages/contact",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "cottage-garden-natives",
+    "status": "verified",
+    "title": "Cottage Garden Natives",
+    "summary": "A small nursery that grows plants native to the Georgia Piedmont and the Southeast. Open by appointment all year, and without one Tuesday to Sunday, 10 a.m. to 4 p.m., September to November. Delivers within 40 miles.",
+    "category": "native plant nurseries",
+    "city": "Lithonia",
+    "address": "6244 Holt Rd",
+    "website": "https://www.cottagegardennatives.com/home",
+    "sourceUrl": "https://www.cottagegardennatives.com/home",
+    "lastChecked": "2026-12-27"
   }
 ]
