@@ -8,7 +8,7 @@ const { cities } = read("site");
 const context = {
   cities: Object.values(cities).flat(),
   now: new Date(),
-  fileExists: (file) => existsSync(new URL(`../public/gallery/${file}`, import.meta.url)),
+  fileExists: (file) => existsSync(new URL(`../public/${file}`, import.meta.url)),
 };
 
 const problems = ["events", "programs", "shops", "groups", "links", "gallery", "guides"].flatMap((type) =>

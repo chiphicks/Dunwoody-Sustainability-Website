@@ -28,7 +28,7 @@ export type Program = Base & Sourced & {
   deadline?: string;
 };
 export type Shop = Base & Sourced & { category: string; city?: string; address?: string; website?: string };
-export type Group = Base & Sourced & { city?: string; signUpUrl?: string };
+export type Group = Base & Sourced & { city?: string; logo?: string; signUpUrl?: string; linkText?: string };
 export type HelpfulLink = Base & { category: string; url?: string; facebook?: string; instagram?: string; lastChecked?: string };
 export type Photo = Pick<Base, "id" | "status"> & { title?: string; file?: string; alt?: string; credit?: string };
 export type Guide = Base & { lastChecked?: string; sources?: { title: string; url: string }[] };

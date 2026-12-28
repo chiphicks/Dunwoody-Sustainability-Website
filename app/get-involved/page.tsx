@@ -11,7 +11,7 @@ export default function GetInvolved() {
       <PageHeader title="Get Involved" art={<BandArt scene="involved" />}>Join a local group or speak up at a public meeting.</PageHeader>
       <div className="wrap section">
         <section>
-          <h2>Groups and meetings</h2>
+          <h2>Volunteer Opportunities</h2>
           <p>Links go to each organizer&apos;s own page.</p>
           <ul className="cards">
             {allGroups.map((group) => (
@@ -21,11 +21,12 @@ export default function GetInvolved() {
                 title={group.title}
                 placeholder={group.status === "placeholder"}
                 label={group.city}
+                logo={group.logo}
               >
                 <p>{group.summary}</p>
                 {group.signUpUrl && (
                   <p>
-                    <a href={group.signUpUrl}>Visit {group.title}</a>
+                    <a href={group.signUpUrl}>{group.linkText ?? `Visit ${group.title}`}</a>
                   </p>
                 )}
                 <Source url={group.sourceUrl} checked={group.lastChecked} />

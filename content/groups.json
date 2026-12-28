@@ -2,7 +2,7 @@
   {
     "id": "nature-center-volunteers",
     "status": "verified",
-    "title": "Dunwoody Nature Center volunteers",
+    "title": "Dunwoody Nature Center",
     "summary": "Care for trails and native plants on the second Saturday of each month. All ages are welcome, and children need an adult with them.",
     "city": "Dunwoody",
     "signUpUrl": "https://dunwoodynature.org/volunteer/",
@@ -15,26 +15,41 @@
     "title": "Dunwoody Volunteers in Public Service",
     "summary": "Register with the city to help at events and with local nonprofits, and get a monthly email of volunteer opportunities.",
     "city": "Dunwoody",
+    "logo": "dunwoody-vips.webp",
     "signUpUrl": "https://www.dunwoodyga.gov/community/volunteer-dunwoody-vips",
     "sourceUrl": "https://www.dunwoodyga.gov/community/volunteer-dunwoody-vips",
-    "lastChecked": "2026-12-27"
+    "lastChecked": "2026-12-28"
   },
   {
     "id": "sustainability-committee",
     "status": "verified",
-    "title": "Dunwoody Sustainability Committee meetings",
-    "summary": "This city committee advises City Council. It meets on the second Thursday of each month at 8 a.m. in the Georgetown Room at City Hall, 4800 Ashford Dunwoody Rd. Just like at City Council meetings, public comments of up to 3 minutes are allowed and welcomed at the beginning and end of each meeting.",
+    "title": "Dunwoody Sustainability Committee",
+    "summary": "This city committee advises City Council. It meets on the second Thursday of each month at 8 a.m. in the Georgetown Room at City Hall, 4800 Ashford Dunwoody Rd. Just like at City Council meetings, public comments of up to 3 minutes are allowed and welcomed at the beginning and end of each meeting. Look for opportunities to join this committee, which includes 7 voting members, 2 high school students and 2 college students.",
     "city": "Dunwoody",
+    "logo": "city-of-dunwoody.webp",
     "signUpUrl": "https://www.dunwoodyga.gov/government/departments/community-development/about/sustainability-committee",
     "sourceUrl": "https://www.dunwoodyga.gov/government/departments/community-development/about/sustainability-committee",
-    "lastChecked": "2026-12-27"
+    "lastChecked": "2026-12-28"
+  },
+  {
+    "id": "green-team",
+    "status": "verified",
+    "title": "Start a Green Team at your House of Worship",
+    "summary": "A Green Team is three or more people who lead sustainability and environmental action in their faith community. Teams meet regularly, teach their congregation and put practical climate solutions to work. Georgia Interfaith Power & Light (GIPL) staff are ready to help, with one-on-one coaching, online roundtables and ongoing support for registered teams.",
+    "city": "Decatur",
+    "logo": "gipl.webp",
+    "signUpUrl": "https://gipl.org/green-team",
+    "linkText": "Visit GIPL's Green Team page",
+    "sourceUrl": "https://gipl.org/green-team",
+    "lastChecked": "2026-12-28"
   },
   {
     "id": "trees-atlanta",
     "status": "verified",
-    "title": "Trees Atlanta volunteers",
+    "title": "Trees Atlanta",
     "summary": "Plant and care for trees across metro Atlanta. The calendar lists projects most days of the week.",
     "city": "Atlanta",
+    "logo": "trees-atlanta.webp",
     "signUpUrl": "https://www.treesatlanta.org/get-involved/events/",
     "sourceUrl": "https://www.treesatlanta.org/get-involved/events/",
     "lastChecked": "2026-12-27"

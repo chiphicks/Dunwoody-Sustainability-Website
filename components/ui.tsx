@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { ReactNode } from "react";
 import { formatDate } from "@/lib/dates";
 
@@ -39,6 +40,7 @@ export function Item({
   placeholder,
   label,
   badge,
+  logo,
   children,
 }: {
   id: string;
@@ -46,6 +48,8 @@ export function Item({
   placeholder: boolean;
   label?: string;
   badge?: ReactNode;
+  /** A file in public/logos. The title already names the group, so it has no alt text. */
+  logo?: string;
   children: ReactNode;
 }) {
   return (
@@ -57,6 +61,7 @@ export function Item({
           <h3>{title}</h3>
           {label && <p className="label">{label}</p>}
         </div>
+        {logo && <Image className="item-logo" src={`/logos/${logo}`} alt="" width={132} height={72} />}
       </div>
       {children}
     </li>
