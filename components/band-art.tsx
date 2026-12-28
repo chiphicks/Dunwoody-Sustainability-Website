@@ -1,26 +1,10 @@
 import type { ReactNode } from "react";
-import { ButterflyWeed, Coneflower, GeorgiaAster, Sun } from "@/components/meadow";
+import { ButterflyWeed, Coneflower, GeorgiaAster } from "@/components/meadow";
 import { BumbleBee, Cardinal, Hummingbird, Pine, Swallowtail } from "@/components/wildlife";
 
 /** Sets wildflowers, which are drawn with their roots at y = 360, onto the hill. */
 function Flowers({ children }: { children: ReactNode }) {
   return <g transform="translate(0 -52) scale(0.72)">{children}</g>;
-}
-
-/** An efficient refrigerator with a leaf on its door, standing on the hill. */
-function Refrigerator() {
-  return (
-    <g transform="translate(206 74)">
-      <path className="fridge-dark" d="M8 126 H22 V136 H8 Z M62 126 H76 V136 H62 Z" />
-      <rect className="fridge-light" width="84" height="130" rx="9" />
-      <path className="fridge-shade" d="M66 0 H75 A9 9 0 0 1 84 9 V121 A9 9 0 0 1 75 130 H66 Z" />
-      <path className="fridge-dark" d="M0 43 H84 V47 H0 Z" />
-      <rect className="fridge-dark" x="10" y="17" width="6" height="18" rx="3" />
-      <rect className="fridge-dark" x="10" y="56" width="6" height="32" rx="3" />
-      <path className="fridge-leaf" d="M28 108 C22 84 38 70 62 70 C64 94 52 110 28 108 Z" />
-      <path className="fridge-vein" d="M24 114 C32 100 42 90 54 80" />
-    </g>
-  );
 }
 
 /** A wall calendar page with one day marked by a leaf. */
@@ -169,7 +153,49 @@ function Signpost() {
   );
 }
 
-// One scene for each page. Most use the plants and animals in the Home page drawing.
+/** An official page with a leaf seal. */
+function SealedDocument() {
+  return (
+    <g transform="rotate(-4 100 116)">
+      <path className="stone-dark" d="M40 26 H146 L170 50 V204 H40 A6 6 0 0 1 34 198 V32 A6 6 0 0 1 40 26 Z" />
+      <path className="cal-page" d="M46 20 H142 L168 46 V192 A6 6 0 0 1 162 198 H46 A6 6 0 0 1 40 192 V26 A6 6 0 0 1 46 20 Z" />
+      <path className="stone-dark" d="M142 20 L168 46 H148 A6 6 0 0 1 142 40 Z" />
+      <path className="heading-line" d="M60 48 H118" />
+      <path className="page-lines" d="M60 72 H148 M60 90 H148 M60 108 H138 M60 126 H148 M60 144 H92 M60 162 H86" />
+      <path className="cal-top" d="M112 164 L104 200 L118 193 L126 203 L132 166 Z M140 164 L148 200 L136 193 L126 203 L122 166 Z" />
+      {[0, 1, 2, 3, 4, 5].map((i) => (
+        <rect key={i} className="sun-shade" x="106" y="134" width="40" height="40" rx="5" transform={`rotate(${i * 15} 126 154)`} />
+      ))}
+      <circle className="sun-light" cx="126" cy="154" r="19" />
+      <path className="canopy" d="M117 164 C112 148 121 141 138 141 C139 156 132 165 117 164 Z" />
+      <path className="seal-vein" d="M114 168 C119 158 126 152 132 147" />
+    </g>
+  );
+}
+
+const COINS = [0, 1, 2, 3, 4];
+
+/** A stack of coins with a seedling growing from the top. */
+function CoinStack() {
+  return (
+    <g>
+      {COINS.map((i) => (
+        <g key={i} transform={`translate(${[0, 3, -2, 2, 0][i]} ${-i * 14})`}>
+          <path className="sun-shade" d="M206 184 V196 A36 10 0 0 0 278 196 V184 Z" />
+          <path className="coin-edge" d="M218 194 v7 M230 197 v7 M242 198 v7 M254 197 v7 M266 194 v7" />
+          <ellipse className="sun-light" cx="242" cy="184" rx="36" ry="10" />
+        </g>
+      ))}
+      <ellipse className="trunk-shade" cx="242" cy="127" rx="19" ry="6" />
+      <path className="seedling-stem" d="M242 126 C240 112 243 100 242 86" />
+      <path className="canopy" d="M242 92 C222 95 204 84 200 62 C224 60 241 72 242 92 Z" />
+      <path className="canopy-light" d="M242 86 C242 60 260 46 286 46 C286 70 268 86 242 86 Z" />
+      <path className="cal-vein" d="M242 92 C232 82 222 76 213 71 M242 86 C251 73 262 64 273 58" />
+    </g>
+  );
+}
+
+// One scene for each page, showing what the page is about.
 const SCENES = {
   events: (
     <>
@@ -188,8 +214,8 @@ const SCENES = {
   ),
   policy: (
     <>
-      <Sun x={96} y={96} />
-      <Refrigerator />
+      <SealedDocument />
+      <CoinStack />
     </>
   ),
   businesses: (

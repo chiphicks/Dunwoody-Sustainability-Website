@@ -5,10 +5,10 @@ import { PageHeader } from "@/components/ui";
 export default function NotFound() {
   return (
     <>
-      <PageHeader title="Page not found" art={<BandArt scene="policy" />}>That page may have moved, or the link may have a typo.</PageHeader>
-      <p className="wrap section">
+      <PageHeader title="Page not found" art={<BandArt scene="links" />}>That page may have moved, or the link may have a typo.</PageHeader>
+      <div className="wrap section">
         <Link href="/">Go to the home page</Link>
-      </p>
+      </div>
     </>
   );
 }

@@ -191,6 +191,10 @@ ul { padding-left: 1.2rem; }
 .carrot { fill: #f08a2c; }
 .tomato { fill: #d8412f; }
 .frame { fill: #fff; stroke: #7a5236; stroke-width: 5; }
+.stone-dark { fill: #d9cdb4; }
+.heading-line { fill: none; stroke: #1f5a4e; stroke-width: 7; stroke-linecap: round; }
+.seal-vein { fill: none; stroke: #d7ecd0; stroke-width: 2.2; stroke-linecap: round; }
+.coin-edge { fill: none; stroke: #c98212; stroke-width: 2.5; stroke-linecap: round; }
 .sign-line { fill: none; stroke: #fff; stroke-width: 5; stroke-linecap: round; }
 .planter-leg, .planter-back-leg, .planter-boot, .planter-shirt, .planter-sleeve, .planter-skin-line, .planter-trunk, .planter-brim { fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .planter-leg { stroke: #2f6f8f; stroke-width: 19; }
