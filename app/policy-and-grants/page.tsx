@@ -21,7 +21,7 @@ export default async function PolicyAndGrants() {
   return (
     <>
       <PageHeader title="Policy & Grants" art={<BandArt scene="policy" />}>
-        Rules, plans and funding that affect Dunwoody residents. Always confirm the details on the official page.
+        Laws, regulations, ordinances, guidelines and grant opportunities affecting the environment. Always confirm the details on the official page.
       </PageHeader>
       <div className="wrap section">
         {LEVELS.map(([level, title, area]) => {

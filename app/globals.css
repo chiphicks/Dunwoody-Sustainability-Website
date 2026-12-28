@@ -166,6 +166,11 @@ ul { padding-left: 1.2rem; }
 .band-art { width: 21rem; }
 .band-hill { fill: #cfe3d7; }
 .band-hill-near { fill: #a9cdb9; }
+.fridge-light { fill: #4b9a87; }
+.fridge-shade { fill: #3a8272; }
+.fridge-dark { fill: #1f5a4e; }
+.fridge-leaf { fill: #d7ecd0; }
+.fridge-vein { fill: none; stroke: #1f5a4e; stroke-width: 3; stroke-linecap: round; }
 .band-art .bee-wing { fill: #a9cfbf; }
 .band-art .hummer-wing { fill: #8fc3ae; }
 .header-photo { display: block; width: 10rem; height: auto; border-radius: 6px; }

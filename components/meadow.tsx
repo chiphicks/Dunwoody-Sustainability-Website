@@ -149,7 +149,7 @@ export function GeorgiaAster({ x, y }: Point) {
 }
 
 /** A shaded disc with short rounded rays. */
-function Sun({ x, y }: Point) {
+export function Sun({ x, y }: Point) {
   return (
     <g transform={`translate(${x} ${y})`}>
       {range(14).map((i) => (

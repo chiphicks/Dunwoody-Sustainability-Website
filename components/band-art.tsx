@@ -1,13 +1,29 @@
 import type { ReactNode } from "react";
-import { BrownEyedSusan, ButterflyWeed, Coneflower, GeorgiaAster } from "@/components/meadow";
-import { BoxTurtle, BumbleBee, Cardinal, Hummingbird, Monarch, Pine, RedOak, Swallowtail } from "@/components/wildlife";
+import { BrownEyedSusan, ButterflyWeed, Coneflower, GeorgiaAster, Sun } from "@/components/meadow";
+import { BumbleBee, Cardinal, Hummingbird, Monarch, Pine, RedOak, Swallowtail } from "@/components/wildlife";
 
 /** Sets wildflowers, which are drawn with their roots at y = 360, onto the hill. */
 function Flowers({ children }: { children: ReactNode }) {
   return <g transform="translate(0 -52) scale(0.72)">{children}</g>;
 }
 
-// One scene for each page, from the plants and animals in the Home page drawing.
+/** An efficient refrigerator with a leaf on its door, standing on the hill. */
+function Refrigerator() {
+  return (
+    <g transform="translate(206 74)">
+      <path className="fridge-dark" d="M8 126 H22 V136 H8 Z M62 126 H76 V136 H62 Z" />
+      <rect className="fridge-light" width="84" height="130" rx="9" />
+      <path className="fridge-shade" d="M66 0 H75 A9 9 0 0 1 84 9 V121 A9 9 0 0 1 75 130 H66 Z" />
+      <path className="fridge-dark" d="M0 43 H84 V47 H0 Z" />
+      <rect className="fridge-dark" x="10" y="17" width="6" height="18" rx="3" />
+      <rect className="fridge-dark" x="10" y="56" width="6" height="32" rx="3" />
+      <path className="fridge-leaf" d="M28 108 C22 84 38 70 62 70 C64 94 52 110 28 108 Z" />
+      <path className="fridge-vein" d="M24 114 C32 100 42 90 54 80" />
+    </g>
+  );
+}
+
+// One scene for each page. Most use the plants and animals in the Home page drawing.
 const SCENES = {
   events: (
     <>
@@ -32,10 +48,8 @@ const SCENES = {
   ),
   policy: (
     <>
-      <Pine x={222} y={206} scale={1.05} />
-      <Pine x={272} y={206} scale={0.8} />
-      <Pine x={176} y={206} scale={0.7} />
-      <BoxTurtle x={104} y={208} scale={1.35} />
+      <Sun x={96} y={96} />
+      <Refrigerator />
     </>
   ),
   businesses: (
