@@ -13,7 +13,7 @@ Every banana peel counts. Start with coffee grounds and vegetable scraps, and bu
 
 This also works for apartments, workplaces and congregations.
 
-We hope Dunwoody can form a partnership with CompostNow in the near future, similar to the [City of Chamblee's curbside program](https://www.compostnow.org/community-programs/chamblee-compost-service), which cuts the monthly fee for residents to just $19!
+We hope Dunwoody can form a partnership with CompostNow in the near future, similar to the [City of Chamblee's curbside program](https://www.compostnow.org/community-programs/chamblee-compost-service), which cuts the monthly fee for residents to just $19, plus a one-time $19 setup fee!
 
 ## Do it in your backyard
 

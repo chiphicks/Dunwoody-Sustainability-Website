@@ -34,7 +34,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 - **`state`**: open, limited, closed (may reopen), ended, in effect, proposed.
 - **`category`**: refillery, sustainable goods, secondhand, solar, regenerative landscaping or native plant nurseries for businesses; groups or government for links.
 - **`facebook`** and **`instagram`**: only accounts the organization links to from its own site.
-- **`logo`**: a file in `public/logos`, taken from the group's own site. Read the site's terms first and leave the logo out if they don't allow it. The Dunwoody Nature Center's terms don't, without a license agreement.
+- **`logo`**: a file in `public/logos`, taken from the group's own site, or our own drawing. Read the site's terms first and leave the logo out if they don't allow it. The Dunwoody Nature Center's terms don't, without a license agreement.
 - **`linkText`**: what the link says, when "Visit" plus the title doesn't read well.
 - **`title`** in the gallery is the caption. Leave it out to show a caption placeholder.
 - **`alt`** describes the photo for people who can't see it. Don't name anyone unless they agreed.
