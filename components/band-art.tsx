@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { BrownEyedSusan, ButterflyWeed, Coneflower, GeorgiaAster, Sun } from "@/components/meadow";
-import { BumbleBee, Cardinal, Hummingbird, Monarch, Pine, RedOak, Swallowtail } from "@/components/wildlife";
+import { BumbleBee, Cardinal, Hummingbird, Pine, RedOak, Swallowtail } from "@/components/wildlife";
 
 /** Sets wildflowers, which are drawn with their roots at y = 360, onto the hill. */
 function Flowers({ children }: { children: ReactNode }) {
@@ -23,17 +23,52 @@ function Refrigerator() {
   );
 }
 
+/** A wall calendar page with one day marked by a leaf. */
+function Calendar() {
+  return (
+    <g transform="translate(8 52) rotate(-5 42 42)">
+      <rect className="cal-page" width="84" height="84" rx="8" />
+      <path className="cal-top" d="M8 0 H76 A8 8 0 0 1 84 8 V24 H0 V8 A8 8 0 0 1 8 0 Z" />
+      <path className="cal-ring" d="M24 -7 V9 M60 -7 V9" />
+      <path className="cal-days" d="M15 38 H69 M15 54 H33 M15 70 H33" />
+      <path className="canopy-light" d="M42 76 C38 56 50 47 72 46 C74 66 62 78 42 76 Z" />
+      <path className="cal-vein" d="M39 80 C46 68 54 60 64 54" />
+    </g>
+  );
+}
+
+/** Someone in a sun hat, kneeling to plant a young tree. */
+function TreePlanter() {
+  return (
+    <g>
+      <path className="planter-back-leg" d="M148 158 L152 194 L118 196" />
+      <path className="planter-boot" d="M122 196 L108 196 M196 198 L212 198" />
+      <path className="trunk-shade" d="M218 202 C224 188 238 184 250 184 C264 184 276 190 282 202 Z" />
+      <path className="planter-trunk" d="M250 190 V104" />
+      <circle className="canopy" cx="250" cy="78" r="32" />
+      <circle className="canopy" cx="226" cy="98" r="21" />
+      <circle className="canopy" cx="274" cy="98" r="21" />
+      <circle className="canopy-light" cx="242" cy="68" r="18" />
+      <circle className="canopy-light" cx="268" cy="92" r="12" />
+      <circle className="canopy-light" cx="222" cy="94" r="11" />
+      <path className="planter-leg" d="M148 160 L190 158 L196 194" />
+      <path className="planter-shirt" d="M150 156 L170 118" />
+      <path className="planter-skin-line" d="M172 118 L178 104" />
+      <circle className="planter-skin" cx="182" cy="92" r="14" />
+      <path className="sun-light" d="M166 84 C166 66 194 62 198 80 Z" />
+      <path className="planter-brim" d="M154 88 L210 78" />
+      <path className="planter-skin-line" d="M200 146 L244 146" />
+      <path className="planter-sleeve" d="M172 122 L186 144 L204 146" />
+    </g>
+  );
+}
+
 // One scene for each page. Most use the plants and animals in the Home page drawing.
 const SCENES = {
   events: (
     <>
-      <Flowers>
-        <ButterflyWeed x={92} y={222} />
-        <ButterflyWeed x={222} y={182} />
-        <ButterflyWeed x={352} y={232} />
-      </Flowers>
-      <Monarch x={92} y={62} scale={0.95} turn={-20} />
-      <Monarch x={246} y={62} scale={0.7} turn={26} />
+      <Calendar />
+      <TreePlanter />
     </>
   ),
   learn: (

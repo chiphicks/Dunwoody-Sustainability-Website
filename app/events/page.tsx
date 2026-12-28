@@ -20,7 +20,9 @@ export default async function Events({ searchParams }: PageProps<"/events">) {
   return (
     <>
       <PageHeader title="Events" art={<BandArt scene="events" />}>
-        Dunwoody first, then nearby cities, Atlanta, the rest of Georgia and online. Check the organizer&apos;s page before you go.
+        Join, Learn, Take Action
+        <br />
+        Check the organizer&apos;s page before you go.
       </PageHeader>
       <div className="wrap section">
         <nav aria-label="Filter events by area" className="filters">

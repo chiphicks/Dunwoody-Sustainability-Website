@@ -171,6 +171,21 @@ ul { padding-left: 1.2rem; }
 .fridge-dark { fill: #1f5a4e; }
 .fridge-leaf { fill: #d7ecd0; }
 .fridge-vein { fill: none; stroke: #1f5a4e; stroke-width: 3; stroke-linecap: round; }
+.cal-page { fill: #fff; }
+.cal-top { fill: #cf5f2b; }
+.cal-ring, .cal-days, .cal-vein { fill: none; stroke: #1f5a4e; stroke-width: 5; stroke-linecap: round; }
+.cal-days { stroke: #b9cfc4; stroke-width: 6; stroke-dasharray: 0.1 18; }
+.cal-vein { stroke-width: 2.4; }
+.planter-leg, .planter-back-leg, .planter-boot, .planter-shirt, .planter-sleeve, .planter-skin-line, .planter-trunk, .planter-brim { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.planter-leg { stroke: #2f6f8f; stroke-width: 19; }
+.planter-back-leg { stroke: #235570; stroke-width: 18; }
+.planter-boot { stroke: #5f3d27; stroke-width: 14; }
+.planter-shirt { stroke: #8567d6; stroke-width: 31; }
+.planter-sleeve { stroke: #a48bea; stroke-width: 13; }
+.planter-skin { fill: #b97a4e; }
+.planter-skin-line { stroke: #b97a4e; stroke-width: 9; }
+.planter-trunk { stroke: #7a5236; stroke-width: 8; }
+.planter-brim { stroke: #f2a51e; stroke-width: 6; }
 .band-art .bee-wing { fill: #a9cfbf; }
 .band-art .hummer-wing { fill: #8fc3ae; }
 .header-photo { display: block; width: 10rem; height: auto; border-radius: 6px; }
