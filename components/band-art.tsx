@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { GUIDE_ART } from "@/components/guide-art";
 import { ButterflyWeed, Coneflower, GeorgiaAster } from "@/components/meadow";
 import { BumbleBee, Cardinal, Hummingbird, Pine, Swallowtail } from "@/components/wildlife";
 
@@ -258,12 +259,15 @@ const SCENES = {
   ),
 };
 
-/** The drawing at the right of a page's green band. It is decoration, so screen readers skip it. */
-export function BandArt({ scene }: { scene: keyof typeof SCENES }) {
+/**
+ * The drawing at the right of a page's green band. It is decoration, so screen readers skip it.
+ * A Learn article uses the drawing for its own topic, if there is one.
+ */
+export function BandArt({ scene, guide = "" }: { scene: keyof typeof SCENES; guide?: string }) {
   return (
     <svg className="meadow band-art" viewBox="0 0 320 220" aria-hidden="true">
       <path className="band-hill" d="M-6000 200 H-1600 C-1000 178 -500 206 0 194 C120 190 220 200 320 192 C900 178 1500 204 2200 190 H6000 V240 H-6000 Z" />
-      {SCENES[scene]}
+      {GUIDE_ART[guide] ?? SCENES[scene]}
       <path className="band-hill-near" d="M-6000 210 H-1600 C-900 198 -400 214 0 205 C100 202 220 210 320 204 C900 194 1500 212 2200 202 H6000 V240 H-6000 Z" />
     </svg>
   );

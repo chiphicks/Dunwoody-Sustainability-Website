@@ -195,6 +195,23 @@ ul { padding-left: 1.2rem; }
 .heading-line { fill: none; stroke: #1f5a4e; stroke-width: 7; stroke-linecap: round; }
 .seal-vein { fill: none; stroke: #d7ecd0; stroke-width: 2.2; stroke-linecap: round; }
 .coin-edge { fill: none; stroke: #c98212; stroke-width: 2.5; stroke-linecap: round; }
+.wood { fill: #a8713f; }
+.wood-light { fill: #c48d55; }
+.tape-line { fill: none; stroke: #ecd9b4; stroke-width: 5; }
+.cart { fill: #3a7fa3; }
+.cart-shade { fill: #2c6685; }
+.cart-dark { fill: #1d4a63; }
+.egg { fill: #f6e3c8; }
+.bottle { fill: #8cc7d6; }
+.can { fill: #c3cfd0; }
+.can-top { fill: #e6ecec; }
+.recycle-line { fill: none; stroke: #fff; stroke-width: 7; }
+.bulb-rays { fill: none; stroke: #f2a51e; stroke-width: 6; stroke-linecap: round; }
+.canopy-vein { fill: none; stroke: #d7ecd0; stroke-width: 3; stroke-linecap: round; }
+.cable { fill: none; stroke: #3b2417; stroke-width: 5; stroke-linecap: round; }
+.tire { fill: #2b2f33; }
+.panel { fill: #235570; }
+.panel-line { fill: none; stroke: #7fb0c8; stroke-width: 1.6; }
 .sign-line { fill: none; stroke: #fff; stroke-width: 5; stroke-linecap: round; }
 .planter-leg, .planter-back-leg, .planter-boot, .planter-shirt, .planter-sleeve, .planter-skin-line, .planter-trunk, .planter-brim { fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .planter-leg { stroke: #2f6f8f; stroke-width: 19; }

@@ -26,7 +26,7 @@ export default async function GuidePage({ params }: PageProps<"/learn/[id]">) {
 
   return (
     <>
-      <PageHeader title={guide.title} art={<BandArt scene="learn" />}>{guide.summary}</PageHeader>
+      <PageHeader title={guide.title} art={<BandArt scene="learn" guide={guide.id} />}>{guide.summary}</PageHeader>
       <article className="wrap section prose">
         {guide.status === "placeholder" && (
           <p className="placeholder-tag">Placeholder, guide not written yet</p>
