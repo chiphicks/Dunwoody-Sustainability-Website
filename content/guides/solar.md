@@ -35,9 +35,10 @@ Solar panels alone shut off in an outage, to protect the people repairing the li
 1. **Save energy first.** A [more efficient home](/learn/energy-efficiency) needs a smaller system.
 2. **Check your roof.** Look at its age, its shade and how much sun it gets. If it needs replacing soon, do both jobs together.
 3. **Get several bids.** Compare system size, expected output, full cost and warranties. Our list of [solar companies](/local-shops#better-tomorrow-solar) is a place to start.
-4. **Ask how extra power is credited.** Georgia Power pays less for power you send to the grid than you pay to buy it, so using your own solar during the day saves the most.
-5. **Read the contract slowly.** Ask about the interest rate, liens on your home, and what happens if you sell. Walk away from anyone who promises free solar or rushes you.
-6. **Get the permit.** Dunwoody has a [faster permit for rooftop solar](/policy-and-grants#dunwoody-solar-permit). Check your homeowners association's rules too.
+4. **Compare ways to pay.** You can buy, borrow, lease, or pay only for the power the panels make. A [2015 Georgia law](/policy-and-grants#georgia-solar-financing-act) allows the last two, which can remove most of the upfront cost. The full text is in the [Georgia Code](https://law.justia.com/codes/georgia/2024/title-46/chapter-3/article-1/part-4/section-46-3-61/).
+5. **Ask how extra power is credited.** Georgia Power pays less for power you send to the grid than you pay to buy it, so using your own solar during the day saves the most.
+6. **Read the contract slowly.** Ask about the interest rate, liens on your home, and what happens if you sell. Walk away from anyone who promises free solar or rushes you.
+7. **Get the permit.** Dunwoody has a [faster permit for rooftop solar](/policy-and-grants#dunwoody-solar-permit). Check your homeowners association's rules too.
 
 The [federal tax credit for home solar](/policy-and-grants#federal-solar-credit) ended for spending after 2025, so be careful with ads that still promise it.
 

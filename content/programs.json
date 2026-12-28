@@ -144,6 +144,18 @@
     "lastChecked": "2026-12-27"
   },
   {
+    "id": "georgia-solar-financing-act",
+    "status": "verified",
+    "title": "Solar Power Free-Market Financing Act of 2015 (House Bill 57)",
+    "summary": "Lets property owners go solar with little or no upfront cost through a third-party company. You can lease the panels, or sign a Solar Energy Procurement Agreement and pay for the power they produce, much like a power purchase agreement. The company isn't treated as an electric utility under the Georgia Territorial Electric Service Act, and your utility can't block the installation. Systems financed this way are limited to 10 kilowatts for homes and 125 percent of peak demand for businesses. Your utility needs 30 days' notice before the system starts. Georgia Code sections 46-3-60 to 46-3-66.",
+    "level": "state",
+    "kind": "regulation",
+    "state": "in effect",
+    "appliesTo": "Georgia homes and businesses that lease or finance solar through a third party",
+    "sourceUrl": "https://legiscan.com/GA/text/HB57/id/1191571/Georgia-2015-HB57-Enrolled.pdf",
+    "lastChecked": "2026-12-27"
+  },
+  {
     "id": "federal-solar-credit",
     "status": "verified",
     "title": "Federal home solar tax credit (25D)",
