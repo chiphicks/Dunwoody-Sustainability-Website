@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Bricolage_Grotesque, Source_Sans_3 } from "next/font/google";
+import { Figtree } from "next/font/google";
 import Image from "next/image";
 import Link from "next/link";
 import { ContactEmail } from "@/components/contact";
@@ -9,8 +9,7 @@ import { site } from "@/lib/content";
 import logo from "./icon.svg";
 import "./globals.css";
 
-const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-display" });
-const body = Source_Sans_3({ subsets: ["latin"], variable: "--font-body" });
+const figtree = Figtree({ subsets: ["latin"], variable: "--font" });
 
 export const metadata: Metadata = {
   title: { default: `${site.name}: ${site.tagline}`, template: `%s | ${site.name}` },
@@ -22,7 +21,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${body.variable}`}>
+    <html lang="en" className={figtree.variable}>
       <body>
         <a className="skip" href="#content">
           Skip to content
