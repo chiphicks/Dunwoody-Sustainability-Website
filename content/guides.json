@@ -198,8 +198,63 @@
   },
   {
     "id": "solar",
-    "status": "placeholder",
+    "status": "verified",
     "title": "Solar",
-    "summary": "How home solar works in Georgia and what to ask an installer."
+    "summary": "Why solar costs less and does more than ever, what's myth and what's fact, and how to start.",
+    "lastChecked": "2026-12-27",
+    "sources": [
+      {
+        "title": "Pew Research Center: Solar panel prices",
+        "url": "https://www.pewresearch.org/chart/sr_26-07-14_globalenergytrends_2/"
+      },
+      {
+        "title": "Berkeley Lab: Distributed solar, 2026 data update",
+        "url": "https://emp.lbl.gov/sites/default/files/2026-08/Distributed%20Solar%20&%20Storage-2026%20Data%20Update_FINAL.pdf"
+      },
+      {
+        "title": "pv magazine: Qcells makes solar cells in Cartersville",
+        "url": "https://pv-magazine-usa.com/2026/06/09/qcells-begins-production-of-solar-cells-in-cartersville-georgia/"
+      },
+      {
+        "title": "Solar Power World: Georgia church resilience hub",
+        "url": "https://www.solarpowerworldonline.com/2026/04/georgia-church-adds-solar-storage-and-ev-chargers-to-campus-to-act-as-communitys-resilience-hub/"
+      },
+      {
+        "title": "U.S. Department of Energy: Hail and solar panels",
+        "url": "https://www.energy.gov/cmei/femp/hail-damage-mitigation-pv-systems"
+      },
+      {
+        "title": "VPS and Kia Georgia: Solar canopy completed",
+        "url": "https://www.manilatimes.net/2026/04/23/tmt-newswire/globenewswire/vps-and-kia-georgia-complete-landmark-automotive-hail-protection-and-solar-canopy-project/2327305"
+      },
+      {
+        "title": "EPA: What solar panels are made of and how they're recycled",
+        "url": "https://www.epa.gov/hw/solar-panel-recycling"
+      },
+      {
+        "title": "RatedPower: Metals used in solar panels",
+        "url": "https://ratedpower.com/blog/rare-metals-photovoltaic/"
+      },
+      {
+        "title": "Green Stocks Research: Silver use, citing the International Energy Agency",
+        "url": "https://greenstocksresearch.com/solar-panels-silver-intensity/"
+      },
+      {
+        "title": "Hanwha Qcells: EcoRecycle launch",
+        "url": "https://www.hanwha.com/newsroom/news/press-releases/hanwha-qcells-expands-us-manufacturing-operations-with-launch-of-solar-recycling-business-ecorecycle.do"
+      },
+      {
+        "title": "Georgia Power: Rooftop solar questions",
+        "url": "https://www.georgiapower.com/residential/solutions/solar/rooftop-installations/faqs.html"
+      },
+      {
+        "title": "Georgia Consumer Protection Division: Solar power for your home",
+        "url": "https://consumer.georgia.gov/node/4176"
+      },
+      {
+        "title": "U.S. Department of Energy: Steps to going solar",
+        "url": "https://www.energy.gov/cmei/systems/articles/walk-me-through-it-step-step-guide-consumers-going-solar"
+      }
+    ]
   }
 ]

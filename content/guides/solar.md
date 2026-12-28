@@ -1,6 +1,46 @@
-## What this guide will answer
+Solar panels cost far less than they used to, and each one makes more power. That makes solar one of the best tools we have for lowering energy bills, cutting pollution and keeping the lights on when storms hit.
 
-- Is your roof a good fit?
-- How does your power company credit extra solar power?
-- Which permits do you need in Dunwoody?
-- What should you ask before you sign a contract?
+You don't have to cover your roof tomorrow. Asking for a quote, or asking your school or congregation whether it has looked into solar, is a good first step.
+
+## Cheaper and better every year
+
+- **Lower cost:** The price of solar panels fell about 96 percent between 2000 and 2024, from $6.29 to $0.26 per watt after inflation.
+- **More power:** Home solar panels are about 50 percent more efficient than in 2010, so you need fewer of them.
+- **Made in Georgia:** Qcells builds panels in Dalton and Cartersville. In 2026 it began making the solar cells inside them in Cartersville too.
+
+## Help with energy costs
+
+Sunlight is free, and it doesn't go up in price. A solar system can cut the power you buy for 25 years or more, which helps families, schools and congregations with tight budgets.
+
+Savings depend on your roof, your bill and how you pay for the system. Get the numbers for your own home before you decide.
+
+## Stronger communities
+
+Solar with batteries can keep a building running when the grid goes down. That turns it into a place where neighbors can charge phones, keep medicine cold and find shelter.
+
+New Bethel AME Church in Lithonia did this in 2026. Its panels and batteries are expected to cover about 80 percent of the church's yearly energy needs, and help it serve as a resilience hub in severe weather.
+
+Solar panels alone shut off in an outage, to protect the people repairing the lines. You need a battery to keep power on.
+
+## Myths and facts
+
+**"Hail will destroy the panels."** Panels are covered with tough, industrial-strength glass, and they have survived most hail. Very large hail, over about 1¾ inches, can break them. Kia trusts them: after hail damaged more than 13,000 vehicles at its West Point, Georgia plant in 2023, it put up [canopies topped with solar panels](https://www.vpslp.com/blog/kia-combines-hail-protection-shield-with-solar-panels-at-georgia-assembly-plant/) that protect the cars and make power.
+
+**"They're full of rare metals."** Most panels are silicon, glass, aluminum and copper, and the solar industry doesn't rely on rare earth metals. Panels do contain a very small amount of silver, and makers are using less of it. A typical solar cell needed about 16 milligrams per watt in 2020 and about 10 in 2024.
+
+**"Old panels just become trash."** Many still go to landfills today, but that is changing here in Georgia. In June 2025, Qcells launched [EcoRecycle](https://www.hanwha.com/newsroom/news/press-releases/hanwha-qcells-expands-us-manufacturing-operations-with-launch-of-solar-recycling-business-ecorecycle.do), a recycling business in Cartersville. At full capacity it can recycle about 500,000 panels a year. Qcells employees say 90 percent of the materials in a used panel can be recycled.
+
+## If you're thinking about solar at home
+
+1. **Save energy first.** A [more efficient home](/learn/energy-efficiency) needs a smaller system.
+2. **Check your roof.** Look at its age, its shade and how much sun it gets. If it needs replacing soon, do both jobs together.
+3. **Get several bids.** Compare system size, expected output, full cost and warranties. Our list of [solar companies](/local-shops#better-tomorrow-solar) is a place to start.
+4. **Ask how extra power is credited.** Georgia Power pays less for power you send to the grid than you pay to buy it, so using your own solar during the day saves the most.
+5. **Read the contract slowly.** Ask about the interest rate, liens on your home, and what happens if you sell. Walk away from anyone who promises free solar or rushes you.
+6. **Get the permit.** Dunwoody has a [faster permit for rooftop solar](/policy-and-grants#dunwoody-solar-permit). Check your homeowners association's rules too.
+
+The [federal tax credit for home solar](/policy-and-grants#federal-solar-credit) ended for spending after 2025, so be careful with ads that still promise it.
+
+## Read more
+
+Bill McKibben's 2025 book [Here Comes the Sun](https://billmckibben.com/books/here-comes-the-sun/) tells the story of how fast solar is growing around the world.
