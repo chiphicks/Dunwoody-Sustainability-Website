@@ -4,14 +4,16 @@ Every banana peel counts. Start with coffee grounds and vegetable scraps, and bu
 
 ## Have it picked up
 
-[CompostNow](https://www.compostnow.org/services/for-your-home) collects food scraps from homes and businesses in the Atlanta area.
+[CompostNow](https://www.compostnow.org/services/for-your-home) collects food scraps from homes and businesses in the Atlanta area, including Dunwoody.
 
 - You get a bin, and they swap it for a clean one every week or every other week.
 - It takes things a backyard pile can't, including meat, dairy and small bones.
 - Home plans start at $29 a month, and the first two pickups are free.
 - Homes get an update on their impact after every pickup. Businesses get monthly reports.
 
-Check with them first that they serve your street. This also works for apartments, workplaces and congregations.
+This also works for apartments, workplaces and congregations.
+
+We hope Dunwoody can form a partnership with CompostNow in the near future, similar to the [City of Chamblee's curbside program](https://www.compostnow.org/community-programs/chamblee-compost-service), which cuts the monthly fee for residents to just $19!
 
 ## Do it in your backyard
 

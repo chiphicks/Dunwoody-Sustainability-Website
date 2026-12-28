@@ -47,5 +47,5 @@ Privet, English ivy, Chinese and Japanese wisteria, Japanese honeysuckle, kudzu 
 
 ## Learn more and find plants
 
-- The [Georgia Native Plant Society](https://gnps.org) has a wealth of information and frequent plant walks, called rambles, in area parks, led by Board Chair Michael Cowan. Dates are on its [calendar](https://gnps.org/calendar/).
-- See our list of [native plant nurseries](/local-shops#cottage-garden-natives).
+- The [Georgia Native Plant Society](https://gnps.org) has a wealth of information and frequent plant walks, called rambles, in area parks. Board Chair Michael Cowan leads them himself. Dates are on its [calendar](https://gnps.org/calendar/).
+- [Cottage Garden Natives](/local-shops#cottage-garden-natives) in Lithonia grows plants native to the Georgia Piedmont and the Southeast.
