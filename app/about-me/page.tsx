@@ -6,8 +6,9 @@ import { WildflowerBand } from "@/components/meadow";
 import { SocialLinks } from "@/components/social-links";
 import { PageHeader } from "@/components/ui";
 import { aboutText, site } from "@/lib/content";
-import portrait from "@/public/about/anne-hicks.jpg";
 import bikePhoto from "@/public/about/anne-hicks-bike.jpg";
+import creekPhoto from "@/public/about/anne-hicks-creek.jpg";
+import portrait from "@/public/about/anne-hicks-roof.jpg";
 
 export const metadata: Metadata = { title: "About Anne" };
 
@@ -25,7 +26,7 @@ export default async function AboutMe() {
             <Image
               className="header-photo"
               src={portrait}
-              alt={`${name} smiles outdoors in sunglasses and a gray T-shirt that reads Solarize Dunwoody.`}
+              alt={`${name} smiles on a flat church roof where solar panel mounts are being installed.`}
               sizes="160px"
               preload
             />
@@ -52,14 +53,21 @@ export default async function AboutMe() {
             )}
           </div>
         </section>
-        <section className="contact">
-          <h2>Email {name}</h2>
-          <p>Write with a question, an idea, or an event or business we should list.</p>
-          <p>
-            <ContactEmail />
-          </p>
-          <h3>Follow {name}</h3>
-          <SocialLinks owner={name} links={social} />
+        <section className="contact with-photo">
+          <div>
+            <h2>Email {name}</h2>
+            <p>Write with a question, an idea, or an event or business we should list.</p>
+            <p>
+              <ContactEmail />
+            </p>
+            <h3>Follow {name}</h3>
+            <SocialLinks owner={name} links={social} />
+          </div>
+          <Image
+            src={creekPhoto}
+            alt={`${name} sits on a rock beside a creek, reaching down to the water among fallen autumn leaves.`}
+            sizes="(max-width: 48rem) 100vw, 320px"
+          />
         </section>
       </div>
     </>
