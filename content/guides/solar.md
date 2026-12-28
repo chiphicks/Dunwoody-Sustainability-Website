@@ -28,7 +28,7 @@ Solar panels alone shut off in an outage, to protect the people repairing the li
 
 **"They're full of rare metals."** Most panels are silicon, glass, aluminum and copper, and the solar industry doesn't rely on rare earth metals. Panels do contain a very small amount of silver, and makers are using less of it. A typical solar cell needed about 16 milligrams per watt in 2020 and about 10 in 2024.
 
-**"Old panels just become trash."** Many still go to landfills today, but that is changing here in Georgia. In June 2025, Qcells launched [EcoRecycle](https://www.hanwha.com/newsroom/news/press-releases/hanwha-qcells-expands-us-manufacturing-operations-with-launch-of-solar-recycling-business-ecorecycle.do), a recycling business in Cartersville. At full capacity it can recycle about 500,000 panels a year. Qcells employees say 90 percent of the materials in a used panel can be recycled.
+**"Old panels just become trash."** Many still go to landfills today, but that is changing here in Georgia. In June 2025, Qcells launched [EcoRecycle](https://www.hanwha.com/newsroom/news/press-releases/hanwha-qcells-expands-us-manufacturing-operations-with-launch-of-solar-recycling-business-ecorecycle.do), a recycling business in Cartersville. At full capacity it can recycle about 500,000 panels a year. The vast majority of the materials in used solar panels can be recycled.
 
 ## If you're thinking about solar at home
 
