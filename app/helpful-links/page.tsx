@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import { SocialLinks } from "@/components/social-links";
 import { BandArt } from "@/components/band-art";
-import { PageHeader, PlaceholderTag } from "@/components/ui";
+import { LastChecked, PageHeader, PlaceholderTag } from "@/components/ui";
 import { allLinks } from "@/lib/content";
-import { formatDate } from "@/lib/dates";
 
 export const metadata: Metadata = { title: "Helpful Links" };
 
@@ -21,7 +20,7 @@ export default function HelpfulLinks() {
           <section key={category}>
             <h2>{heading}</h2>
             <ul className="cards">
-              {allLinks.filter((link) => link.category === category).map(({ id, status, title, summary, url, facebook, instagram, lastChecked }) => (
+              {allLinks.filter((link) => link.category === category).map(({ id, status, title, summary, url, facebook, instagram }) => (
                 <li key={id} id={id} className={status === "placeholder" ? "item is-placeholder" : "item"}>
                   {status === "placeholder" && <PlaceholderTag />}
                   <h3>{url ? <a href={url}>{title}</a> : title}</h3>
@@ -29,18 +28,12 @@ export default function HelpfulLinks() {
                   {(facebook || instagram) && (
                     <SocialLinks owner={title} links={{ Facebook: facebook, Instagram: instagram }} />
                   )}
-                  {lastChecked && (
-                    <p className="source">
-                      <span>
-                        Last checked <time dateTime={lastChecked}>{formatDate(lastChecked)}</time>
-                      </span>
-                    </p>
-                  )}
                 </li>
               ))}
             </ul>
           </section>
         ))}
+        <LastChecked items={allLinks} />
       </div>
     </>
   );

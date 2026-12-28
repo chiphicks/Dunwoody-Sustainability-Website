@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { connection } from "next/server";
 import { BandArt } from "@/components/band-art";
-import { Item, PageHeader, Source } from "@/components/ui";
+import { Item, LastChecked, PageHeader, Source } from "@/components/ui";
 import { allPrograms } from "@/lib/content";
 import { todayInDunwoody } from "@/lib/content-rules.mjs";
 import { formatDate } from "@/lib/dates";
@@ -49,7 +49,7 @@ export default async function PolicyAndGrants() {
                           Deadline: <time dateTime={program.deadline}>{formatDate(program.deadline)}</time>
                         </p>
                       )}
-                      <Source url={program.sourceUrl} checked={program.lastChecked} />
+                      <Source url={program.sourceUrl} />
                     </Item>
                   );
                 })}
@@ -57,6 +57,7 @@ export default async function PolicyAndGrants() {
             </section>
           );
         })}
+        <LastChecked items={allPrograms} />
       </div>
     </>
   );

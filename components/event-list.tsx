@@ -45,7 +45,7 @@ export function EventList({ events }: { events: SiteEvent[] }) {
               </a>
             </p>
           )}
-          <Source url={event.sourceUrl} checked={event.lastChecked} />
+          <Source url={event.sourceUrl} />
         </Item>
       ))}
     </ul>

@@ -4,9 +4,8 @@ import { notFound } from "next/navigation";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { BandArt } from "@/components/band-art";
-import { PageHeader } from "@/components/ui";
+import { LastChecked, PageHeader } from "@/components/ui";
 import { allGuides, guideText } from "@/lib/content";
-import { formatDate } from "@/lib/dates";
 
 export const dynamicParams = false;
 
@@ -33,7 +32,7 @@ export default async function GuidePage({ params }: PageProps<"/learn/[id]">) {
           <p className="placeholder-tag">Placeholder, guide not written yet</p>
         )}
         <Markdown remarkPlugins={[remarkGfm]}>{await guideText(id)}</Markdown>
-        {guide.sources && guide.lastChecked && (
+        {guide.sources && (
           <section>
             <h2>Sources</h2>
             <ul>
@@ -43,14 +42,12 @@ export default async function GuidePage({ params }: PageProps<"/learn/[id]">) {
                 </li>
               ))}
             </ul>
-            <p>
-              Last checked <time dateTime={guide.lastChecked}>{formatDate(guide.lastChecked)}</time>
-            </p>
           </section>
         )}
         <p>
           <Link href="/learn">Back to Learn</Link>
         </p>
+        <LastChecked items={[guide]} />
       </article>
     </>
   );

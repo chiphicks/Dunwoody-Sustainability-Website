@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { BandArt } from "@/components/band-art";
-import { Item, PageHeader, Source } from "@/components/ui";
+import { Item, LastChecked, PageHeader, Source } from "@/components/ui";
 import { allShops, areaOf, site } from "@/lib/content";
 
 export const metadata: Metadata = { title: "Green Businesses" };
@@ -48,13 +48,14 @@ export default function GreenBusinesses() {
                         <a href={shop.website}>Visit {shop.title}</a>
                       </p>
                     )}
-                    <Source url={shop.sourceUrl} checked={shop.lastChecked} />
+                    <Source url={shop.sourceUrl} />
                   </Item>
                 ))}
               </ul>
             </section>
           );
         })}
+        <LastChecked items={allShops} />
       </div>
     </>
   );

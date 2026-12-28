@@ -219,7 +219,8 @@ ul { padding-left: 1.2rem; }
 .label { color: var(--soft); margin-bottom: 0.35rem; }
 .label::first-letter { text-transform: uppercase; }
 .when { font-weight: 650; margin-bottom: 0.35rem; }
-.source { display: flex; flex-wrap: wrap; gap: 0 1.25rem; font-size: 1rem; color: var(--soft); }
+.source { font-size: 1rem; }
+.last-checked { grid-column: 1 / -1; margin: 3rem 0 0; font-size: 1rem; color: var(--soft); }
 .social { display: flex; flex-wrap: wrap; gap: 0.25rem; margin-left: -9px; }
 .social a { display: grid; place-items: center; min-width: 44px; min-height: 44px; color: var(--pine); border-radius: 6px; }
 .social a:hover { color: var(--aster); }

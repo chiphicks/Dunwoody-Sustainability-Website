@@ -21,15 +21,24 @@ export function PlaceholderTag() {
   return <p className="placeholder-tag">Placeholder, not a real listing</p>;
 }
 
-/** Shows where a fact came from and when it was last checked. */
-export function Source({ url, checked }: { url?: string; checked?: string }) {
-  if (!url || !checked) return null;
+/** Links to the page that confirms a listing. */
+export function Source({ url }: { url?: string }) {
+  if (!url) return null;
   return (
     <p className="source">
       <a href={url}>Source: {new URL(url).hostname.replace(/^www\./, "")}</a>
-      <span>
-        Last checked <time dateTime={checked}>{formatDate(checked)}</time>
-      </span>
+    </p>
+  );
+}
+
+/** One line for the bottom of a page. It gives the oldest date, so it is true for every item shown. */
+export function LastChecked({ items }: { items: { lastChecked?: string }[] }) {
+  const dates = items.flatMap(({ lastChecked }) => lastChecked ?? []).sort();
+  if (dates.length === 0) return null;
+  return (
+    <p className="last-checked">
+      Last checked <time dateTime={dates[0]}>{formatDate(dates[0])}</time>
+      {dates[0] !== dates.at(-1) && " or later"}
     </p>
   );
 }

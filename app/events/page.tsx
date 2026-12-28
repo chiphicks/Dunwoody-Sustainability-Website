@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { EventList } from "@/components/event-list";
 import { BandArt } from "@/components/band-art";
-import { PageHeader } from "@/components/ui";
+import { LastChecked, PageHeader } from "@/components/ui";
 import { allEvents, areaName, areaOf, site } from "@/lib/content";
 import { upcoming } from "@/lib/content-rules.mjs";
 
@@ -16,6 +16,7 @@ export default async function Events({ searchParams }: PageProps<"/events">) {
   const { area } = await searchParams;
   const selected = AREAS.find((name) => name.toLowerCase() === area);
   const events = upcoming(allEvents, new Date());
+  const shown = events.filter((event) => !selected || areaOf(event.city) === selected);
 
   return (
     <>
@@ -44,9 +45,10 @@ export default async function Events({ searchParams }: PageProps<"/events">) {
           <section key={name}>
             <h2>{areaName(name)}</h2>
             {name === "Nearby" && <p>{site.cities.Nearby.join(", ")}</p>}
-            <EventList events={events.filter((event) => areaOf(event.city) === name)} />
+            <EventList events={shown.filter((event) => areaOf(event.city) === name)} />
           </section>
         ))}
+        <LastChecked items={shown} />
       </div>
     </>
   );

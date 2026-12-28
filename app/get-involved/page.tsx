@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BandArt } from "@/components/band-art";
-import { Item, PageHeader, Source } from "@/components/ui";
+import { Item, LastChecked, PageHeader, Source } from "@/components/ui";
 import { allGroups } from "@/lib/content";
 
 export const metadata: Metadata = { title: "Get Involved" };
@@ -33,11 +33,12 @@ export default function GetInvolved() {
                     <a href={group.signUpUrl}>{group.linkText ?? `Visit ${group.title}`}</a>
                   </p>
                 )}
-                <Source url={group.sourceUrl} checked={group.lastChecked} />
+                <Source url={group.sourceUrl} />
               </Item>
             ))}
           </ul>
         </section>
+        <LastChecked items={allGroups} />
       </div>
     </>
   );
