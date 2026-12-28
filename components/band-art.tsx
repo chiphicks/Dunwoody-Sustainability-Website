@@ -26,7 +26,7 @@ function Refrigerator() {
 /** A wall calendar page with one day marked by a leaf. */
 function Calendar() {
   return (
-    <g transform="translate(8 52) rotate(-5 42 42)">
+    <g transform="translate(92 36) rotate(-5 66 66) scale(1.58)">
       <rect className="cal-page" width="84" height="84" rx="8" />
       <path className="cal-top" d="M8 0 H76 A8 8 0 0 1 84 8 V24 H0 V8 A8 8 0 0 1 8 0 Z" />
       <path className="cal-ring" d="M24 -7 V9 M60 -7 V9" />
@@ -67,8 +67,11 @@ function TreePlanter() {
 const SCENES = {
   events: (
     <>
+      <Flowers>
+        <ButterflyWeed x={64} y={236} />
+        <ButterflyWeed x={386} y={214} />
+      </Flowers>
       <Calendar />
-      <TreePlanter />
     </>
   ),
   learn: (
@@ -100,13 +103,11 @@ const SCENES = {
   involved: (
     <>
       <Flowers>
-        <GeorgiaAster x={70} y={176} />
-        <GeorgiaAster x={176} y={112} />
-        <GeorgiaAster x={282} y={150} />
-        <GeorgiaAster x={376} y={196} />
+        <GeorgiaAster x={34} y={196} />
+        <GeorgiaAster x={104} y={156} />
       </Flowers>
-      <BumbleBee x={64} y={44} scale={0.85} turn={-8} />
-      <BumbleBee x={196} y={32} scale={0.7} turn={10} />
+      <BumbleBee x={116} y={44} scale={0.8} turn={10} />
+      <TreePlanter />
     </>
   ),
   links: (

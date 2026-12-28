@@ -33,7 +33,7 @@ async function allEntries(): Promise<Entry[]> {
     { href: "/learn", title: "Learn", summary: "Practical help for homes, yards and apartments in Dunwoody." },
     { href: "/policy-and-grants", title: "Policy & Grants", summary: "Laws, regulations, ordinances, guidelines and grant opportunities affecting the environment." },
     { href: "/local-shops", title: "Green Businesses", summary: "Refilleries, thrift stores, solar companies, regenerative landscapers and native plant nurseries." },
-    { href: "/get-involved", title: "Get Involved", summary: "Local groups and public meetings." },
+    { href: "/get-involved", title: "Get Involved", summary: "Year-round ways to volunteer and take part near Dunwoody." },
     { href: "/helpful-links", title: "Helpful Links", summary: "Local and Georgia groups to follow." },
     { href: "/gallery", title: "Gallery", summary: "Photos from the community." },
     { href: "/about-me", title: "About Anne", summary: `${role}. Contact and email.`, text: await aboutText() },

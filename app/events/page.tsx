@@ -20,9 +20,7 @@ export default async function Events({ searchParams }: PageProps<"/events">) {
   return (
     <>
       <PageHeader title="Events" art={<BandArt scene="events" />}>
-        Join, Learn, Take Action
-        <br />
-        Check the organizer&apos;s page before you go.
+        See what&apos;s coming up in and around Dunwoody. Check the organizer&apos;s page before you go.
       </PageHeader>
       <div className="wrap section">
         <nav aria-label="Filter events by area" className="filters">
@@ -39,6 +37,9 @@ export default async function Events({ searchParams }: PageProps<"/events">) {
             </Link>
           ))}
         </nav>
+        <p>
+          Want to help year-round? <Link href="/get-involved">Get Involved</Link>
+        </p>
         {AREAS.filter((name) => !selected || name === selected).map((name) => (
           <section key={name}>
             <h2>{areaName(name)}</h2>
