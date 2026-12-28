@@ -1,4 +1,4 @@
-import { BoxTurtle, BumbleBee, Cardinal, Hummingbird, Monarch, Pine, RedOak, Swallowtail } from "@/components/wildlife";
+import { BoxTurtle, BumbleBee, Cardinal, Hummingbird, Monarch, RedOak, Swallowtail } from "@/components/wildlife";
 
 // Four wildflowers native to Georgia, drawn to be recognizable:
 // purple coneflower (Echinacea purpurea), brown-eyed Susan (Rudbeckia triloba),
@@ -170,11 +170,6 @@ export function Sun({ x, y }: Point) {
   );
 }
 
-const PINES = [
-  [-300, 0.7], [-255, 0.55], [-96, 0.72], [-50, 0.95], [6, 0.7], [60, 0.85],
-  [330, 0.6], [372, 0.78], [690, 0.8], [745, 0.65],
-] as const;
-
 /**
  * The Home page scene. The hills run far past both sides of the drawing, so they
  * fill the full width of the page behind the text.
@@ -185,12 +180,9 @@ export function Meadow() {
       className="meadow"
       viewBox="0 0 640 600"
       role="img"
-      aria-label="Drawing of a sunny Georgia meadow. A cardinal sits in a red oak while a hummingbird, two butterflies and a bumble bee visit purple coneflowers, brown-eyed Susans, butterfly weed and Georgia asters. A box turtle walks below, with pines on the hills behind."
+      aria-label="Drawing of a sunny Georgia meadow. A cardinal sits in a red oak while a hummingbird, two butterflies and a bumble bee visit purple coneflowers, brown-eyed Susans, butterfly weed and Georgia asters. A box turtle walks below."
     >
       <Sun x={196} y={72} />
-      {PINES.map(([x, scale]) => (
-        <Pine key={x} x={x} y={490} scale={scale} />
-      ))}
       <path className="hill-far" d="M-1600 500 C-1200 440 -900 520 -560 486 C-300 460 -120 500 80 466 C260 436 420 480 620 456 C900 430 1300 490 2200 460 V620 H-1600 Z" />
       <path className="hill-mid" d="M-1600 540 C-1000 510 -500 560 -160 536 C80 520 240 500 420 516 C640 530 1000 490 2200 520 V620 H-1600 Z" />
       <RedOak />
