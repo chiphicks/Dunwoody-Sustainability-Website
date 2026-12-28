@@ -17,7 +17,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font: 1.125rem/1.6 var(--font-body), system-ui, sans-serif;
+  font: 1.125rem/1.35 var(--font-body), system-ui, sans-serif;
 }
 
 h1, h2, h3, .site-name {
@@ -28,7 +28,7 @@ h1, h2, h3, .site-name {
 h1 { font-size: clamp(2.3rem, 1.6rem + 3.2vw, 4rem); font-weight: 700; letter-spacing: -0.025em; margin: 0; }
 h2 { font-size: clamp(1.5rem, 1.3rem + 0.9vw, 2rem); font-weight: 650; letter-spacing: -0.015em; margin: 0 0 0.6rem; }
 h3 { font-size: 1.25rem; font-weight: 650; margin: 0; }
-p { margin: 0 0 0.75rem; max-width: 65ch; }
+p { margin: 0 0 0.6rem; max-width: 65ch; }
 a { color: var(--aster); text-underline-offset: 0.18em; }
 a:hover { text-decoration-thickness: 0.14em; }
 :focus-visible { outline: 3px solid var(--aster); outline-offset: 3px; border-radius: 2px; }
@@ -80,7 +80,7 @@ ul { padding-left: 1.2rem; }
 .hero .wrap { display: grid; grid-template-columns: 1.1fr 1fr; align-items: end; gap: 2rem; }
 .hero .wrap > div { padding-block: clamp(2.5rem, 7vw, 6rem) clamp(4rem, 10vw, 9rem); position: relative; z-index: 1; }
 .hero h1 { margin-bottom: 1.25rem; }
-.hero p { font-size: 1.3rem; line-height: 1.45; max-width: 34ch; }
+.hero p { font-size: 1.3rem; line-height: 1.35; max-width: 34ch; }
 .hero a { color: #fff; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin-top: 2rem; }
 .hero .button { background: var(--susan); color: var(--bark); font-weight: 650; text-decoration: none; padding: 0.7rem 1.4rem; border-radius: 6px; }
@@ -161,7 +161,7 @@ ul { padding-left: 1.2rem; }
 .page-header .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0 2.5rem; }
 .page-header .wrap:has(.header-photo) { grid-template-columns: auto minmax(0, 1fr) auto; }
 .page-header .wrap > :not(svg) { position: relative; z-index: 1; margin-block: 2rem 3rem; }
-.page-header p { font-size: 1.25rem; line-height: 1.45; margin: 0.9rem 0 0; }
+.page-header p { font-size: 1.25rem; line-height: 1.35; margin: 0.9rem 0 0; }
 .wildflower-band, .band-art { align-self: end; }
 .band-art { width: 21rem; }
 .band-hill { fill: #cfe3d7; }
