@@ -1,3 +1,5 @@
+## Welcome
+
 Hi, I'm Anne, and I created the Dunwoody Green Guide. Caring for the Earth has always been a passion of mine, and now that I'm retired, I've made this my personal project.
 
 My goal is to bring helpful, local information to our community, so it's easier for all of us to learn, get involved, and make a real difference for the planet. Small steps by each of us add up, and I hope you'll find one here to start with.
