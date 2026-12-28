@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
-import { BrownEyedSusan, ButterflyWeed, Coneflower, GeorgiaAster, Sun } from "@/components/meadow";
-import { BumbleBee, Cardinal, Hummingbird, Pine, RedOak, Swallowtail } from "@/components/wildlife";
+import { ButterflyWeed, Coneflower, GeorgiaAster, Sun } from "@/components/meadow";
+import { BumbleBee, Cardinal, Hummingbird, Pine, Swallowtail } from "@/components/wildlife";
 
 /** Sets wildflowers, which are drawn with their roots at y = 360, onto the hill. */
 function Flowers({ children }: { children: ReactNode }) {
@@ -63,6 +63,112 @@ function TreePlanter() {
   );
 }
 
+/** An open book with a seedling growing from the middle. */
+function OpenBook() {
+  return (
+    <g>
+      <path className="cal-top" d="M160 206 C130 192 88 190 38 198 V108 C88 100 130 104 160 118 C190 104 232 100 282 108 V198 C232 190 190 192 160 206 Z" />
+      <path className="cal-page" d="M160 197 C132 182 92 180 47 187 V98 C92 91 132 94 160 109 C188 94 228 91 273 98 V187 C228 180 188 182 160 197 Z" />
+      <path className="page-shade" d="M160 197 C150 191 141 188 134 186 V100 C144 102 152 105 160 109 C168 105 176 102 186 100 V186 C179 188 170 191 160 197 Z" />
+      <path className="page-lines" d="M64 118 C84 115 102 115 120 119 M64 136 C84 133 102 133 120 137 M64 154 C78 152 90 152 102 153 M200 119 C218 115 236 115 256 118 M200 137 C218 133 236 133 256 136 M200 155 C212 152 224 152 236 153" />
+      <path className="trunk-shade" d="M136 104 C142 92 178 92 184 104 Q172 106 160 112 Q148 106 136 104 Z" />
+      <path className="seedling-stem" d="M160 98 C158 84 161 74 160 58" />
+      <path className="canopy" d="M160 62 C138 66 116 54 110 28 C138 24 158 38 160 62 Z" />
+      <path className="canopy-light" d="M160 58 C160 28 182 10 212 12 C210 40 190 58 160 58 Z" />
+      <path className="cal-vein" d="M160 62 C148 52 136 44 126 38 M160 58 C170 42 184 30 196 24" />
+    </g>
+  );
+}
+
+const STRIPES = [0, 1, 2, 3, 4, 5, 6];
+
+/** A small shop with a striped awning, and a cloth bag full of produce. */
+function Storefront() {
+  return (
+    <g>
+      <rect className="shop-wall" x="42" y="52" width="162" height="154" rx="5" />
+      <path className="fridge-light" d="M47 24 H199 A5 5 0 0 1 204 29 V60 H42 V29 A5 5 0 0 1 47 24 Z" />
+      <path className="fridge-leaf" d="M110 52 C106 36 116 28 138 28 C139 44 129 54 110 52 Z" />
+      <path className="fridge-vein" d="M106 56 C112 47 119 41 127 36" />
+      <rect className="fridge-dark" x="54" y="102" width="42" height="104" rx="3" />
+      <rect className="shop-glass" x="61" y="110" width="28" height="50" rx="2" />
+      <circle className="sun-shade" cx="88" cy="172" r="3.4" />
+      <rect className="fridge-dark" x="108" y="102" width="84" height="64" rx="3" />
+      <rect className="shop-glass" x="114" y="108" width="72" height="52" />
+      <path className="canopy" d="M126 146 C116 136 118 122 126 116 C134 122 136 136 126 146 Z M174 146 C164 136 166 122 174 116 C182 122 184 136 174 146 Z" />
+      <path className="canopy-light" d="M150 146 C138 134 140 120 150 112 C160 120 162 134 150 146 Z" />
+      <path className="cal-top" d="M118 144 H134 L131 160 H121 Z M142 144 H158 L155 160 H145 Z M166 144 H182 L179 160 H169 Z" />
+      {STRIPES.map((i) => (
+        <path
+          key={i}
+          className={i % 2 ? "cal-page" : "cal-top"}
+          d={`M${46 + i * 22} 58 H${68 + i * 22} L${58 + i * 26} 90 A13 11 0 0 1 ${32 + i * 26} 90 Z`}
+        />
+      ))}
+      <path className="canopy-light" d="M226 156 C214 140 216 124 226 114 C236 124 240 142 236 156 Z" />
+      <path className="canopy" d="M240 156 C232 138 236 118 246 108 C256 120 258 140 252 156 Z" />
+      <path className="carrot" d="M256 158 L262 128 C264 121 275 123 275 130 L272 158 Z" />
+      <path className="seedling-stem is-thin" d="M268 125 L264 110 M269 125 L271 106 M271 125 L279 112" />
+      <circle className="tomato" cx="230" cy="152" r="10" />
+      <path className="bag" d="M214 150 H286 L281 201 A6 6 0 0 1 275 206 H225 A6 6 0 0 1 219 201 Z" />
+      <path className="bag-shade" d="M268 150 H286 L281 201 A6 6 0 0 1 275 206 H263 Z" />
+      <path className="bag-handle" d="M230 153 C230 178 262 178 262 153" />
+      <path className="fridge-leaf" d="M238 200 C235 187 243 180 258 180 C259 193 251 201 238 200 Z" />
+      <path className="cal-vein" d="M235 203 C240 196 246 191 252 186" />
+    </g>
+  );
+}
+
+/** A camera in front of three framed pictures from nature. */
+function CameraAndFrames() {
+  return (
+    <g>
+      <g transform="rotate(-7 62 82)">
+        <rect className="frame" x="14" y="38" width="96" height="88" rx="4" />
+        <rect className="shop-glass" x="22" y="46" width="80" height="72" />
+        <circle className="sun-light" cx="78" cy="68" r="12" />
+        <path className="canopy-light" d="M22 96 C40 80 58 84 72 94 C84 88 94 88 102 92 V118 H22 Z" />
+        <path className="canopy" d="M22 108 C44 98 76 112 102 102 V118 H22 Z" />
+      </g>
+      <g transform="rotate(7 258 82)">
+        <rect className="frame" x="210" y="38" width="96" height="88" rx="4" />
+        <rect className="shop-glass" x="218" y="46" width="80" height="72" />
+        <Swallowtail x={258} y={80} scale={0.66} turn={10} />
+      </g>
+      <rect className="frame" x="112" y="8" width="96" height="98" rx="4" />
+      <rect className="shop-glass" x="120" y="16" width="80" height="82" />
+      <path className="branch is-thin" d="M120 81 C146 75 172 77 200 71" />
+      <Cardinal x={156} y={72} scale={0.48} />
+      <path className="fridge-dark" d="M136 126 L143 113 A5 5 0 0 1 148 110 H176 A5 5 0 0 1 181 113 L188 126 Z" />
+      <rect className="cal-top" x="110" y="116" width="18" height="12" rx="3" />
+      <rect className="fridge-light" x="96" y="122" width="130" height="84" rx="10" />
+      <path className="fridge-dark" d="M96 142 H226 V184 H96 Z" />
+      <circle className="cal-page" cx="162" cy="163" r="35" />
+      <circle className="fridge-shade" cx="162" cy="163" r="28" />
+      <circle className="fridge-dark" cx="162" cy="163" r="18" />
+      <circle className="cal-page" cx="154" cy="155" r="5" />
+      <circle className="sun-light" cx="211" cy="133" r="5" />
+    </g>
+  );
+}
+
+/** A trail signpost with boards pointing three ways. */
+function Signpost() {
+  return (
+    <g>
+      <path className="trunk" d="M150 26 A9 9 0 0 1 168 26 V206 H150 Z" />
+      <path className="trunk-shade" d="M162 19 A9 9 0 0 1 168 26 V206 H162 Z" />
+      <path className="fridge-light" d="M66 34 H184 A4 4 0 0 1 188 38 V66 A4 4 0 0 1 184 70 H66 L46 52 Z" />
+      <path className="sun-shade" d="M130 80 H252 L272 98 L252 116 H130 A4 4 0 0 1 126 112 V84 A4 4 0 0 1 130 80 Z" />
+      <path className="cal-top" d="M82 126 H184 A4 4 0 0 1 188 130 V158 A4 4 0 0 1 184 162 H82 L62 144 Z" />
+      <path className="fridge-leaf" d="M76 62 C73 48 82 41 101 41 C102 55 93 64 76 62 Z" />
+      <path className="sign-line" d="M114 52 H172 M144 98 H206 M124 144 H174" />
+      <circle className="cal-page" cx="232" cy="98" r="8" />
+      <path className="cal-page" d="M98 134 C105 143 106 154 98 154 C90 154 91 143 98 134 Z" />
+    </g>
+  );
+}
+
 // One scene for each page. Most use the plants and animals in the Home page drawing.
 const SCENES = {
   events: (
@@ -76,12 +182,8 @@ const SCENES = {
   ),
   learn: (
     <>
-      <Flowers>
-        <Coneflower x={106} y={160} />
-        <Coneflower x={226} y={112} />
-        <Coneflower x={346} y={176} />
-      </Flowers>
-      <BumbleBee x={78} y={32} turn={-10} />
+      <OpenBook />
+      <BumbleBee x={248} y={52} scale={0.8} turn={-10} />
     </>
   ),
   policy: (
@@ -92,12 +194,7 @@ const SCENES = {
   ),
   businesses: (
     <>
-      <Flowers>
-        <BrownEyedSusan x={128} y={150} />
-        <BrownEyedSusan x={262} y={110} />
-        <BrownEyedSusan x={384} y={206} />
-      </Flowers>
-      <Swallowtail x={282} y={42} scale={0.64} turn={16} />
+      <Storefront />
     </>
   ),
   involved: (
@@ -113,19 +210,16 @@ const SCENES = {
   links: (
     <>
       <Flowers>
-        <ButterflyWeed x={76} y={226} />
-        <Coneflower x={170} y={146} />
-        <ButterflyWeed x={262} y={240} />
+        <ButterflyWeed x={48} y={290} />
+        <Coneflower x={396} y={264} />
       </Flowers>
-      <Hummingbird x={206} y={66} scale={1.1} />
+      <Signpost />
+      <Hummingbird x={242} y={50} scale={0.8} />
     </>
   ),
   gallery: (
     <>
-      <g transform="translate(-70 -4) scale(0.36)">
-        <RedOak />
-      </g>
-      <Cardinal x={74} y={103} scale={0.55} />
+      <CameraAndFrames />
     </>
   ),
   search: (
