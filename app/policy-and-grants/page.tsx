@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { connection } from "next/server";
 import { BandArt } from "@/components/band-art";
+import { LinkCards } from "@/components/link-cards";
 import { Item, LastChecked, PageHeader, Source } from "@/components/ui";
-import { allPrograms } from "@/lib/content";
+import { allPrograms, linksFor } from "@/lib/content";
 import { todayInDunwoody } from "@/lib/content-rules.mjs";
 import { formatDate } from "@/lib/dates";
 
@@ -16,6 +18,7 @@ const LEVELS = [
 
 export default async function PolicyAndGrants() {
   await connection(); // Build this page for each visit, so passed deadlines are marked on time.
+  const offices = linksFor("policy-and-grants");
   const today = todayInDunwoody(new Date());
 
   return (
@@ -57,7 +60,15 @@ export default async function PolicyAndGrants() {
             </section>
           );
         })}
-        <LastChecked items={allPrograms} />
+        <section>
+          <h2>Government sustainability offices</h2>
+          <p>
+            City, county and state pages to follow. Dunwoody&apos;s own Sustainability Committee is on{" "}
+            <Link href="/get-involved#sustainability-committee">Get Involved</Link>.
+          </p>
+          <LinkCards links={offices} />
+        </section>
+        <LastChecked items={[...allPrograms, ...offices]} />
       </div>
     </>
   );

@@ -276,6 +276,34 @@ ul { padding-left: 1.2rem; }
 .filters a:hover { background: var(--mist); }
 .filters a[aria-current] { background: var(--pine); color: #fff; }
 
+.follow { margin-top: 3.5rem; }
+
+/* Learn articles: the list of topics beside the text, or behind a button on small screens */
+.with-learn-nav { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 0 clamp(2rem, 5vw, 4rem); align-items: start; }
+.learn-nav { position: sticky; top: 1.5rem; max-height: calc(100dvh - 3rem); overflow-y: auto; }
+.learn-nav button { display: none; }
+.learn-nav ul { list-style: none; margin: 0; padding: 0; }
+.learn-nav a { display: block; padding: 0.45rem 0.9rem; border-left: 4px solid var(--line); color: var(--pine); font-weight: 600; text-decoration: none; }
+.learn-nav a:hover { background: var(--mist); }
+.learn-nav a[aria-current] { border-color: var(--susan); background: var(--mist); }
+.learn-nav ul ul a { padding: 0.3rem 0.9rem 0.3rem 1.7rem; border-color: var(--susan); font-size: 1rem; font-weight: 400; color: var(--ink); }
+.with-learn-nav .prose > :first-child { margin-top: 0; }
+.prose .cards li { max-width: none; margin-bottom: 0; }
+.prose h2 { scroll-margin-top: 1.5rem; }
+@media (max-width: 64rem) {
+  .with-learn-nav { grid-template-columns: minmax(0, 1fr); padding-top: 0; }
+  .learn-nav { top: 0; z-index: 1; max-height: 85dvh; margin: 0 -1.25rem 1.25rem; padding: 0.75rem 1.25rem; background: var(--paper); border-bottom: 1px solid var(--line); }
+  .learn-nav button {
+    display: block; width: 100%; min-height: 44px; font: inherit; font-weight: 600; color: var(--pine); background: none;
+    border: 2px solid var(--pine); border-radius: 6px; cursor: pointer;
+  }
+  .learn-nav > ul { display: none; margin-top: 0.75rem; }
+  .learn-nav > ul.is-open { display: block; }
+  .learn-nav a { padding-block: 0.65rem; }
+  .learn-nav ul ul a { padding-block: 0.55rem; }
+  .prose h2 { scroll-margin-top: 6rem; }
+}
+
 .guide-links { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 2rem 2.5rem; }
 .guide-links h2 { font-size: 1.4rem; }
 .guide-links > li > a { font: 650 1.3rem/1.3 var(--font), sans-serif; }

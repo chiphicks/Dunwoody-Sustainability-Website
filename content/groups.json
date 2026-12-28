@@ -6,6 +6,8 @@
     "summary": "Care for trails and native plants on the second Saturday of each month. All ages are welcome, and children need an adult with them.",
     "city": "Dunwoody",
     "signUpUrl": "https://dunwoodynature.org/volunteer/",
+    "facebook": "https://www.facebook.com/DunwoodyNature",
+    "instagram": "https://www.instagram.com/dunwoodynaturecenter/",
     "sourceUrl": "https://dunwoodynature.org/volunteer/",
     "lastChecked": "2026-12-27"
   },
@@ -32,6 +34,41 @@
     "lastChecked": "2026-12-28"
   },
   {
+    "id": "dunwoody-community-garden",
+    "status": "verified",
+    "title": "Dunwoody Community Garden and Orchard",
+    "summary": "Garden plots, classes and volunteering in Brook Run Park, for all ages and experience levels.",
+    "city": "Dunwoody",
+    "signUpUrl": "https://dcgo.org/",
+    "facebook": "https://www.facebook.com/Dunwoody-Community-Garden-and-Orchard-at-Brook-Run-107709045924228/",
+    "instagram": "https://www.instagram.com/dcgobrookrun/",
+    "sourceUrl": "https://dcgo.org/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "dunwoody-garden-club",
+    "status": "verified",
+    "title": "Dunwoody Garden Club",
+    "summary": "Gardeners who care for public gardens around Dunwoody. Meets the second Wednesday of the month, September through May.",
+    "city": "Dunwoody",
+    "signUpUrl": "https://www.dunwoodygardenclub.com/",
+    "facebook": "https://www.facebook.com/groups/215435241817275",
+    "sourceUrl": "https://www.dunwoodygardenclub.com/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "dunwoody-umc-creation-care",
+    "status": "verified",
+    "title": "Dunwoody United Methodist Church Creation Care",
+    "summary": "The church's Environmental Stewardship Committee and its work on solar, composting and recycling. Everyone is welcome to join.",
+    "city": "Dunwoody",
+    "signUpUrl": "https://www.dunwoodyumc.org/environment",
+    "facebook": "https://www.facebook.com/DunwoodyUMC",
+    "instagram": "https://www.instagram.com/dunwoodyumc/",
+    "sourceUrl": "https://www.dunwoodyumc.org/environment",
+    "lastChecked": "2026-12-27"
+  },
+  {
     "id": "green-team",
     "status": "verified",
     "title": "Start a Green Team at your House of Worship",
@@ -40,6 +77,8 @@
     "logo": "gipl.webp",
     "signUpUrl": "https://gipl.org/green-team",
     "linkText": "Visit GIPL's Green Team page",
+    "facebook": "https://www.facebook.com/GeorgiaIPL",
+    "instagram": "https://www.instagram.com/GeorgiaIPL/",
     "sourceUrl": "https://gipl.org/green-team",
     "lastChecked": "2026-12-28"
   },

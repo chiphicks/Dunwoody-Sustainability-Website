@@ -22,8 +22,8 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 | `events.json` | `start`, `city`, `place`, `organizer` | `end` |
 | `programs.json` | `level`, `kind`, `state`, `appliesTo` | `deadline` |
 | `shops.json` | `category`, `city`, `address`, `website` | `address` for solar and regenerative landscaping, which come to you |
-| `groups.json` | `city`, `signUpUrl` | `logo`, `linkText` |
-| `links.json` | `category`, `url`, `lastChecked` (no `sourceUrl`) | `facebook`, `instagram` |
+| `groups.json` | `city`, `signUpUrl` | `logo`, `linkText`, `facebook`, `instagram` |
+| `links.json` | `page`, `url`, `lastChecked` (no `sourceUrl`) | `facebook`, `instagram` |
 | `gallery.json` | `file`, `alt`, `permission` | `title`, `credit` |
 | `guides.json` | `sources` (a list of `title` and `url`), `lastChecked` | |
 
@@ -32,7 +32,8 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 - **`level`**: local, state, national.
 - **`kind`**: grant, incentive, regulation, plan.
 - **`state`**: open, limited, closed (may reopen), ended, in effect, proposed.
-- **`category`**: refillery, sustainable goods, secondhand, solar, regenerative landscaping or native plant nurseries for businesses; groups or government for links.
+- **`category`**: refillery, sustainable goods, secondhand, solar, regenerative landscaping or native plant nurseries for businesses.
+- **`page`**: where a link from `links.json` appears. Use a guide's id for "Who to follow" in that article, `learn` for the main Learn page, or `policy-and-grants` for the government offices.
 - **`facebook`** and **`instagram`**: only accounts the organization links to from its own site.
 - **`logo`**: a file in `public/logos`, taken from the group's own site, or our own drawing. Read the site's terms first and leave the logo out if they don't allow it. The Dunwoody Nature Center's terms don't, without a license agreement.
 - **`linkText`**: what the link says, when "Visit" plus the title doesn't read well.

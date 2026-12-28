@@ -93,8 +93,8 @@ test("only businesses that come to you can leave out the address", () => {
   assert.match(check("shops", { ...shop, category: "repair" }), /Use one of/);
 });
 
-test("helpful links need a web address, and social links go to the right site", () => {
-  const link = { id: "l", status: "verified", title: "L", summary: "L", category: "groups", url: "https://example.com", lastChecked: event.lastChecked };
+test("links need a web address, and social links go to the right site", () => {
+  const link = { id: "l", status: "verified", title: "L", summary: "L", page: "learn", url: "https://example.com", lastChecked: event.lastChecked };
   assert.equal(check("links", { ...link, facebook: "https://www.facebook.com/example" }), "");
   assert.match(check("links", { ...link, url: undefined }), /missing url/);
   assert.match(check("links", { ...link, instagram: "https://www.facebook.com/example" }), /doesn't go to www.instagram.com/);

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BandArt } from "@/components/band-art";
+import { SocialLinks } from "@/components/social-links";
 import { ContentLink, Item, LastChecked, PageHeader, Source } from "@/components/ui";
 import { allGroups } from "@/lib/content";
 
@@ -32,6 +33,9 @@ export default function GetInvolved() {
                   <p>
                     <ContentLink href={group.signUpUrl}>{group.linkText ?? `Visit ${group.title}`}</ContentLink>
                   </p>
+                )}
+                {(group.facebook || group.instagram) && (
+                  <SocialLinks owner={group.title} links={{ Facebook: group.facebook, Instagram: group.instagram }} />
                 )}
                 <Source url={group.sourceUrl} />
               </Item>

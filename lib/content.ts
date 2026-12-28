@@ -12,6 +12,7 @@ import siteFile from "@/content/site.json";
 type Base = { id: string; status: "verified" | "placeholder"; title: string; summary: string };
 // Placeholders leave these out. The content check makes sure verified items have them.
 type Sourced = { sourceUrl?: string; lastChecked?: string };
+type Social = { facebook?: string; instagram?: string };
 
 export type SiteEvent = Base & Sourced & {
   city: string;
@@ -28,8 +29,8 @@ export type Program = Base & Sourced & {
   deadline?: string;
 };
 export type Shop = Base & Sourced & { category: string; city?: string; address?: string; website?: string };
-export type Group = Base & Sourced & { city?: string; logo?: string; signUpUrl?: string; linkText?: string };
-export type HelpfulLink = Base & { category: string; url?: string; facebook?: string; instagram?: string; lastChecked?: string };
+export type Group = Base & Sourced & { city?: string; logo?: string; signUpUrl?: string; linkText?: string } & Social;
+export type PageLink = Base & Social & { page: string; url?: string; lastChecked?: string };
 export type Photo = Pick<Base, "id" | "status"> & { title?: string; file?: string; alt?: string; credit?: string };
 export type Guide = Base & { lastChecked?: string; sources?: { title: string; url: string }[] };
 type Site = {
@@ -45,9 +46,14 @@ export const allEvents = events as SiteEvent[];
 export const allPrograms = programs as Program[];
 export const allShops = shops as Shop[];
 export const allGroups = groups as Group[];
-export const allLinks = links as HelpfulLink[];
+export const allLinks = links as PageLink[];
 export const allPhotos = gallery as Photo[];
 export const allGuides = guides as Guide[];
+
+/** The links from links.json that belong on one page. */
+export function linksFor(page: string) {
+  return allLinks.filter((link) => link.page === page);
+}
 
 /** What the page calls each area in site.json. */
 export function areaName(area: string) {

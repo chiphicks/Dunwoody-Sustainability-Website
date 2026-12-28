@@ -18,6 +18,8 @@ type Entry = {
   placeholder?: boolean;
 };
 
+const GUIDE_IDS = new Set(allGuides.map(({ id }) => id));
+
 const join = (...parts: (string | undefined)[]) => parts.filter(Boolean).join(", ");
 
 async function allEntries(): Promise<Entry[]> {
@@ -35,7 +37,6 @@ async function allEntries(): Promise<Entry[]> {
     { href: "/local-shops", title: "Green Businesses", summary: "Refilleries, thrift stores, solar companies, regenerative landscapers and native plant nurseries." },
     { href: "/policy-and-grants", title: "Policy & Grants", summary: "Laws, regulations, ordinances, guidelines and grant opportunities affecting the environment." },
     { href: "/gallery", title: "Gallery", summary: "A collection of Anne's photos from recent sustainability events." },
-    { href: "/helpful-links", title: "Helpful Links", summary: "Local and Georgia groups to follow." },
     { href: "/about-me", title: "About Anne", summary: `${role}. Contact and email.`, text: await aboutText() },
   ];
 
@@ -77,11 +78,11 @@ async function allEntries(): Promise<Entry[]> {
       placeholder: group.status === "placeholder",
     })),
     ...allLinks.map((link) => ({
-      href: `/helpful-links#${link.id}`,
+      href: `/${GUIDE_IDS.has(link.page) ? "learn/" : ""}${link.page}#${link.id}`,
       title: link.title,
       summary: link.summary,
-      label: "Helpful link",
-      text: `link ${link.category} ${link.summary}`,
+      label: link.page === "policy-and-grants" ? "Government office" : "Who to follow",
+      text: `link ${link.page === "policy-and-grants" ? "government" : "group resource"} ${link.summary}`,
       placeholder: link.status === "placeholder",
     })),
     ...pages.map((page) => ({ ...page, label: "Page", text: `${page.summary} ${page.text ?? ""}` })),

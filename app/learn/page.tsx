@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BandArt } from "@/components/band-art";
-import { PageHeader } from "@/components/ui";
-import { allGuides } from "@/lib/content";
+import { LinkCards } from "@/components/link-cards";
+import { LastChecked, PageHeader } from "@/components/ui";
+import { allGuides, linksFor } from "@/lib/content";
 
 export const metadata: Metadata = { title: "Learn" };
 
 export default function Learn() {
+  const links = linksFor("learn");
   return (
     <>
       <PageHeader title="Learn" art={<BandArt scene="learn" />}>Practical help for homes, yards and apartments in Dunwoody.</PageHeader>
@@ -22,6 +24,11 @@ export default function Learn() {
             </li>
           ))}
         </ul>
+        <section className="follow">
+          <h2>Who to follow</h2>
+          <LinkCards links={links} />
+        </section>
+        <LastChecked items={links} />
       </div>
     </>
   );
