@@ -22,7 +22,7 @@ export default async function Gallery() {
 
   return (
     <>
-      <PageHeader title="Gallery" art={<BandArt scene="gallery" />}>Photos from the community, shared with permission.</PageHeader>
+      <PageHeader title="Gallery" art={<BandArt scene="gallery" />}>A collection of Anne&apos;s photos from recent sustainability events.</PageHeader>
       <PhotoGrid photos={photos} />
     </>
   );
