@@ -1,10 +1,12 @@
+import Image from "next/image";
 import Link from "next/link";
 import { connection } from "next/server";
 import { EventList } from "@/components/event-list";
 import { Meadow } from "@/components/meadow";
 import { LastChecked } from "@/components/ui";
-import { allEvents, allGuides, areaOf } from "@/lib/content";
+import { allEvents, allGuides, areaOf, site } from "@/lib/content";
 import { upcoming } from "@/lib/content-rules.mjs";
+import portrait from "@/public/about/anne-hicks-roof.jpg";
 
 export default async function Home() {
   await connection(); // Build this page for each visit, so past events are never shown.
@@ -33,6 +35,13 @@ export default async function Home() {
           </div>
           <Meadow />
         </div>
+      </section>
+
+      <section className="wrap creator">
+        <Image src={portrait} alt="" sizes="96px" />
+        <p>
+          Created by {site.contact.name}, your Dunwoody neighbor. <Link href="/about-me">About {site.contact.name}</Link>
+        </p>
       </section>
 
       <section className="wrap section coming-up">

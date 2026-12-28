@@ -43,9 +43,8 @@ export default async function AboutMe() {
             sizes="(max-width: 48rem) 100vw, 320px"
           />
           <div>
-            <h2>Background</h2>
             {profile ? (
-              <div className="prose">
+              <div className="prose profile">
                 <Markdown>{profile}</Markdown>
               </div>
             ) : (
@@ -55,12 +54,12 @@ export default async function AboutMe() {
         </section>
         <section className="contact with-photo">
           <div>
-            <h2>Email {name}</h2>
-            <p>Write with a question, an idea, or an event or business we should list.</p>
+            <h2>Email me</h2>
+            <p>Write with a question, an idea, or an event or business I should list.</p>
             <p>
               <ContactEmail />
             </p>
-            <h3>Follow {name}</h3>
+            <h3>Follow me</h3>
             <SocialLinks owner={name} links={social} />
           </div>
           <Image

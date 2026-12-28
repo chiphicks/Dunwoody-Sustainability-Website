@@ -42,11 +42,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <footer>
           <div className="wrap">
             <p>
-              <strong>{site.name}</strong> is an independent community project. It is not an official City of Dunwoody
-              website.
+              <strong>{site.name}</strong>. Created by <Link href="/about-me">{site.contact.fullName}</Link>. An independent
+              community project, not an official City of Dunwoody website.
             </p>
             <p>
-              Contact {site.contact.name}, {site.contact.role}: <ContactEmail />
+              Contact {site.contact.name}: <ContactEmail />
             </p>
           </div>
         </footer>

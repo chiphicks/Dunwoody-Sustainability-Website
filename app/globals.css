@@ -164,6 +164,7 @@ ul { padding-left: 1.2rem; }
 .page-header .wrap:has(.header-photo) { grid-template-columns: auto minmax(0, 1fr) auto; }
 .page-header .wrap > :not(svg) { position: relative; z-index: 1; margin-block: 2rem 3rem; }
 .page-header p { font-size: 1.25rem; line-height: 1.35; margin: 0.9rem 0 0; }
+.page-header .wrap:has(.header-photo) p { max-width: 30ch; text-wrap: balance; }
 .wildflower-band, .band-art { align-self: end; }
 .band-art { width: 21rem; }
 .band-hill { fill: #cfe3d7; }
@@ -255,6 +256,13 @@ ul { padding-left: 1.2rem; }
 .about { display: flex; flex-wrap: wrap; gap: 2rem 3rem; align-items: flex-start; }
 .about img { display: block; width: 20rem; max-width: 100%; height: auto; border-radius: 6px; }
 .about > div { flex: 1 1 20rem; }
+.profile > p:first-child { font-size: 1.25rem; }
+/* Home page introduction, just under the green scene */
+.creator { display: flex; align-items: center; gap: 1.1rem; padding-top: clamp(1.75rem, 4vw, 2.5rem); }
+.creator img { flex: none; width: 5.5rem; height: 5.5rem; object-fit: cover; object-position: top; border-radius: 50%; }
+.creator p { margin: 0; font-size: 1.2rem; }
+.creator a { white-space: nowrap; }
+.creator + .section { padding-top: clamp(1.75rem, 4vw, 2.5rem); }
 .prose h2 { margin-top: 2rem; }
 .prose table { width: 100%; margin: 1rem 0; border-collapse: collapse; }
 .prose th, .prose td { padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; overflow-wrap: anywhere; }

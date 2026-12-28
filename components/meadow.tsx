@@ -183,8 +183,8 @@ export function Meadow() {
       aria-label="Drawing of a sunny Georgia meadow. A cardinal sits in a red oak while a hummingbird, two butterflies and a bumble bee visit purple coneflowers, brown-eyed Susans, butterfly weed and Georgia asters. A box turtle walks below."
     >
       <Sun x={196} y={72} />
-      <path className="hill-far" d="M-1600 500 C-1200 440 -900 520 -560 486 C-300 460 -120 500 80 466 C260 436 420 480 620 456 C900 430 1300 490 2200 460 V620 H-1600 Z" />
-      <path className="hill-mid" d="M-1600 540 C-1000 510 -500 560 -160 536 C80 520 240 500 420 516 C640 530 1000 490 2200 520 V620 H-1600 Z" />
+      <path className="hill-far" d="M-6000 500 H-1600 C-1200 440 -900 520 -560 486 C-300 460 -120 500 80 466 C260 436 420 480 620 456 C900 430 1300 490 2200 460 H6000 V620 H-6000 Z" />
+      <path className="hill-mid" d="M-6000 540 H-1600 C-1000 510 -500 560 -160 536 C80 520 240 500 420 516 C640 530 1000 490 2200 520 H6000 V620 H-6000 Z" />
       <RedOak />
       <Cardinal x={424} y={294} scale={0.95} />
       <g transform="translate(4 331) scale(0.72)">
@@ -196,7 +196,7 @@ export function Meadow() {
         <ButterflyWeed x={534} y={262} />
         <GeorgiaAster x={606} y={130} />
       </g>
-      <path className="hill-near" d="M-1600 586 C-900 566 -400 594 0 576 C200 568 420 584 640 572 C1000 560 1500 584 2200 570 V620 H-1600 Z" />
+      <path className="hill-near" d="M-6000 586 H-1600 C-900 566 -400 594 0 576 C200 568 420 584 640 572 C1000 560 1500 584 2200 570 H6000 V620 H-6000 Z" />
       <Hummingbird x={176} y={344} scale={0.95} />
       <Swallowtail x={330} y={318} scale={0.8} turn={28} />
       <Monarch x={166} y={482} scale={0.62} turn={-24} />
@@ -215,7 +215,7 @@ export function WildflowerBand() {
       role="img"
       aria-label="Drawing of native Georgia wildflowers: Georgia asters, purple coneflowers, butterfly weed and brown-eyed Susans."
     >
-      <path className="band-hill" d="M-1600 344 C-1000 318 -500 350 0 336 C220 328 420 346 640 334 C1000 320 1500 346 2200 332 V400 H-1600 Z" />
+      <path className="band-hill" d="M-6000 344 H-1600 C-1000 318 -500 350 0 336 C220 328 420 346 640 334 C1000 320 1500 346 2200 332 H6000 V400 H-6000 Z" />
       <GeorgiaAster x={44} y={146} />
       <Coneflower x={138} y={104} />
       <ButterflyWeed x={228} y={238} />
@@ -223,7 +223,7 @@ export function WildflowerBand() {
       <Coneflower x={436} y={134} />
       <ButterflyWeed x={518} y={244} />
       <GeorgiaAster x={582} y={140} />
-      <path className="band-hill-near" d="M-1600 356 C-900 342 -400 360 0 350 C200 344 420 358 640 348 C1000 338 1500 356 2200 346 V400 H-1600 Z" />
+      <path className="band-hill-near" d="M-6000 356 H-1600 C-900 342 -400 360 0 350 C200 344 420 358 640 348 C1000 338 1500 356 2200 346 H6000 V400 H-6000 Z" />
     </svg>
   );
 }
