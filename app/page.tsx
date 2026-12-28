@@ -18,9 +18,10 @@ export default async function Home() {
       <section className="hero">
         <div className="wrap">
           <div>
-            <h1>A greener Dunwoody starts close to home</h1>
+            <h1>A greener Dunwoody starts with each of us</h1>
             <p>
-              Find local events, plain-language guides, grants, and neighbors who are already working on it.
+              Learn how you can make a difference at home, shop locally and sustainably, and advocate for the issues you
+              care about. Small steps by each of us add up to positive impacts for our environment.
             </p>
             <p className="actions">
               <Link href="/events" className="button">
