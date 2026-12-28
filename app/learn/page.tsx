@@ -25,7 +25,7 @@ export default function Learn() {
           ))}
         </ul>
         <section className="follow">
-          <h2>Who to follow</h2>
+          <h2>Who else to follow</h2>
           <LinkCards links={links} />
         </section>
         <LastChecked items={links} />

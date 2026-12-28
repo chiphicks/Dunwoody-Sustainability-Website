@@ -31,7 +31,7 @@ export default async function GuidePage({ params }: PageProps<"/learn/[id]">) {
   const text = await guideText(id);
   const links = linksFor(id);
   const headings = [...text.matchAll(/^## (.+)$/gm)].map((match) => match[1].trim());
-  if (links.length > 0) headings.push("Who to follow");
+  if (links.length > 0) headings.push("Who else to follow");
 
   return (
     <>
@@ -54,7 +54,7 @@ export default async function GuidePage({ params }: PageProps<"/learn/[id]">) {
           </Markdown>
           {links.length > 0 && (
             <section>
-              <h2 id={slug("Who to follow")}>Who to follow</h2>
+              <h2 id={slug("Who else to follow")}>Who else to follow</h2>
               <LinkCards links={links} />
             </section>
           )}
