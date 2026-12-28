@@ -183,6 +183,94 @@
     "lastChecked": "2026-12-27"
   },
   {
+    "id": "brookhaven-sustainability",
+    "status": "verified",
+    "title": "Sustainable Brookhaven",
+    "summary": "The City of Brookhaven's sustainability framework, with pages on its Bee City USA, wildlife habitat and Green Communities work.",
+    "category": "government",
+    "url": "https://www.brookhavenga.gov/617/Sustainable-Brookhaven",
+    "facebook": "https://www.facebook.com/BrookhavenGAGov",
+    "instagram": "https://www.instagram.com/brookhavengagov/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "chamblee-sustainability",
+    "status": "verified",
+    "title": "City of Chamblee Sustainability",
+    "summary": "Chamblee's sustainability plan, curbside composting, electric vehicle chargers and front yard tree program.",
+    "category": "government",
+    "url": "https://www.chambleega.com/planning_and_development/sustainability.php",
+    "facebook": "https://www.facebook.com/CityofChamblee",
+    "instagram": "https://www.instagram.com/chamblee.ga/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "doraville-free-trees",
+    "status": "verified",
+    "title": "City of Doraville Free Trees",
+    "summary": "Doraville's partnership with Trees Atlanta to plant free front yard trees for its residents.",
+    "category": "government",
+    "url": "https://www.doravillega.us/business_detail_T9_R15.php",
+    "facebook": "https://www.facebook.com/CityofDoraville",
+    "instagram": "https://www.instagram.com/cityofdoravillega/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "sandy-springs-natural-resources",
+    "status": "verified",
+    "title": "City of Sandy Springs Natural Resource Protection",
+    "summary": "How Sandy Springs protects its trees, streams, river corridor and stormwater.",
+    "category": "government",
+    "url": "https://www.sandyspringsga.gov/natural-resource-protection/",
+    "facebook": "https://www.facebook.com/SandySpringsGA",
+    "instagram": "https://www.instagram.com/cityofsandysprings/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "peachtree-corners-green-community",
+    "status": "verified",
+    "title": "Peachtree Corners Green Community",
+    "summary": "The city's green certification, tree and energy plans, and battery, cell phone and toner recycling at City Hall.",
+    "category": "government",
+    "url": "https://www.peachtreecornersga.gov/198/Green-Community",
+    "facebook": "https://www.facebook.com/peachtreecornersga/",
+    "instagram": "https://www.instagram.com/peachtreecornersga/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "decatur-sustainability",
+    "status": "verified",
+    "title": "City of Decatur Sustainability",
+    "summary": "Decatur's environmental sustainability plan, faster home solar permits and green building standards.",
+    "category": "government",
+    "url": "https://www.decaturga.com/publicworks/page/sustainability",
+    "facebook": "https://www.facebook.com/decaturga/",
+    "instagram": "https://www.instagram.com/cityofdecaturga/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "avondale-estates-greenspace",
+    "status": "verified",
+    "title": "Avondale Estates Greenspace Advisory Committee",
+    "summary": "The residents who advise Avondale Estates on its trees, parks and greenspace.",
+    "category": "government",
+    "url": "https://www.avondaleestates.org/2495/Greenspace-Advisory-Committee",
+    "facebook": "https://www.facebook.com/CityofAvondaleGA",
+    "instagram": "https://www.instagram.com/avondaleestates/",
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "atlanta-sustainability",
+    "status": "verified",
+    "title": "Atlanta Mayor's Office of Sustainability and Resilience",
+    "summary": "Atlanta's office for clean energy, climate resilience, circular economy and food security.",
+    "category": "government",
+    "url": "https://www.atlantaga.gov/government/mayor-s-office/executive-offices/office-of-sustainability-and-resilience",
+    "facebook": "https://www.facebook.com/cityofatlanta/",
+    "instagram": "https://www.instagram.com/cityofatlantaga/",
+    "lastChecked": "2026-12-27"
+  },
+  {
     "id": "georgia-psc",
     "status": "verified",
     "title": "Georgia Public Service Commission",
