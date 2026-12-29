@@ -109,6 +109,8 @@ test("articles need a publication and a date that isn't in the future", () => {
   assert.match(check("articles", { ...article, publication: "" }), /missing publication/);
   assert.match(check("articles", { ...article, published: "2027-04-11" }), /published date in the future/);
   assert.match(check("articles", { ...article, region: "mars" }), /Use one of/);
+  assert.match(check("articles", { ...article, region: "atlanta-and-beyond" }), /missing topic/);
+  assert.equal(check("articles", { ...article, region: "atlanta-and-beyond", topic: "solar" }), "");
 });
 
 test("placeholders can't look like real listings", () => {

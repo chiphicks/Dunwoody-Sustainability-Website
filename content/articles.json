@@ -39,7 +39,8 @@
     "summary": "Six Georgia groups will share $137,500 for school recycling lessons, downtown collection and better recycling centers.",
     "publication": "Rough Draft Atlanta",
     "published": "2026-11-12",
-    "region": "georgia",
+    "region": "atlanta-and-beyond",
+    "topic": "recycling",
     "url": "https://roughdraftatlanta.com/2026/11/12/georgia-made-be-remade-grants/",
     "lastChecked": "2026-12-28"
   },
@@ -50,7 +51,8 @@
     "summary": "A county audit found that 38 percent of what goes in home recycling carts doesn't belong there. DeKalb explains what it's doing about it.",
     "publication": "The Champion Newspaper",
     "published": "2026-09-11",
-    "region": "georgia",
+    "region": "atlanta-and-beyond",
+    "topic": "recycling",
     "url": "https://thechampionnewspaper.com/education-collaboration-combats-recycling-skepticism-in-dekalb/",
     "lastChecked": "2026-12-28"
   },
@@ -61,7 +63,8 @@
     "summary": "A Georgia Tech study found that Atlanta lost about a quarter acre of trees a day from 2008 to 2023.",
     "publication": "WABE",
     "published": "2026-08-17",
-    "region": "georgia",
+    "region": "atlanta-and-beyond",
+    "topic": "native-plants",
     "url": "https://www.wabe.org/tree-loss-moves-city-of-atlanta-away-from-its-50-canopy-goal/",
     "lastChecked": "2026-12-28"
   },
@@ -72,7 +75,8 @@
     "summary": "Chamblee and CompostNow planned an October start for weekly food scrap pickup, at $19 a month for residents who sign up.",
     "publication": "WSB-TV",
     "published": "2026-08-07",
-    "region": "georgia",
+    "region": "atlanta-and-beyond",
+    "topic": "composting",
     "url": "https://www.wsbtv.com/news/local/dekalb-county/curbside-composting-service-unveiled-metro-atlanta-city/L6CQU4XZ3FFCDGOIVRK6H6LDIY/",
     "lastChecked": "2026-12-28"
   },
@@ -83,7 +87,8 @@
     "summary": "CompostNow takes over Decatur's curbside food scrap program and hopes to work with more cities.",
     "publication": "Waste Dive",
     "published": "2026-04-21",
-    "region": "georgia",
+    "region": "atlanta-and-beyond",
+    "topic": "composting",
     "url": "https://www.wastedive.com/news/compostnow-decatur-georgia-city-partnership-company-growth/818070/",
     "lastChecked": "2026-12-28"
   },
@@ -94,8 +99,45 @@
     "summary": "The U.S. recycled 5.13 billion pounds of plastic in 2024, up 2.3 percent from 2022, but fewer bottles.",
     "publication": "Resource Recycling",
     "published": "2026-07-16",
-    "region": "national",
+    "region": "atlanta-and-beyond",
+    "topic": "recycling",
     "url": "https://resource-recycling.com/plastics/2026/07/16/us-recycling-rates-rise-despite-drop-in-bottles/",
     "lastChecked": "2026-12-28"
+  },
+  {
+    "id": "georgia-home-battery-2026",
+    "status": "verified",
+    "title": "Why 2026 is Shaping Up to Be the Year of the Home Battery in Georgia",
+    "summary": "Sunpath Solar, a local installer, explains how a home battery can store solar power for the evening, lower bills on some rate plans and keep the lights on in an outage.",
+    "publication": "Sunpath Solar",
+    "published": "2026-07-02",
+    "region": "atlanta-and-beyond",
+    "topic": "solar",
+    "url": "https://sunpath.solar/why-2026-is-shaping-up-to-be-the-year-of-the-home-battery-in-georgia/",
+    "lastChecked": "2026-12-29"
+  },
+  {
+    "id": "georgia-energy-rebates-50-million",
+    "status": "verified",
+    "title": "Georgia doles out $50 million in rebates for energy efficiency",
+    "summary": "About 3,500 Georgia households have used the state's rebates for upgrades such as insulation, duct sealing and efficient heating and cooling.",
+    "publication": "WABE",
+    "published": "2026-08-26",
+    "region": "atlanta-and-beyond",
+    "topic": "energy-efficiency",
+    "url": "https://www.wabe.org/georgia-doles-out-50m-in-rebates-for-energy-efficiency/",
+    "lastChecked": "2026-12-29"
+  },
+  {
+    "id": "georgia-ev-fast-charging-2025",
+    "status": "verified",
+    "title": "Georgia awards $24 million for electric fast-charging stations to help address coverage gaps",
+    "summary": "The state chose 26 places for new fast chargers, many of them in rural areas, to make long electric car trips easier.",
+    "publication": "WSB-TV",
+    "published": "2025-11-20",
+    "region": "atlanta-and-beyond",
+    "topic": "electric-vehicles",
+    "url": "https://www.wsbtv.com/news/local/georgia-awards-24-million-electric-fast-charging-stations-help-address-coverage-gaps/LLINF5KLPFCHZK24TCPUIYP644/",
+    "lastChecked": "2026-12-29"
   }
 ]

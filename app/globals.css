@@ -23,13 +23,13 @@ body {
   font: 1.0625rem/1.35 var(--font), system-ui, sans-serif;
 }
 
-h1, h2, h3, .site-name {
+h1, h2, h3, h4, .site-name {
   line-height: 1.12;
   text-wrap: balance;
 }
 h1 { font-size: clamp(2.1rem, 1.4rem + 2.4vw, 3.2rem); font-weight: 750; letter-spacing: -0.025em; margin: 0; }
 h2 { font-size: clamp(1.4rem, 1.2rem + 0.7vw, 1.75rem); font-weight: 650; letter-spacing: -0.015em; margin: 0 0 0.6rem; }
-h3 { font-size: 1.15rem; font-weight: 650; margin: 0; }
+h3, h4 { font-size: 1.15rem; font-weight: 650; margin: 0; }
 p { margin: 0 0 0.6rem; max-width: 65ch; }
 a { color: var(--aster); text-underline-offset: 0.18em; }
 a:hover { text-decoration-thickness: 0.14em; }
@@ -279,8 +279,10 @@ ul { padding-left: 1.2rem; }
 .item:target { background: var(--mist); box-shadow: -1rem 0 var(--mist), 1rem 0 var(--mist); }
 .item > :last-child { margin-bottom: 0; }
 .result-title { font-size: 1.25rem; }
-.page-note { margin-bottom: 2rem; }
-.item h3 { margin-bottom: 0.35rem; white-space: pre-line; }
+.item h3, .item h4 { margin-bottom: 0.35rem; white-space: pre-line; }
+.topic { margin-top: 1.75rem; }
+.topic > h3 { font-size: 1.3rem; }
+.topic .cards { margin-top: 0.8rem; }
 .label { color: var(--soft); margin-bottom: 0.35rem; }
 .label::first-letter { text-transform: uppercase; }
 .when { font-weight: 650; margin-bottom: 0.35rem; }
