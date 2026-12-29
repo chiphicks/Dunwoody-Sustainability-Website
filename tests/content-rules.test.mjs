@@ -126,6 +126,9 @@ test("photos need permission and a real file", () => {
     findProblems("gallery", [{ ...photo, permission: true }], { ...context, fileExists: () => false }).join(),
     /isn't in public\/gallery/,
   );
+  const linked = { ...photo, permission: true, title: "At the market.", links: [{ text: "Market", url: "http://example.org" }] };
+  assert.match(check("gallery", linked), /aren't in its caption/);
+  assert.match(check("gallery", linked), /full https/);
 });
 
 test("today is Dunwoody's date, not London's", () => {

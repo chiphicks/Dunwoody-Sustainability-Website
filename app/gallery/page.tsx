@@ -14,8 +14,8 @@ async function loadPhoto(file: string): Promise<StaticImageData> {
 
 export default async function Gallery() {
   const photos = await Promise.all(
-    allPhotos.map(async ({ id, title, alt, credit, file }) => ({
-      id, title, alt, credit,
+    allPhotos.map(async ({ id, title, links, alt, credit, file }) => ({
+      id, title, links, alt, credit,
       image: file ? await loadPhoto(file) : null,
     })),
   );

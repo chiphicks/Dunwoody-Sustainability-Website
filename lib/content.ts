@@ -33,7 +33,9 @@ export type Shop = Base & Sourced & { category: string; city?: string; address?:
 export type Group = Base & Sourced & { city?: string; logo?: string; signUpUrl?: string; linkText?: string } & Social;
 export type PageLink = Base & Social & { page: string; level?: string; url?: string; lastChecked?: string };
 export type Article = Base & { publication?: string; published?: string; region: string; url?: string; lastChecked?: string };
-export type Photo = Pick<Base, "id" | "status"> & { title?: string; file?: string; alt?: string; credit?: string };
+/** Words in a caption that link to a website. */
+export type CaptionLink = { text: string; url: string };
+export type Photo = Pick<Base, "id" | "status"> & { title?: string; file?: string; alt?: string; credit?: string; links?: CaptionLink[] };
 export type Guide = Base & { lastChecked?: string; sources?: { title: string; url: string }[] };
 type Site = {
   name: string;
