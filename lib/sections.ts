@@ -12,9 +12,9 @@ export const BUSINESS_SECTIONS = [
 ] as const;
 
 export const POLICY_SECTIONS = [
-  { id: "local", title: "Local", area: "Dunwoody and DeKalb County" },
-  { id: "state", title: "State", area: "Georgia" },
-  { id: "national", title: "National", area: "United States" },
+  { id: "local", title: "Local programs", area: "Dunwoody and DeKalb County" },
+  { id: "state", title: "Statewide programs", area: "Georgia" },
+  { id: "national", title: "National programs", area: "United States" },
 ] as const;
 
 export const OFFICES_SECTION = { id: "government-offices", title: "Local government support" };

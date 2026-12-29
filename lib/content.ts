@@ -31,7 +31,7 @@ export type Program = Base & Sourced & {
 };
 export type Shop = Base & Sourced & { category: string; city?: string; address?: string; website?: string };
 export type Group = Base & Sourced & { city?: string; logo?: string; signUpUrl?: string; linkText?: string } & Social;
-export type PageLink = Base & Social & { page: string; url?: string; lastChecked?: string };
+export type PageLink = Base & Social & { page: string; level?: string; url?: string; lastChecked?: string };
 export type Article = Base & { publication?: string; published?: string; region: string; url?: string; lastChecked?: string };
 export type Photo = Pick<Base, "id" | "status"> & { title?: string; file?: string; alt?: string; credit?: string };
 export type Guide = Base & { lastChecked?: string; sources?: { title: string; url: string }[] };

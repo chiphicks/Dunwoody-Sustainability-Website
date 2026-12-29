@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { connection } from "next/server";
 import { BandArt } from "@/components/band-art";
-import { LinkCards } from "@/components/link-cards";
+import { LinkCard, LinkCards } from "@/components/link-cards";
 import { Item, LastChecked, PageHeader, Source } from "@/components/ui";
 import { allPrograms, linksFor } from "@/lib/content";
 import { todayInDunwoody } from "@/lib/content-rules.mjs";
@@ -51,6 +51,9 @@ export default async function PolicyAndGrants() {
                     </Item>
                   );
                 })}
+                {offices.filter((office) => office.level === level).map((office) => (
+                  <LinkCard key={office.id} link={office} />
+                ))}
               </ul>
             </section>
           );
@@ -58,10 +61,10 @@ export default async function PolicyAndGrants() {
         <section id={OFFICES_SECTION.id}>
           <h2>{OFFICES_SECTION.title}</h2>
           <p>
-            City, county and state pages to follow. Dunwoody&apos;s own Sustainability Committee is on{" "}
+            City and county pages to follow. Dunwoody&apos;s own Sustainability Committee is on{" "}
             <Link href="/get-involved#sustainability-committee">Get Involved</Link>.
           </p>
-          <LinkCards links={offices} />
+          <LinkCards links={offices.filter((office) => !office.level)} />
         </section>
         <LastChecked items={[...allPrograms, ...offices]} />
       </div>
