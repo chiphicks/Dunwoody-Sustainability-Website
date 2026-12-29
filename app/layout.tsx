@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ContactEmail } from "@/components/contact";
 import { Nav, type NavPage } from "@/components/nav";
 import { SearchIcon } from "@/components/search";
+import { VisitorCounter } from "@/components/visitor-counter";
 import { allGuides, site } from "@/lib/content";
 import { BUSINESS_SECTIONS, OFFICES_SECTION, POLICY_SECTIONS, type Section } from "@/lib/sections";
 import logo from "./icon.svg";
@@ -71,6 +72,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </p>
           </div>
         </footer>
+        <VisitorCounter />
       </body>
     </html>
   );
