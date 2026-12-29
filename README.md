@@ -22,7 +22,7 @@ You don't need to install anything to review or publish changes.
 | Green businesses | `content/shops.json` |
 | Groups and meetings | `content/groups.json` |
 | "Who else to follow" links on Learn, and government offices on Policy & Grants | `content/links.json` |
-| Articles on In the News | `content/articles.json` |
+| Articles on News & Stories | `content/articles.json` |
 | Photos | `content/gallery.json`, with the photo files in `public/gallery` |
 | Learn page guides | `content/guides.json` for titles and sources, `content/guides/` for the text |
 

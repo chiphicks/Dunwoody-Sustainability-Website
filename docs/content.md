@@ -35,7 +35,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 - **`state`**: open, limited, closed (may reopen), ended, in effect, proposed.
 - **`category`**: refillery, sustainable goods, secondhand, solar, regenerative landscaping or native plant nurseries for businesses.
 - **`page`**: where a link from `links.json` appears. Use a guide's id for "Who else to follow" in that article, `learn` for the main Learn page, or `policy-and-grants` for the government offices.
-- **`articles.json`** is the In the News page. Copy the headline exactly as `title`, and write `summary` in your own words. Never paste text or photos from the article. **`published`** is the date on the article, as `YYYY-MM-DD`. The page puts the newest first.
+- **`articles.json`** is the News & Stories page. Copy the headline exactly as `title`, and write `summary` in your own words. Never paste text or photos from the article. **`published`** is the date on the article, as `YYYY-MM-DD`. The page puts the newest first.
 - **`region`**: dunwoody, georgia (metro Atlanta and the rest of the state) or national.
 - **`facebook`** and **`instagram`**: only accounts the organization links to from its own site.
 - **`logo`**: a file in `public/logos`, taken from the group's own site, or our own drawing. Read the site's terms first and leave the logo out if they don't allow it. The Dunwoody Nature Center's terms need the center's permission, which the site owner got for its logo in December 2026. The Dunwoody Garden Club also gave permission for its logo.

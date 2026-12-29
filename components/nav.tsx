@@ -11,7 +11,7 @@ const PAGES = [
   ["/get-involved", "Get Involved"],
   ["/local-shops", "Green Businesses"],
   ["/policy-and-grants", "Policy & Grants"],
-  ["/in-the-news", "In the News"],
+  ["/news-and-stories", "News & Stories"],
   ["/gallery", "Gallery"],
   ["/about-me", "About Anne"],
 ] as const;

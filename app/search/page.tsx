@@ -36,7 +36,7 @@ async function allEntries(): Promise<Entry[]> {
     { href: "/get-involved", title: "Get Involved", summary: "Year-round ways to volunteer and take part near Dunwoody." },
     { href: "/local-shops", title: "Green Businesses", summary: "Refilleries, thrift stores, solar companies, regenerative landscapers and native plant nurseries." },
     { href: "/policy-and-grants", title: "Policy & Grants", summary: "Laws, regulations, ordinances, guidelines and grant opportunities affecting the environment." },
-    { href: "/in-the-news", title: "In the News", summary: "Recent articles about sustainability in Dunwoody, metro Atlanta and beyond." },
+    { href: "/news-and-stories", title: "News & Stories", summary: "Recent articles about sustainability in Dunwoody, metro Atlanta and beyond." },
     { href: "/gallery", title: "Gallery", summary: "A collection of Anne's photos from recent sustainability events." },
     { href: "/about-me", title: "About Anne", summary: `${role}. Contact and email.`, text: await aboutText() },
   ];
@@ -87,7 +87,7 @@ async function allEntries(): Promise<Entry[]> {
       placeholder: link.status === "placeholder",
     })),
     ...allArticles.map((article) => ({
-      href: `/in-the-news#${article.id}`,
+      href: `/news-and-stories#${article.id}`,
       title: article.title,
       summary: article.summary,
       label: join("Article", article.publication, article.published && formatDate(article.published)),

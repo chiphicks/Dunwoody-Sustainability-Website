@@ -4,7 +4,7 @@ import { ContentLink, LastChecked, PageHeader, PlaceholderTag } from "@/componen
 import { allArticles } from "@/lib/content";
 import { formatDate } from "@/lib/dates";
 
-export const metadata: Metadata = { title: "In the News" };
+export const metadata: Metadata = { title: "News & Stories" };
 
 const REGIONS = [
   ["dunwoody", "Dunwoody"],
@@ -12,10 +12,10 @@ const REGIONS = [
   ["national", "Around the country"],
 ] as const;
 
-export default function InTheNews() {
+export default function NewsAndStories() {
   return (
     <>
-      <PageHeader title="In the News" art={<BandArt scene="news" />}>
+      <PageHeader title="News & Stories" art={<BandArt scene="news" />}>
         Recent articles about sustainability in Dunwoody, metro Atlanta and beyond
       </PageHeader>
       <div className="wrap section">
