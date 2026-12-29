@@ -347,6 +347,16 @@ article.prose > :first-child { margin-top: 0; }
   .about:nth-of-type(even) figure { order: 0; }
 }
 .about .prose > :first-child { margin-top: -0.3rem; }
+/* The quote that ends the About Anne page */
+.closing-quote { display: flex; align-items: center; justify-content: center; gap: 1.5rem 2rem; margin: clamp(2.5rem, 6vw, 4rem) 0 0; padding: 1.75rem 2rem; background: var(--mist); border-radius: 10px; }
+.closing-quote svg { flex: none; width: 6rem; height: 6rem; }
+.closing-quote blockquote { margin: 0; }
+.closing-quote blockquote p { max-width: 32ch; margin: 0; color: var(--pine); font-size: 1.4rem; font-weight: 600; text-wrap: balance; }
+.closing-quote figcaption { margin-top: 0.6rem; }
+.quote-soil { fill: var(--bark); }
+@media (max-width: 30rem) {
+  .closing-quote { flex-direction: column; align-items: flex-start; padding: 1.5rem; }
+}
 /* Home page introduction, just under the green scene */
 .creator { display: flex; align-items: center; gap: 1.1rem; padding-top: clamp(1.75rem, 4vw, 2.5rem); }
 .creator img { flex: none; width: 5.5rem; height: 5.5rem; object-fit: cover; object-position: top; border-radius: 50%; }

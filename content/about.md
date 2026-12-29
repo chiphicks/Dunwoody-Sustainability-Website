@@ -2,9 +2,7 @@
 
 Caring for the Earth has always been my passion. It's what led me to law school and to volunteer in community parks wherever I've lived. Now that I'm retired, environmental sustainability is my focus. I believe most people care about the environment and don't want to see future generations inherit a mess.
 
-My goal in developing this Green Guide is to bring helpful, local information to the greater Dunwoody community, so it's easier for people to find information they need to make those small differences that can add up to make big improvements for our planet.
-
-**Anne Hicks**
+In developing this Green Guide, my hope and prayer is to bring useful sustainability information to the greater Dunwoody community, to make it easier for people to find information they want and need. Each of us can make small changes that collectively make big improvements for our planet.
 
 ## My background
 
