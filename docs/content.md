@@ -21,7 +21,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 | --- | --- | --- |
 | `events.json` | `start`, `city`, `place`, `organizer` | `end` |
 | `programs.json` | `level`, `kind`, `state`, `appliesTo` | `deadline` |
-| `shops.json` | `category`, `city`, `address`, `website` | `address` for solar and regenerative landscaping, which come to you |
+| `shops.json` | `category`, `city`, `address`, `website` | `address` for solar and lawn care, which come to you |
 | `groups.json` | `signUpUrl` | `city` (leave it out when the title already says it), `logo`, `linkText`, `facebook`, `instagram` |
 | `links.json` | `page`, `url`, `lastChecked` (no `sourceUrl`) | `logo`, `facebook`, `instagram`, `linkedin` |
 | `articles.json` | `publication`, `published`, `region`, `url`, `lastChecked` (no `sourceUrl`) | `topic` (required outside Dunwoody) |
@@ -33,7 +33,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 - **`level`**: local, state, national.
 - **`kind`**: grant, incentive, regulation, plan.
 - **`state`**: open, limited, closed (may reopen), ended, in effect, proposed. The page doesn't show `kind` or `state` (only search does), so the summary has to say when a program is limited, closed, ended or only proposed.
-- **`category`**: refillery, sustainable goods, secondhand, solar, regenerative landscaping or native plant nurseries for businesses.
+- **`category`**: refillery, sustainable goods, coffee and restaurants, secondhand, solar, lawn care (includes regenerative landscaping) or native plant nurseries for businesses.
 - **`page`**: where a link from `links.json` appears. Use a guide's id for "Who else to follow" in that article, `learn` for the main Learn page, or `policy-and-grants` for "Local government support" on that page.
 - **`articles.json`** is the News & Stories page. Copy the headline exactly as `title`, and write `summary` in your own words. Never paste text or photos from the article. **`published`** is the date on the article, as `YYYY-MM-DD`. The page puts the newest first.
 - **`region`**: dunwoody, or atlanta-and-beyond for everywhere else.

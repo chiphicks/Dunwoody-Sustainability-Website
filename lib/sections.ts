@@ -5,9 +5,10 @@ export type Section = { id: string; title: string };
 export const BUSINESS_SECTIONS = [
   { id: "refilleries", title: "Refilleries", category: "refillery" },
   { id: "sustainable-goods", title: "Sustainable goods", category: "sustainable goods" },
+  { id: "coffee-and-restaurants", title: "Coffee & restaurants", category: "coffee and restaurants" },
   { id: "secondhand", title: "Secondhand", category: "secondhand" },
   { id: "solar", title: "Solar & Batteries", category: "solar" },
-  { id: "regenerative-landscaping", title: "Regenerative landscaping", category: "regenerative landscaping" },
+  { id: "lawn-care", title: "Lawn care", category: "lawn care" },
   { id: "native-plant-nurseries", title: "Native plant nurseries", category: "native plant nurseries" },
 ] as const;
 
