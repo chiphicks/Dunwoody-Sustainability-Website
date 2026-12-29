@@ -13,6 +13,42 @@
     "lastChecked": "2026-12-27"
   },
   {
+    "id": "plug-in-america",
+    "status": "verified",
+    "title": "Plug In America",
+    "summary": "A national nonprofit that speaks for electric vehicle drivers, with help comparing cars, home chargers and incentives.",
+    "page": "electric-vehicles",
+    "url": "https://pluginamerica.org/",
+    "facebook": "https://www.facebook.com/pluginamerica/",
+    "instagram": "https://www.instagram.com/pluginamerica/",
+    "linkedin": "https://www.linkedin.com/company/plug-in-america",
+    "lastChecked": "2026-12-29"
+  },
+  {
+    "id": "evhybridnoire",
+    "status": "verified",
+    "title": "EVHybridNoire",
+    "summary": "A national network of diverse electric vehicle drivers and enthusiasts, working to make electric transportation fair and open to everyone.",
+    "page": "electric-vehicles",
+    "url": "https://evhybridnoire.com/",
+    "facebook": "https://www.facebook.com/EVHybridNoire/",
+    "instagram": "https://www.instagram.com/EVHybridNoire/",
+    "linkedin": "https://www.linkedin.com/company/evhybridnoire",
+    "lastChecked": "2026-12-29"
+  },
+  {
+    "id": "electric-vehicle-association",
+    "status": "verified",
+    "title": "Electric Vehicle Association",
+    "summary": "A national, volunteer-driven group whose local chapters share what it's really like to drive electric. Its Georgia chapter is based in Atlanta.",
+    "page": "electric-vehicles",
+    "url": "https://www.myeva.org/",
+    "facebook": "https://www.facebook.com/ElectricVehicleAssociation",
+    "instagram": "https://www.instagram.com/electricvehicleassociation/",
+    "linkedin": "https://www.linkedin.com/company/electric-vehicle-association/",
+    "lastChecked": "2026-12-29"
+  },
+  {
     "id": "drawdown-georgia",
     "status": "verified",
     "title": "Drawdown Georgia",
