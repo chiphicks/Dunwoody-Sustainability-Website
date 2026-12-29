@@ -23,8 +23,8 @@ export default async function Home() {
           <div>
             <h1>A greener Dunwoody starts with each of us</h1>
             <p>
-              Learn how you can make a difference at home, shop locally and sustainably, and advocate for the issues you
-              care about. Small steps by each of us add up to positive impacts for our environment.
+              Learn how to live more sustainably at home, shop locally and sustainably, and speak up for the issues you
+              care about. Small steps by each of us add up to a healthier environment for all of us.
             </p>
             <p className="actions">
               <Link href="/events" className="button">
