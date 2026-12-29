@@ -38,13 +38,13 @@ export default async function PolicyAndGrants() {
                       id={program.id}
                       title={program.title}
                       placeholder={program.status === "placeholder"}
-                      label={program.kind && `${program.kind}: ${closed ? "deadline passed" : program.state}`}
                     >
                       <p>{program.summary}</p>
                       {program.appliesTo && <p>Who it applies to: {program.appliesTo}</p>}
                       {program.deadline && (
                         <p>
                           Deadline: <time dateTime={program.deadline}>{formatDate(program.deadline)}</time>
+                          {closed && " (passed)"}
                         </p>
                       )}
                       <Source url={program.sourceUrl} />

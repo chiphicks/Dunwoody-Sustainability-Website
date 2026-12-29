@@ -32,7 +32,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 - **`city`** must be listed in `site.json`, which also sets its area. Use `Online` for online events.
 - **`level`**: local, state, national.
 - **`kind`**: grant, incentive, regulation, plan.
-- **`state`**: open, limited, closed (may reopen), ended, in effect, proposed.
+- **`state`**: open, limited, closed (may reopen), ended, in effect, proposed. The page doesn't show `kind` or `state` (only search does), so the summary has to say when a program is limited, closed, ended or only proposed.
 - **`category`**: refillery, sustainable goods, secondhand, solar, regenerative landscaping or native plant nurseries for businesses.
 - **`page`**: where a link from `links.json` appears. Use a guide's id for "Who else to follow" in that article, `learn` for the main Learn page, or `policy-and-grants` for "Local government support" on that page. A `policy-and-grants` link with a `level` appears with that level's programs instead.
 - **`articles.json`** is the News & Stories page. Copy the headline exactly as `title`, and write `summary` in your own words. Never paste text or photos from the article. **`published`** is the date on the article, as `YYYY-MM-DD`. The page puts the newest first.
