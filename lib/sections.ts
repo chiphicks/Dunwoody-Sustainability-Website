@@ -17,4 +17,4 @@ export const POLICY_SECTIONS = [
   { id: "national", title: "National", area: "United States" },
 ] as const;
 
-export const OFFICES_SECTION = { id: "government-offices", title: "Government sustainability offices" };
+export const OFFICES_SECTION = { id: "government-offices", title: "Local government support" };
