@@ -22,12 +22,11 @@ export default async function PolicyAndGrants() {
         Laws, regulations, ordinances, guidelines and grant opportunities affecting the environment. Always confirm the details on the official page
       </PageHeader>
       <div className="wrap section">
-        {POLICY_SECTIONS.map(({ id: level, title, area }) => {
+        {POLICY_SECTIONS.map(({ id: level, title }) => {
           const programs = allPrograms.filter((program) => program.level === level);
           return (
             <section key={level} id={level}>
               <h2>{title}</h2>
-              <p>{area}</p>
               {programs.length === 0 && <p className="empty">Nothing confirmed here yet.</p>}
               <ul className="cards">
                 {programs.map((program) => {
