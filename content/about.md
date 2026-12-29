@@ -8,7 +8,7 @@ My goal in developing this Green Guide is to bring helpful, local information to
 
 ## My background
 
-I’m a sustainability advocate, community leader and retired attorney living in Dunwoody, Georgia. I’m a certified Georgia Master Naturalist and a United Methodist Global Ministries EarthKeeper. I chair the [City of Dunwoody's Sustainability Committee](https://www.dunwoodyga.gov/government/departments/community-development/about/sustainability-committee), which provides environmental policy advice to the City and education for the community on sustainability issues.
+I’m a sustainability advocate, community leader and retired attorney living in Dunwoody, Georgia. I’m a certified Georgia Master Naturalist and a United Methodist Global Ministries [EarthKeeper](https://umcmission.org/story/2026-earthkeepers-virtual-commissioning-save-the-date). I chair the [City of Dunwoody's Sustainability Committee](https://www.dunwoodyga.gov/government/departments/community-development/about/sustainability-committee), which provides environmental policy advice to the City and education for the community on sustainability issues.
 
 For years, I’ve been an active member of Dunwoody United Methodist’s Environmental Stewardship Committee, which has included leading the installation of a 152 kW solar system in 2025, which provided about 22% of the church’s electricity needs and saves the church thousands of dollars each year.
 
