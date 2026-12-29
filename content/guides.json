@@ -219,8 +219,8 @@
   {
     "id": "solar",
     "status": "verified",
-    "title": "Solar",
-    "summary": "Why solar costs less and does more than ever, what's myth and what's fact, and how to start.",
+    "title": "Solar & Batteries",
+    "summary": "Why solar and batteries cost less and do more than they used to, what's myth and what's fact, and how to start.",
     "lastChecked": "2026-12-27",
     "sources": [
       {
@@ -230,6 +230,18 @@
       {
         "title": "Berkeley Lab: Distributed solar, 2026 data update",
         "url": "https://emp.lbl.gov/sites/default/files/2026-08/Distributed%20Solar%20&%20Storage-2026%20Data%20Update_FINAL.pdf"
+      },
+      {
+        "title": "Energy-Storage.News: Battery prices since 2010, from BloombergNEF",
+        "url": "https://www.energy-storage.news/battery-pack-prices-rise-for-only-second-time-on-record-as-bnef-reports-5-increase-in-2026/"
+      },
+      {
+        "title": "Our World in Data: Battery prices and storage capacity",
+        "url": "https://ourworldindata.org/battery-price-decline"
+      },
+      {
+        "title": "Climate Central: Weather-related power outages",
+        "url": "https://www.climatecentral.org/report/weather-related-power-outages-rising"
       },
       {
         "title": "pv magazine: Qcells makes solar cells in Cartersville",

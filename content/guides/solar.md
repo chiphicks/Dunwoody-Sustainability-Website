@@ -1,5 +1,7 @@
 Solar panels cost far less than they used to, and each one makes more power. That makes solar one of the best tools we have for lowering energy bills, cutting pollution and keeping the lights on when storms hit.
 
+Batteries are getting cheaper too, as the technology improves and they store more energy in less space. Battery pack prices have fallen about 92 percent since 2010, even with a small rise in 2026. Solar paired with batteries means resilience, and that matters more and more as our weather becomes more volatile.
+
 You don't have to cover your roof tomorrow. Asking for a quote, or asking your school or congregation whether it has looked into solar, is a good first step.
 
 ## Cheaper and better every year
