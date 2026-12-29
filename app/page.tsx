@@ -39,12 +39,9 @@ export default async function Home() {
 
       <section className="wrap creator">
         <Image src={portrait} alt="" sizes="96px" />
-        <div>
-          <p>Created by your Dunwoody neighbor, {site.contact.fullName}</p>
-          <p>
-            <Link href="/about-me">About {site.contact.name}</Link>
-          </p>
-        </div>
+        <p>
+          Created by your Dunwoody neighbor, <Link href="/about-me">{site.contact.fullName}</Link>
+        </p>
       </section>
 
       <section className="wrap section coming-up">
