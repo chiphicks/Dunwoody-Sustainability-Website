@@ -4,12 +4,11 @@ import { notFound } from "next/navigation";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { BandArt } from "@/components/band-art";
-import { LearnNav } from "@/components/learn-nav";
 import { LinkCards } from "@/components/link-cards";
 import { ContentLink, LastChecked, PageHeader } from "@/components/ui";
 import { allGuides, guideText, linksFor } from "@/lib/content";
 
-/** Turns a heading into an address, so the sidebar can link to it. */
+/** Turns a heading into an address, so a link can go straight to it. */
 const slug = (heading: string) => heading.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 export const dynamicParams = false;
@@ -30,20 +29,13 @@ export default async function GuidePage({ params }: PageProps<"/learn/[id]">) {
   if (!guide) notFound();
   const text = await guideText(id);
   const links = linksFor(id);
-  const headings = [...text.matchAll(/^## (.+)$/gm)].map((match) => match[1].trim());
-  if (links.length > 0) headings.push("Who else to follow");
 
   return (
     <>
       <PageHeader title={guide.title} art={<BandArt scene="learn" guide={guide.id} />}>
         {guide.summary.replace(/\.$/, "")}
       </PageHeader>
-      <div className="wrap section with-learn-nav">
-        <LearnNav
-          guides={allGuides.map(({ id, title }) => ({ id, title }))}
-          current={id}
-          sections={headings.map((title) => ({ id: slug(title), title }))}
-        />
+      <div className="wrap section">
         <article className="prose">
           {guide.status === "placeholder" && (
             <p className="placeholder-tag">Placeholder, guide not written yet</p>

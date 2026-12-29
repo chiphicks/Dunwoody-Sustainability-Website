@@ -2,17 +2,9 @@ import type { Metadata } from "next";
 import { BandArt } from "@/components/band-art";
 import { ContentLink, Item, LastChecked, PageHeader, Source } from "@/components/ui";
 import { allShops, areaOf, site } from "@/lib/content";
+import { BUSINESS_SECTIONS } from "@/lib/sections";
 
 export const metadata: Metadata = { title: "Green Businesses" };
-
-const CATEGORIES = [
-  ["refillery", "Refilleries"],
-  ["sustainable goods", "Sustainable goods"],
-  ["secondhand", "Secondhand"],
-  ["solar", "Solar"],
-  ["regenerative landscaping", "Regenerative landscaping"],
-  ["native plant nurseries", "Native plant nurseries"],
-] as const;
 
 const AREAS = Object.keys(site.cities);
 const distance = (city?: string) => (city ? AREAS.indexOf(areaOf(city) ?? "") : AREAS.length);
@@ -24,12 +16,12 @@ export default function GreenBusinesses() {
         Places to refill, reuse, thrift, go solar, buy native plants and create a more sustainable landscape
       </PageHeader>
       <div className="wrap section">
-        {CATEGORIES.map(([category, title]) => {
+        {BUSINESS_SECTIONS.map(({ id, category, title }) => {
           const shops = allShops
             .filter((shop) => shop.category === category)
             .sort((a, b) => distance(a.city) - distance(b.city));
           return (
-            <section key={category}>
+            <section key={id} id={id}>
               <h2>{title}</h2>
               {shops.length === 0 && <p className="empty">Nothing confirmed here yet.</p>}
               <ul className="cards">

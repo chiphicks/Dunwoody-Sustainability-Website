@@ -7,14 +7,9 @@ import { Item, LastChecked, PageHeader, Source } from "@/components/ui";
 import { allPrograms, linksFor } from "@/lib/content";
 import { todayInDunwoody } from "@/lib/content-rules.mjs";
 import { formatDate } from "@/lib/dates";
+import { OFFICES_SECTION, POLICY_SECTIONS } from "@/lib/sections";
 
 export const metadata: Metadata = { title: "Policy & Grants" };
-
-const LEVELS = [
-  ["local", "Local", "Dunwoody and DeKalb County"],
-  ["state", "State", "Georgia"],
-  ["national", "National", "United States"],
-] as const;
 
 export default async function PolicyAndGrants() {
   await connection(); // Build this page for each visit, so passed deadlines are marked on time.
@@ -27,10 +22,10 @@ export default async function PolicyAndGrants() {
         Laws, regulations, ordinances, guidelines and grant opportunities affecting the environment. Always confirm the details on the official page
       </PageHeader>
       <div className="wrap section">
-        {LEVELS.map(([level, title, area]) => {
+        {POLICY_SECTIONS.map(({ id: level, title, area }) => {
           const programs = allPrograms.filter((program) => program.level === level);
           return (
-            <section key={level}>
+            <section key={level} id={level}>
               <h2>{title}</h2>
               <p>{area}</p>
               {programs.length === 0 && <p className="empty">Nothing confirmed here yet.</p>}
@@ -60,8 +55,8 @@ export default async function PolicyAndGrants() {
             </section>
           );
         })}
-        <section>
-          <h2>Government sustainability offices</h2>
+        <section id={OFFICES_SECTION.id}>
+          <h2>{OFFICES_SECTION.title}</h2>
           <p>
             City, county and state pages to follow. Dunwoody&apos;s own Sustainability Committee is on{" "}
             <Link href="/get-involved#sustainability-committee">Get Involved</Link>.

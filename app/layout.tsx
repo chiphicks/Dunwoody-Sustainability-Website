@@ -3,13 +3,34 @@ import { Figtree } from "next/font/google";
 import Image from "next/image";
 import Link from "next/link";
 import { ContactEmail } from "@/components/contact";
-import { Nav } from "@/components/nav";
-import { SearchBar } from "@/components/search-bar";
-import { site } from "@/lib/content";
+import { Nav, type NavPage } from "@/components/nav";
+import { SearchIcon } from "@/components/search";
+import { allGuides, site } from "@/lib/content";
+import { BUSINESS_SECTIONS, OFFICES_SECTION, POLICY_SECTIONS, type Section } from "@/lib/sections";
 import logo from "./icon.svg";
 import "./globals.css";
 
 const figtree = Figtree({ subsets: ["latin"], variable: "--font" });
+
+const sectionLinks = (page: string, sections: readonly Section[]) =>
+  sections.map(({ id, title }) => ({ href: `${page}#${id}`, label: title }));
+
+// The tabs along the top. One with a menu gets a drop-down.
+const PAGES: NavPage[] = [
+  { href: "/", label: "Home" },
+  { href: "/learn", label: "Learn", menu: allGuides.map(({ id, title }) => ({ href: `/learn/${id}`, label: title })) },
+  { href: "/events", label: "Events" },
+  { href: "/get-involved", label: "Get Involved" },
+  { href: "/local-shops", label: "Green Businesses", menu: sectionLinks("/local-shops", BUSINESS_SECTIONS) },
+  {
+    href: "/policy-and-grants",
+    label: "Policy & Grants",
+    menu: sectionLinks("/policy-and-grants", [...POLICY_SECTIONS, OFFICES_SECTION]),
+  },
+  { href: "/news-and-stories", label: "News & Stories" },
+  { href: "/gallery", label: "Gallery" },
+  { href: "/about-me", label: "About Anne" },
+];
 
 export const metadata: Metadata = {
   title: { default: `${site.name}: ${site.tagline}`, template: `%s | ${site.name}` },
@@ -32,8 +53,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Image src={logo} alt="" width={40} height={40} />
               {site.name}
             </Link>
-            <SearchBar />
-            <Nav />
+            <SearchIcon />
+            <Nav pages={PAGES} />
           </div>
         </header>
         <main id="content" tabIndex={-1}>

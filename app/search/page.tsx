@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BandArt } from "@/components/band-art";
+import { SearchBox } from "@/components/search";
 import { PageHeader, PlaceholderTag } from "@/components/ui";
 import { aboutText, allArticles, allEvents, allGroups, allGuides, allLinks, allPrograms, allShops, guideText, site } from "@/lib/content";
 import { upcoming } from "@/lib/content-rules.mjs";
@@ -110,9 +111,10 @@ export default async function Search({ searchParams }: PageProps<"/search">) {
       <PageHeader title="Search" art={<BandArt scene="search" />}>
         {query
           ? `${results.length} ${results.length === 1 ? "result" : "results"} for “${query}”`
-          : "Type a word in the search bar, such as compost, solar or Decatur"}
+          : "Type a word, such as compost, solar or Decatur"}
       </PageHeader>
       <div className="wrap section">
+        <SearchBox query={query} />
         {query && results.length === 0 && (
           <p>
             Nothing matched. Try fewer or simpler words, or browse <Link href="/events">Events</Link>,{" "}
