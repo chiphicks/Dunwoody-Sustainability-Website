@@ -336,12 +336,13 @@ article.prose > :first-child { margin-top: 0; }
 .contact > div > :last-child { margin-bottom: 0; }
 /* About Anne: each section has a photo, on the right and then on the left */
 .about { display: grid; grid-template-columns: minmax(0, 1fr) 18rem; gap: 1.5rem 4rem; align-items: center; }
-.about img { display: block; width: 100%; height: auto; border-radius: 10px; }
+.about img, .about-end img { display: block; width: 100%; height: auto; border-radius: 10px; }
 .about:nth-of-type(even) { grid-template-columns: 18rem minmax(0, 1fr); }
-.about:nth-of-type(even) img { order: -1; }
+.about:nth-of-type(even) figure { order: -1; }
+.about-end { display: grid; grid-template-columns: 1fr 1.15fr; gap: 1.5rem 4rem; align-items: center; }
 @media (max-width: 48rem) {
-  .about, .about:nth-of-type(even) { grid-template-columns: 1fr; }
-  .about:nth-of-type(even) img { order: 0; }
+  .about, .about:nth-of-type(even), .about-end { grid-template-columns: 1fr; }
+  .about:nth-of-type(even) figure { order: 0; }
 }
 .about .prose > :first-child { margin-top: 0; }
 /* Home page introduction, just under the green scene */

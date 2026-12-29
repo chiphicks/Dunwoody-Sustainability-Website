@@ -9,6 +9,7 @@ import { aboutText, site } from "@/lib/content";
 import bikePhoto from "@/public/about/anne-hicks-bike.jpg";
 import creekPhoto from "@/public/about/anne-hicks-creek.jpg";
 import portrait from "@/public/about/anne-hicks-roof.jpg";
+import yosemitePhoto from "@/public/about/anne-hicks-yosemite.jpg";
 
 export const metadata: Metadata = { title: "About Anne" };
 
@@ -17,8 +18,13 @@ const PHOTOS = [
   {
     src: bikePhoto,
     alt: "smiles in a white bike helmet and sunglasses, standing with a bicycle by a lake with mountains behind.",
+    caption: "E-biking in Estes Park, Colorado",
   },
-  { src: creekPhoto, alt: "sits on a rock beside a creek, reaching down to the water among fallen autumn leaves." },
+  {
+    src: creekPhoto,
+    alt: "sits on a rock beside a creek, reaching down to the water among fallen autumn leaves.",
+    caption: "Island Ford Unit, Chattahoochee River National Recreation Area, Sandy Springs",
+  },
 ];
 
 export default async function AboutMe() {
@@ -53,25 +59,40 @@ export default async function AboutMe() {
                 <Markdown components={{ a: ContentLink }}>{text}</Markdown>
               </div>
               {PHOTOS[i] && (
-                <Image src={PHOTOS[i].src} alt={`${name} ${PHOTOS[i].alt}`} sizes="(max-width: 48rem) 100vw, 300px" />
+                <figure>
+                  <Image src={PHOTOS[i].src} alt={`${name} ${PHOTOS[i].alt}`} sizes="(max-width: 48rem) 100vw, 300px" />
+                  <figcaption>{PHOTOS[i].caption}</figcaption>
+                </figure>
               )}
             </section>
           ))
         ) : (
           <p className="placeholder-tag">Placeholder: profile coming soon</p>
         )}
-        <section className="contact">
-          <div>
-            <h2>Email me</h2>
-            <p>Write with a question, an idea, or an event or business I should list.</p>
-            <p>
-              <ContactEmail />
-            </p>
+        <section className="about-end">
+          <div className="contact">
+            <div>
+              <h2>Email me</h2>
+              <p>Write with a question, an idea, or an event or business I should list.</p>
+              <p>
+                <ContactEmail />
+              </p>
+            </div>
+            <div>
+              <h2>Follow me</h2>
+              <SocialLinks owner={name} links={social} />
+            </div>
           </div>
-          <div>
-            <h2>Follow me</h2>
-            <SocialLinks owner={name} links={social} />
-          </div>
+          <figure>
+            <Image
+              src={yosemitePhoto}
+              alt={`${name} and three family members smile with their arms around each other on a high overlook, with a forested valley and granite cliffs behind.`}
+              sizes="(max-width: 48rem) 100vw, 560px"
+            />
+            <figcaption>
+              With my family at the top of the Upper Falls Trail in Yosemite National Park, California
+            </figcaption>
+          </figure>
         </section>
       </div>
     </>
