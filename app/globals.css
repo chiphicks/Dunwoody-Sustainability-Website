@@ -329,6 +329,9 @@ ul { padding-left: 1.2rem; }
 .creator a { white-space: nowrap; }
 .creator + .section { padding-top: clamp(1.75rem, 4vw, 2.5rem); }
 .prose h2 { margin-top: 2rem; }
+
+/* Matches the blue cart. The name comes from the heading in content/guides/recycling.md. */
+#what-goes-in-your-blue-rollaway-curbside-cart { color: #007f94; }
 .prose table { width: 100%; margin: 1rem 0; border-collapse: collapse; }
 .prose th, .prose td { padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
 .prose li { max-width: 62ch; margin-bottom: 0.4rem; }

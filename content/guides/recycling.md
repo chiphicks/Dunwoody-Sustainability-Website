@@ -1,6 +1,6 @@
 Recycling works best when the right things go in the cart. In Dunwoody, DeKalb County collects recycling, and some of the harder items have a home nearby too. You don't need to learn it all at once. Pick one thing you usually throw away and find its place below.
 
-## Your blue cart
+## What goes in your blue rollaway curbside cart
 
 DeKalb County collects recycling every week, on your trash day. A 35-gallon cart is free, and a 65-gallon cart costs $28.80 once. [Request a cart](https://dekalbcountyga.gov/departments/public-works/solid-waste-management/recycling-program) online or call 404-294-2900.
 
