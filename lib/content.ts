@@ -63,7 +63,7 @@ export function linksFor(page: string) {
 
 /** What the page calls each area in site.json. */
 export function areaName(area: string) {
-  return { Nearby: "Nearby cities", Elsewhere: "Elsewhere in Georgia" }[area] ?? area;
+  return { Nearby: "Atlanta & nearby cities", Elsewhere: "Elsewhere in Georgia" }[area] ?? area;
 }
 
 export function areaOf(city: string) {
