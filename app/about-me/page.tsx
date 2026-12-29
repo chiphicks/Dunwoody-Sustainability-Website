@@ -83,7 +83,7 @@ export default async function AboutMe() {
               <SocialLinks owner={name} links={social} />
             </div>
           </div>
-          <figure>
+          <figure className="about-end-photo">
             <Image
               src={yosemitePhoto}
               alt={`${name} and three family members smile with their arms around each other on a high overlook, with a forested valley and granite cliffs behind.`}
@@ -93,25 +93,25 @@ export default async function AboutMe() {
               With my family at the top of the Upper Falls Trail in Yosemite National Park, California
             </figcaption>
           </figure>
+          <figure className="closing-quote">
+            <svg viewBox="100 0 122 122" aria-hidden="true">
+              <path className="quote-soil" d="M112 118 C124 94 196 94 208 118 Z" />
+              <path className="seedling-stem" d="M160 102 C158 86 161 74 160 58" />
+              <path className="canopy" d="M160 62 C138 66 116 54 110 28 C138 24 158 38 160 62 Z" />
+              <path className="canopy-light" d="M160 58 C160 28 182 10 212 12 C210 40 190 58 160 58 Z" />
+            </svg>
+            <div>
+              <blockquote>
+                <p>
+                  &ldquo;Unless someone like you cares a whole awful lot, nothing is going to get better. It&rsquo;s not.&rdquo;
+                </p>
+              </blockquote>
+              <figcaption>
+                Dr. Seuss, <cite>The Lorax</cite>
+              </figcaption>
+            </div>
+          </figure>
         </section>
-        <figure className="closing-quote">
-          <svg viewBox="100 0 122 122" aria-hidden="true">
-            <path className="quote-soil" d="M112 118 C124 94 196 94 208 118 Z" />
-            <path className="seedling-stem" d="M160 102 C158 86 161 74 160 58" />
-            <path className="canopy" d="M160 62 C138 66 116 54 110 28 C138 24 158 38 160 62 Z" />
-            <path className="canopy-light" d="M160 58 C160 28 182 10 212 12 C210 40 190 58 160 58 Z" />
-          </svg>
-          <div>
-            <blockquote>
-              <p>
-                &ldquo;Unless someone like you cares a whole awful lot, nothing is going to get better. It&rsquo;s not.&rdquo;
-              </p>
-            </blockquote>
-            <figcaption>
-              Dr. Seuss, <cite>The Lorax</cite>
-            </figcaption>
-          </div>
-        </figure>
       </div>
     </>
   );

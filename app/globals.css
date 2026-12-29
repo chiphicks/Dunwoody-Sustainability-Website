@@ -341,21 +341,22 @@ article.prose > :first-child { margin-top: 0; }
 .about img, .about-end img { display: block; width: 100%; height: auto; border-radius: 10px; }
 .about:nth-of-type(even) { grid-template-columns: 18rem minmax(0, 1fr); }
 .about:nth-of-type(even) figure { order: -1; }
-.about-end { display: grid; grid-template-columns: 1fr 1.15fr; gap: 1.5rem 4rem; align-items: center; }
+.about-end { display: grid; grid-template-columns: 1fr 1.15fr; gap: 1.5rem 4rem; align-items: stretch; }
 @media (max-width: 48rem) {
   .about, .about:nth-of-type(even), .about-end { grid-template-columns: 1fr; }
   .about:nth-of-type(even) figure { order: 0; }
 }
 .about .prose > :first-child { margin-top: -0.3rem; }
-/* The quote that ends the About Anne page */
-.closing-quote { display: flex; align-items: center; justify-content: center; gap: 1.5rem 2rem; margin: clamp(2.5rem, 6vw, 4rem) 0 0; padding: 1.75rem 2rem; background: var(--mist); border-radius: 10px; }
-.closing-quote svg { flex: none; width: 6rem; height: 6rem; }
+/* The quote in the bottom left corner of the About Anne page, under the email box */
+.closing-quote { display: flex; align-items: center; gap: 1.25rem; margin: 0; padding: 1.25rem 1.5rem; background: #c5dfcf; border-radius: 10px; }
+.closing-quote svg { flex: none; width: 4.75rem; height: 4.75rem; }
 .closing-quote blockquote { margin: 0; }
-.closing-quote blockquote p { max-width: 32ch; margin: 0; color: var(--pine); font-size: 1.4rem; font-weight: 600; text-wrap: balance; }
-.closing-quote figcaption { margin-top: 0.6rem; }
+.closing-quote blockquote p { margin: 0; color: var(--pine); font-size: 1.15rem; font-weight: 600; text-wrap: balance; }
+.closing-quote figcaption { margin-top: 0.4rem; }
 .quote-soil { fill: var(--bark); }
-@media (max-width: 30rem) {
-  .closing-quote { flex-direction: column; align-items: flex-start; padding: 1.5rem; }
+@media (min-width: 48.01rem) {
+  .about-end-photo { grid-column: 2; grid-row: 1 / span 2; }
+  .closing-quote { grid-column: 1; grid-row: 2; }
 }
 /* Home page introduction, just under the green scene */
 .creator { display: flex; align-items: center; gap: 1.1rem; padding-top: clamp(1.75rem, 4vw, 2.5rem); }
