@@ -18,7 +18,7 @@ Empty everything, rinse it if it's dirty, and put it in loose, never in a bag. T
 
 | Item | Where |
 | --- | --- |
-| Glass bottles and jars | Brook Run Park bins on Barclay Drive, or Morgan Falls |
+| Glass bottles and jars | Brook Run Park bins on Barclay Drive, or [Morgan Falls](https://keepnorthfultonbeautiful.org/what-we-do-%26-dont-accept) |
 | Plastic bags and film | Publix, most Home Depot stores, or CHaRM. Clean and dry |
 | Styrofoam | CHaRM. Publix takes clean foam egg cartons, cups and trays |
 | Plastic #5 | Morgan Falls or CHaRM. CHaRM also takes #4 and #6 |
@@ -44,10 +44,10 @@ Home Depot and Staples run these programs across their stores. Call yours before
 - [Book an appointment](https://livethrive.org/charm/book-an-appointment/) first. They don't take cash.
 - Both sites take Christmas trees after the holidays.
 
-**Morgan Falls Recycling Center, run by Keep North Fulton Beautiful**
+**[Morgan Falls Recycling Center](https://keepnorthfultonbeautiful.org/what-we-do-%26-dont-accept), run by [Keep North Fulton Beautiful](https://keepnorthfultonbeautiful.org/)**
 
 - 470 Morgan Falls Road, Sandy Springs. Open 9 a.m. to 5 p.m. every day but Wednesday and Sunday.
-- It doesn't take Styrofoam, plastic bags, chemicals or most furniture. See [what they take](https://keepnorthfultonbeautiful.org/what-we-do-%26-dont-accept).
+- It doesn't take Styrofoam, plastic bags, chemicals or most furniture. Check the [full list, fees and hours](https://keepnorthfultonbeautiful.org/what-we-do-%26-dont-accept) before you go.
 
 **Dunwoody's yearly events**
 
