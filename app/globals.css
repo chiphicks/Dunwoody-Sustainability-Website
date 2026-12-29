@@ -252,7 +252,7 @@ ul { padding-left: 1.2rem; }
 .item:target { background: var(--mist); box-shadow: -1rem 0 var(--mist), 1rem 0 var(--mist); }
 .item > :last-child { margin-bottom: 0; }
 .result-title { font-size: 1.25rem; }
-.item h3 { margin-bottom: 0.35rem; }
+.item h3 { margin-bottom: 0.35rem; white-space: pre-line; }
 .label { color: var(--soft); margin-bottom: 0.35rem; }
 .label::first-letter { text-transform: uppercase; }
 .when { font-weight: 650; margin-bottom: 0.35rem; }

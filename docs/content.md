@@ -6,7 +6,7 @@ Never invent an event, business, law, grant, date or quote. If it can't be confi
 
 - `id`: lowercase letters, numbers and dashes, never reused.
 - `status`: `verified` or `placeholder`.
-- `title` and `summary`: plain language, one or two sentences.
+- `title` and `summary`: plain language, one or two sentences. Put `\n` in a title to start a new line on its card.
 
 A verified item in any list except links, the gallery and guides also needs:
 
