@@ -111,7 +111,7 @@ export default async function Search({ searchParams }: PageProps<"/search">) {
       <PageHeader title="Search" art={<BandArt scene="search" />}>
         {query
           ? `${results.length} ${results.length === 1 ? "result" : "results"} for “${query}”`
-          : "Type a word, such as compost, solar or Decatur"}
+          : "Search the Dunwoody Green Guide"}
       </PageHeader>
       <div className="wrap section">
         <SearchBox query={query} />
