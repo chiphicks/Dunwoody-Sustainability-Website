@@ -31,7 +31,7 @@ async function allEntries(): Promise<Entry[]> {
     })),
   );
   const pages = [
-    { href: "/learn", title: "Learn", summary: "Practical help for homes, yards and apartments in Dunwoody." },
+    { href: "/learn", title: "Learn", summary: "Practical environmental sustainability guidance for homes, landscapes and businesses in Dunwoody." },
     { href: "/events", title: "Events", summary: "What's coming up in Dunwoody, nearby cities, Atlanta and online." },
     { href: "/get-involved", title: "Get Involved", summary: "Year-round ways to volunteer and take part near Dunwoody." },
     { href: "/local-shops", title: "Green Businesses", summary: "Refilleries, thrift stores, solar companies, regenerative landscapers and native plant nurseries." },
@@ -101,7 +101,7 @@ export default async function Search({ searchParams }: PageProps<"/search">) {
       <PageHeader title="Search" art={<BandArt scene="search" />}>
         {query
           ? `${results.length} ${results.length === 1 ? "result" : "results"} for “${query}”`
-          : "Type a word in the search bar, such as compost, solar or Decatur."}
+          : "Type a word in the search bar, such as compost, solar or Decatur"}
       </PageHeader>
       <div className="wrap section">
         {query && results.length === 0 && (

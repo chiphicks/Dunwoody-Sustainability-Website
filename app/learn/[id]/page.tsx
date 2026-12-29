@@ -35,7 +35,9 @@ export default async function GuidePage({ params }: PageProps<"/learn/[id]">) {
 
   return (
     <>
-      <PageHeader title={guide.title} art={<BandArt scene="learn" guide={guide.id} />}>{guide.summary}</PageHeader>
+      <PageHeader title={guide.title} art={<BandArt scene="learn" guide={guide.id} />}>
+        {guide.summary.replace(/\.$/, "")}
+      </PageHeader>
       <div className="wrap section with-learn-nav">
         <LearnNav
           guides={allGuides.map(({ id, title }) => ({ id, title }))}

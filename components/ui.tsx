@@ -2,7 +2,7 @@ import Image from "next/image";
 import type { ComponentProps, ReactNode } from "react";
 import { formatDate } from "@/lib/dates";
 
-/** The pale green band at the top of a page, with a drawing beside the title. */
+/** The pale green band at the top of a page, with a drawing beside the title. Its line of text has no final period. */
 export function PageHeader({ title, art, children }: { title: string; art: ReactNode; children: ReactNode }) {
   return (
     <header className="page-header">
