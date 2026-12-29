@@ -23,7 +23,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 | `programs.json` | `level`, `kind`, `state`, `appliesTo` | `deadline` |
 | `shops.json` | `category`, `city`, `address`, `website` | `address` for solar and regenerative landscaping, which come to you |
 | `groups.json` | `signUpUrl` | `city` (leave it out when the title already says it), `logo`, `linkText`, `facebook`, `instagram` |
-| `links.json` | `page`, `url`, `lastChecked` (no `sourceUrl`) | `level`, `facebook`, `instagram` |
+| `links.json` | `page`, `url`, `lastChecked` (no `sourceUrl`) | `level`, `logo`, `facebook`, `instagram`, `linkedin` |
 | `articles.json` | `publication`, `published`, `region`, `url`, `lastChecked` (no `sourceUrl`) | |
 | `gallery.json` | `file`, `alt`, `permission` | `title`, `links`, `credit` |
 | `guides.json` | `sources` (a list of `title` and `url`), `lastChecked` | |
@@ -37,8 +37,8 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 - **`page`**: where a link from `links.json` appears. Use a guide's id for "Who else to follow" in that article, `learn` for the main Learn page, or `policy-and-grants` for "Local government support" on that page. A `policy-and-grants` link with a `level` appears with that level's programs instead.
 - **`articles.json`** is the News & Stories page. Copy the headline exactly as `title`, and write `summary` in your own words. Never paste text or photos from the article. **`published`** is the date on the article, as `YYYY-MM-DD`. The page puts the newest first.
 - **`region`**: dunwoody, georgia (metro Atlanta and the rest of the state) or national.
-- **`facebook`** and **`instagram`**: only accounts the organization links to from its own site.
-- **`logo`**: a file in `public/logos`, taken from the group's own site, or our own drawing. Read the site's terms first and leave the logo out if they don't allow it. The Dunwoody Nature Center's terms need the center's permission, which the site owner got for its logo in December 2026. The Dunwoody Garden Club also gave permission for its logo.
+- **`facebook`**, **`instagram`** and **`linkedin`**: only accounts the organization links to from its own site.
+- **`logo`**: a file in `public/logos`, taken from the group's own site, or our own drawing. Read the site's terms first and leave the logo out if they don't allow it. The Dunwoody Nature Center's terms need the center's permission, which the site owner got for its logo in December 2026. The Dunwoody Garden Club also gave permission for its logo. Drawdown Georgia, the University of Georgia, Georgia Tech and Yale limit the use of theirs, so ask them first.
 - **`linkText`**: what the link says, when "Visit" plus the title doesn't read well.
 - **`title`** in the gallery is the caption. Leave it out to show a caption placeholder.
 - **`links`** in the gallery turns words in the caption into links: a list of `text` (copied exactly from the caption) and `url`. Use the person's or group's own site.

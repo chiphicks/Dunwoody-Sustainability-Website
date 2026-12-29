@@ -8,6 +8,8 @@
     "url": "https://www.cleancitiesgeorgia.org/",
     "facebook": "https://www.facebook.com/cleancitiesga",
     "instagram": "https://www.instagram.com/cleancitiesgeorgia/",
+    "linkedin": "https://www.linkedin.com/company/clean-cities-georgia",
+    "logo": "clean-cities-georgia.webp",
     "lastChecked": "2026-12-27"
   },
   {
@@ -19,6 +21,7 @@
     "url": "https://www.drawdownga.org/",
     "facebook": "https://www.facebook.com/drawdownGA/",
     "instagram": "https://www.instagram.com/drawdownga/",
+    "linkedin": "https://www.linkedin.com/showcase/drawdown-georgia",
     "lastChecked": "2026-12-27"
   },
   {
@@ -29,15 +32,21 @@
     "page": "solar",
     "url": "https://www.gasolar.org/blog",
     "facebook": "https://www.facebook.com/georgiasolar/",
+    "linkedin": "https://www.linkedin.com/company/gasolar",
+    "logo": "ga-solar.webp",
     "lastChecked": "2026-12-27"
   },
   {
     "id": "sustainability-matters-va",
     "status": "verified",
-    "title": "Sustainability Matters (@sustainabilitymattersva)",
+    "title": "Sustainability Matters",
     "summary": "Short Instagram videos with realistic tips for decluttering, wasting less food and buying less.",
     "page": "learn",
     "url": "https://www.instagram.com/sustainabilitymattersva/reels/",
+    "linkedin": "https://www.linkedin.com/company/sustainabilitymatters",
+    "logo": "sustainability-matters.webp",
+    "facebook": "https://www.facebook.com/sustainabilitymattersva",
+    "instagram": "https://www.instagram.com/sustainabilitymattersva/",
     "lastChecked": "2026-12-27"
   },
   {
@@ -59,6 +68,8 @@
     "url": "https://www.sustainablenewton.org/",
     "facebook": "https://www.facebook.com/SNGEORGIA/",
     "instagram": "https://www.instagram.com/sustainablenewton/",
+    "linkedin": "https://www.linkedin.com/company/sustainable-newton",
+    "logo": "sustainable-newton.webp",
     "lastChecked": "2026-12-28"
   },
   {
@@ -80,6 +91,7 @@
     "page": "energy-efficiency",
     "url": "https://livingbuilding.gatech.edu/",
     "facebook": "https://www.facebook.com/KendedaBuilding",
+    "linkedin": "https://www.linkedin.com/company/kendedabuilding",
     "lastChecked": "2026-12-27"
   },
   {

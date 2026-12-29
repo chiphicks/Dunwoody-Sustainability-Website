@@ -13,7 +13,7 @@ import siteFile from "@/content/site.json";
 type Base = { id: string; status: "verified" | "placeholder"; title: string; summary: string };
 // Placeholders leave these out. The content check makes sure verified items have them.
 type Sourced = { sourceUrl?: string; lastChecked?: string };
-type Social = { facebook?: string; instagram?: string };
+type Social = { facebook?: string; instagram?: string; linkedin?: string };
 
 export type SiteEvent = Base & Sourced & {
   city: string;
@@ -31,7 +31,7 @@ export type Program = Base & Sourced & {
 };
 export type Shop = Base & Sourced & { category: string; city?: string; address?: string; website?: string };
 export type Group = Base & Sourced & { city?: string; logo?: string; signUpUrl?: string; linkText?: string } & Social;
-export type PageLink = Base & Social & { page: string; level?: string; url?: string; lastChecked?: string };
+export type PageLink = Base & Social & { page: string; level?: string; logo?: string; url?: string; lastChecked?: string };
 export type Article = Base & { publication?: string; published?: string; region: string; url?: string; lastChecked?: string };
 /** Words in a caption that link to a website. */
 export type CaptionLink = { text: string; url: string };
