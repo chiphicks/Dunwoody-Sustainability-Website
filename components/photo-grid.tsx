@@ -5,7 +5,7 @@ import { Fragment, useRef, useState } from "react";
 import { ContentLink } from "@/components/ui";
 import type { CaptionLink } from "@/lib/content";
 
-type Photo = { id: string; title?: string; links?: CaptionLink[]; alt?: string; credit?: string; image: StaticImageData | null };
+type Photo = { id: string; title?: string; links?: CaptionLink[]; alt?: string; credit?: string; featured?: boolean; image: StaticImageData | null };
 
 /** The caption, with the first mention of each linked name turned into a link. */
 function captionParts(title: string, links: CaptionLink[]) {
@@ -38,39 +38,55 @@ export function PhotoGrid({ photos }: { photos: Photo[] }) {
   const viewer = useRef<HTMLDialogElement>(null);
   const [openId, setOpenId] = useState<string | null>(null);
 
-  const viewable = photos.filter((photo) => photo.image);
+  const top = photos.filter((photo) => photo.featured);
+  const rest = photos.filter((photo) => !photo.featured);
+  const viewable = [...top, ...rest].filter((photo) => photo.image);
   const index = viewable.findIndex((photo) => photo.id === openId);
   const current = viewable[index];
   const move = (step: number) => setOpenId(viewable[(index + step + viewable.length) % viewable.length].id);
 
+  const thumbnail = (photo: Photo, sizes: string) => (
+    <figure>
+      {photo.image ? (
+        <button
+          type="button"
+          aria-haspopup="dialog"
+          aria-label={`View larger: ${photo.alt}`}
+          onClick={() => {
+            setOpenId(photo.id);
+            viewer.current?.showModal();
+          }}
+        >
+          <Image src={photo.image} alt="" sizes={sizes} />
+        </button>
+      ) : (
+        <div className="frame">
+          <p className="placeholder-tag">Placeholder, photo to come</p>
+        </div>
+      )}
+      <Caption photo={photo} />
+    </figure>
+  );
+
   return (
     <>
-      <ul className="wrap section photos">
-        {photos.map((photo) => (
-          <li key={photo.id}>
-            <figure>
-              {photo.image ? (
-                <button
-                  type="button"
-                  aria-haspopup="dialog"
-                  aria-label={`View larger: ${photo.alt}`}
-                  onClick={() => {
-                    setOpenId(photo.id);
-                    viewer.current?.showModal();
-                  }}
-                >
-                  <Image src={photo.image} alt="" sizes="(max-width: 640px) 100vw, 360px" />
-                </button>
-              ) : (
-                <div className="frame">
-                  <p className="placeholder-tag">Placeholder, photo to come</p>
-                </div>
-              )}
-              <Caption photo={photo} />
-            </figure>
-          </li>
-        ))}
-      </ul>
+      <div className="wrap section">
+        {top.length > 0 && (
+          <ul className="photos photo-row">
+            {top.map((photo) => (
+              // Sharing the width by each photo's shape gives them all the same height.
+              <li key={photo.id} style={{ flexGrow: photo.image ? photo.image.width / photo.image.height : 1 }}>
+                {thumbnail(photo, "(max-width: 640px) 100vw, 780px")}
+              </li>
+            ))}
+          </ul>
+        )}
+        <ul className="photos photo-columns">
+          {rest.map((photo) => (
+            <li key={photo.id}>{thumbnail(photo, "(max-width: 640px) 100vw, 360px")}</li>
+          ))}
+        </ul>
+      </div>
       <dialog
         ref={viewer}
         className="viewer"

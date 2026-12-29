@@ -35,7 +35,7 @@ export type PageLink = Base & Social & { page: string; logo?: string; url?: stri
 export type Article = Base & { publication?: string; published?: string; region: string; topic?: string; url?: string; lastChecked?: string };
 /** Words in a caption that link to a website. */
 export type CaptionLink = { text: string; url: string };
-export type Photo = Pick<Base, "id" | "status"> & { title?: string; file?: string; alt?: string; credit?: string; links?: CaptionLink[] };
+export type Photo = Pick<Base, "id" | "status"> & { title?: string; file?: string; alt?: string; credit?: string; links?: CaptionLink[]; featured?: boolean };
 export type Guide = Base & { lastChecked?: string; sources?: { title: string; url: string }[] };
 type Site = {
   name: string;
