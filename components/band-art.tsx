@@ -22,28 +22,33 @@ function Calendar() {
   );
 }
 
-/** Someone in a sun hat, kneeling to plant a young tree. */
+/** Someone in a sun hat, kneeling with both hands in the soil around a tree. */
 function TreePlanter() {
   return (
     <g>
-      <path className="planter-back-leg" d="M148 158 L152 194 L118 196" />
-      <path className="planter-boot" d="M122 196 L108 196 M196 198 L212 198" />
-      <path className="trunk-shade" d="M218 202 C224 188 238 184 250 184 C264 184 276 190 282 202 Z" />
-      <path className="planter-trunk" d="M250 190 V104" />
-      <circle className="canopy" cx="250" cy="78" r="32" />
-      <circle className="canopy" cx="226" cy="98" r="21" />
-      <circle className="canopy" cx="274" cy="98" r="21" />
-      <circle className="canopy-light" cx="242" cy="68" r="18" />
-      <circle className="canopy-light" cx="268" cy="92" r="12" />
-      <circle className="canopy-light" cx="222" cy="94" r="11" />
-      <path className="planter-leg" d="M148 160 L190 158 L196 194" />
-      <path className="planter-shirt" d="M150 156 L170 118" />
-      <path className="planter-skin-line" d="M172 118 L178 104" />
-      <circle className="planter-skin" cx="182" cy="92" r="14" />
-      <path className="sun-light" d="M166 84 C166 66 194 62 198 80 Z" />
-      <path className="planter-brim" d="M154 88 L210 78" />
-      <path className="planter-skin-line" d="M200 146 L244 146" />
-      <path className="planter-sleeve" d="M172 122 L186 144 L204 146" />
+      <path className="planter-trunk" d="M270 190 V96" />
+      <circle className="canopy" cx="270" cy="52" r="43" />
+      <circle className="canopy" cx="239" cy="76" r="26" />
+      <circle className="canopy" cx="301" cy="76" r="26" />
+      <circle className="canopy-light" cx="259" cy="39" r="24" />
+      <circle className="canopy-light" cx="295" cy="68" r="15" />
+      <circle className="canopy-light" cx="235" cy="71" r="14" />
+      <path className="planter-back-leg" d="M133 166 L163 192 L117 195" />
+      <path className="planter-boot" d="M117 195 L103 193" />
+      <path className="planter-back-sleeve" d="M183 134 L207 152" />
+      <path className="planter-skin-line" d="M209 153 L249 190" />
+      <path className="planter-leg" d="M131 168 L175 192 L125 195" />
+      <path className="planter-shirt" d="M135 160 L171 128" />
+      <path className="planter-skin-line" d="M177 122 L189 112" />
+      <circle className="planter-skin" cx="197" cy="106" r="14" />
+      <g transform="rotate(24 197 106)">
+        <path className="sun-light" d="M181 99 C181 80 211 80 213 99 Z" />
+        <path className="planter-brim" d="M171 99 L223 99" />
+      </g>
+      <path className="planter-sleeve" d="M173 134 L187 160 L195 166" />
+      <path className="planter-skin-line" d="M195 166 L225 194" />
+      {/* Drawn last, so the soil covers the hands */}
+      <path className="trunk-shade" d="M200 206 C210 190 224 182 242 180 C260 172 284 173 300 184 C311 190 318 198 322 206 Z" />
     </g>
   );
 }

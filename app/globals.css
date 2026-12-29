@@ -213,15 +213,16 @@ ul { padding-left: 1.2rem; }
 .panel { fill: #235570; }
 .panel-line { fill: none; stroke: #7fb0c8; stroke-width: 1.6; }
 .sign-line { fill: none; stroke: #fff; stroke-width: 5; stroke-linecap: round; }
-.planter-leg, .planter-back-leg, .planter-boot, .planter-shirt, .planter-sleeve, .planter-skin-line, .planter-trunk, .planter-brim { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.planter-leg, .planter-back-leg, .planter-boot, .planter-shirt, .planter-sleeve, .planter-back-sleeve, .planter-skin-line, .planter-trunk, .planter-brim { fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .planter-leg { stroke: #2f6f8f; stroke-width: 19; }
 .planter-back-leg { stroke: #235570; stroke-width: 18; }
 .planter-boot { stroke: #5f3d27; stroke-width: 14; }
 .planter-shirt { stroke: #8567d6; stroke-width: 31; }
 .planter-sleeve { stroke: #a48bea; stroke-width: 13; }
+.planter-back-sleeve { stroke: #6f52c0; stroke-width: 13; }
 .planter-skin { fill: #b97a4e; }
 .planter-skin-line { stroke: #b97a4e; stroke-width: 9; }
-.planter-trunk { stroke: #7a5236; stroke-width: 8; }
+.planter-trunk { stroke: #7a5236; stroke-width: 12; }
 .planter-brim { stroke: #f2a51e; stroke-width: 6; }
 .band-art .bee-wing { fill: #a9cfbf; }
 .band-art .hummer-wing { fill: #8fc3ae; }
