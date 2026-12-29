@@ -61,8 +61,9 @@ export default async function PolicyAndGrants() {
         <section id={OFFICES_SECTION.id}>
           <h2>{OFFICES_SECTION.title}</h2>
           <p>
-            City and county pages to follow. Dunwoody&apos;s own Sustainability Committee is on{" "}
-            <Link href="/get-involved#sustainability-committee">Get Involved</Link>.
+            Dunwoody&apos;s very own Sustainability Committee can be found{" "}
+            <Link href="/get-involved#sustainability-committee">here</Link>. Other nearby city and county sustainability
+            efforts are below:
           </p>
           <LinkCards links={offices.filter((office) => !office.level)} />
         </section>
