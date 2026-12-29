@@ -100,6 +100,17 @@ test("links need a web address, and social links go to the right site", () => {
   assert.match(check("links", { ...link, instagram: "https://www.facebook.com/example" }), /doesn't go to www.instagram.com/);
 });
 
+test("articles need a publication and a date that isn't in the future", () => {
+  const article = {
+    id: "test-article", status: "verified", title: "Test", summary: "Test", publication: "Test Times",
+    published: "2027-04-09", region: "dunwoody", url: "https://example.com/article", lastChecked: "2027-04-09",
+  };
+  assert.equal(check("articles", article), "");
+  assert.match(check("articles", { ...article, publication: "" }), /missing publication/);
+  assert.match(check("articles", { ...article, published: "2027-04-11" }), /published date in the future/);
+  assert.match(check("articles", { ...article, region: "mars" }), /Use one of/);
+});
+
 test("placeholders can't look like real listings", () => {
   const placeholder = { id: "p", status: "placeholder", title: "Placeholder event", summary: "x" };
   assert.equal(check("events", placeholder), "");

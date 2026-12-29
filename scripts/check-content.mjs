@@ -11,7 +11,7 @@ const context = {
   fileExists: (file) => existsSync(new URL(`../public/${file}`, import.meta.url)),
 };
 
-const problems = ["events", "programs", "shops", "groups", "links", "gallery", "guides"].flatMap((type) =>
+const problems = ["events", "programs", "shops", "groups", "links", "articles", "gallery", "guides"].flatMap((type) =>
   findProblems(type, read(type), context),
 );
 for (const { id } of read("guides")) {

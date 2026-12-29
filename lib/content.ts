@@ -1,5 +1,6 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
+import articles from "@/content/articles.json";
 import events from "@/content/events.json";
 import gallery from "@/content/gallery.json";
 import groups from "@/content/groups.json";
@@ -31,6 +32,7 @@ export type Program = Base & Sourced & {
 export type Shop = Base & Sourced & { category: string; city?: string; address?: string; website?: string };
 export type Group = Base & Sourced & { city?: string; logo?: string; signUpUrl?: string; linkText?: string } & Social;
 export type PageLink = Base & Social & { page: string; url?: string; lastChecked?: string };
+export type Article = Base & { publication?: string; published?: string; region: string; url?: string; lastChecked?: string };
 export type Photo = Pick<Base, "id" | "status"> & { title?: string; file?: string; alt?: string; credit?: string };
 export type Guide = Base & { lastChecked?: string; sources?: { title: string; url: string }[] };
 type Site = {
@@ -47,6 +49,8 @@ export const allPrograms = programs as Program[];
 export const allShops = shops as Shop[];
 export const allGroups = groups as Group[];
 export const allLinks = links as PageLink[];
+/** Newest first. */
+export const allArticles = (articles as Article[]).toSorted((a, b) => (b.published ?? "").localeCompare(a.published ?? ""));
 export const allPhotos = gallery as Photo[];
 export const allGuides = guides as Guide[];
 

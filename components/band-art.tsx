@@ -179,6 +179,26 @@ function SealedDocument() {
   );
 }
 
+/** A folded newspaper with a leaf in its picture, and a coffee mug. */
+function Newspaper() {
+  return (
+    <g>
+      <g transform="rotate(-5 140 116)">
+        <path className="stone-dark" d="M62 40 H238 V196 A12 12 0 0 1 226 208 H62 Z" />
+        <path className="cal-page" d="M46 28 H218 V190 A12 12 0 0 0 230 202 H58 A12 12 0 0 1 46 190 Z" />
+        <rect className="canopy" x="60" y="42" width="144" height="20" rx="3" />
+        <rect className="shop-glass" x="60" y="74" width="70" height="60" rx="3" />
+        <path className="canopy" d="M78 126 C70 100 88 82 118 82 C120 110 104 130 78 126 Z" />
+        <path className="cal-vein" d="M72 131 C82 116 94 104 106 94" />
+        <path className="heading-line" d="M144 80 H200" />
+        <path className="page-lines" d="M144 98 H202 M144 114 H202 M144 130 H190 M62 152 H124 M62 168 H124 M62 184 H112 M144 152 H202 M144 168 H202 M144 184 H182" />
+      </g>
+      <path className="mug-handle" d="M290 160 C312 158 312 188 288 188" />
+      <path className="cal-top" d="M244 148 H292 V192 A12 12 0 0 1 280 204 H256 A12 12 0 0 1 244 192 Z" />
+    </g>
+  );
+}
+
 const COINS = [0, 1, 2, 3, 4];
 
 /** A stack of coins with a seedling growing from the top. */
@@ -224,6 +244,7 @@ const SCENES = {
       <CoinStack />
     </>
   ),
+  news: <Newspaper />,
   businesses: (
     <>
       <Storefront />

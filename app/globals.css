@@ -224,6 +224,7 @@ ul { padding-left: 1.2rem; }
 .planter-skin-line { stroke: #b97a4e; stroke-width: 9; }
 .planter-trunk { stroke: #7a5236; stroke-width: 12; }
 .planter-brim { stroke: #f2a51e; stroke-width: 6; }
+.mug-handle { fill: none; stroke: #cf5f2b; stroke-width: 9; }
 .band-art .bee-wing { fill: #a9cfbf; }
 .band-art .hummer-wing { fill: #8fc3ae; }
 .header-photo { display: block; width: 10rem; height: auto; border-radius: 6px; }
@@ -253,6 +254,7 @@ ul { padding-left: 1.2rem; }
 .item:target { background: var(--mist); box-shadow: -1rem 0 var(--mist), 1rem 0 var(--mist); }
 .item > :last-child { margin-bottom: 0; }
 .result-title { font-size: 1.25rem; }
+.page-note { margin-bottom: 2rem; }
 .item h3 { margin-bottom: 0.35rem; white-space: pre-line; }
 .label { color: var(--soft); margin-bottom: 0.35rem; }
 .label::first-letter { text-transform: uppercase; }

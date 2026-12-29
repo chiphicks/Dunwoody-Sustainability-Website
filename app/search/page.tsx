@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { BandArt } from "@/components/band-art";
 import { PageHeader, PlaceholderTag } from "@/components/ui";
-import { aboutText, allEvents, allGroups, allGuides, allLinks, allPrograms, allShops, guideText, site } from "@/lib/content";
+import { aboutText, allArticles, allEvents, allGroups, allGuides, allLinks, allPrograms, allShops, guideText, site } from "@/lib/content";
 import { upcoming } from "@/lib/content-rules.mjs";
-import { formatWhen } from "@/lib/dates";
+import { formatDate, formatWhen } from "@/lib/dates";
 import { search } from "@/lib/search.mjs";
 
 export const metadata: Metadata = { title: "Search", robots: { index: false } };
@@ -36,6 +36,7 @@ async function allEntries(): Promise<Entry[]> {
     { href: "/get-involved", title: "Get Involved", summary: "Year-round ways to volunteer and take part near Dunwoody." },
     { href: "/local-shops", title: "Green Businesses", summary: "Refilleries, thrift stores, solar companies, regenerative landscapers and native plant nurseries." },
     { href: "/policy-and-grants", title: "Policy & Grants", summary: "Laws, regulations, ordinances, guidelines and grant opportunities affecting the environment." },
+    { href: "/in-the-news", title: "In the News", summary: "Recent articles about sustainability in Dunwoody, metro Atlanta and beyond." },
     { href: "/gallery", title: "Gallery", summary: "A collection of Anne's photos from recent sustainability events." },
     { href: "/about-me", title: "About Anne", summary: `${role}. Contact and email.`, text: await aboutText() },
   ];
@@ -84,6 +85,14 @@ async function allEntries(): Promise<Entry[]> {
       label: link.page === "policy-and-grants" ? "Government office" : "Who else to follow",
       text: `link ${link.page === "policy-and-grants" ? "government" : "group resource"} ${link.summary}`,
       placeholder: link.status === "placeholder",
+    })),
+    ...allArticles.map((article) => ({
+      href: `/in-the-news#${article.id}`,
+      title: article.title,
+      summary: article.summary,
+      label: join("Article", article.publication, article.published && formatDate(article.published)),
+      text: `news article ${article.summary} ${article.publication ?? ""}`,
+      placeholder: article.status === "placeholder",
     })),
     ...pages.map((page) => ({ ...page, label: "Page", text: `${page.summary} ${page.text ?? ""}` })),
   ];
