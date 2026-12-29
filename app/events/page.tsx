@@ -21,7 +21,7 @@ export default async function Events({ searchParams }: PageProps<"/events">) {
   return (
     <>
       <PageHeader title="Events" art={<BandArt scene="events" />}>
-        See what&apos;s coming up in and around Dunwoody. Check the organizer&apos;s page before you go
+        Discover and join upcoming sustainability-related events in and around Dunwoody. Check the organizer&apos;s page before you go
       </PageHeader>
       <div className="wrap section">
         <nav aria-label="Filter events by area" className="filters">
