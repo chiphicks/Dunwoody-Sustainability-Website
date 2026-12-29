@@ -22,7 +22,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 | `events.json` | `start`, `city`, `place`, `organizer` | `end` |
 | `programs.json` | `level`, `kind`, `state`, `appliesTo` | `deadline` |
 | `shops.json` | `category`, `city`, `address`, `website` | `address` for solar and regenerative landscaping, which come to you |
-| `groups.json` | `city`, `signUpUrl` | `logo`, `linkText`, `facebook`, `instagram` |
+| `groups.json` | `signUpUrl` | `city` (leave it out when the title already says it), `logo`, `linkText`, `facebook`, `instagram` |
 | `links.json` | `page`, `url`, `lastChecked` (no `sourceUrl`) | `facebook`, `instagram` |
 | `gallery.json` | `file`, `alt`, `permission` | `title`, `credit` |
 | `guides.json` | `sources` (a list of `title` and `url`), `lastChecked` | |

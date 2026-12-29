@@ -74,7 +74,7 @@ async function allEntries(): Promise<Entry[]> {
       title: group.title,
       summary: group.summary,
       label: join("Group", group.city),
-      text: `group ${group.summary} ${group.city}`,
+      text: `group ${group.summary} ${group.city ?? ""}`,
       placeholder: group.status === "placeholder",
     })),
     ...allLinks.map((link) => ({
