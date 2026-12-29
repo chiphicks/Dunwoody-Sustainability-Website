@@ -1,8 +1,8 @@
 ## Welcome
 
-Hi, I'm Anne, and I created the Dunwoody Green Guide. Caring for the Earth has always been a passion of mine, and now that I'm retired, I've made this my personal project.
+Caring for the Earth has always been my passion. It's what led me to law school and to volunteer in community parks wherever I've lived. Now that I'm retired, environmental sustainability is my focus. I believe most people care about the environment and don't want to see future generations inherit the mess we've made.
 
-My goal is to bring helpful, local information to our community, so it's easier for all of us to learn, get involved, and make a real difference for the planet. Small steps by each of us add up, and I hope you'll find one here to start with.
+My goal in developing this Green Guide is to bring helpful, local information to the greater Dunwoody community, so it's easier for people to find information they need to make those small differences that can add up to make a big difference for our planet.
 
 **Anne Hicks**
 
