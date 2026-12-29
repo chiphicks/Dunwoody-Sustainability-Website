@@ -124,5 +124,27 @@
     "file": "green-team-summit.jpg",
     "alt": "Anne smiles at a lectern on a purple-lit stage. The screen behind shows Anne's name, the Dunwoody United Methodist Church logo and the words Flying Together.",
     "permission": true
+  },
+  {
+    "id": "green-speak-efficiency",
+    "status": "verified",
+    "title": "Dunwoody Sustainability Vice Chair and electric vehicle advocate Larry Heiman delivering energy efficiency information at the May 2026 Green Speak program.",
+    "links": [
+      {
+        "text": "Larry Heiman",
+        "url": "https://www.linkedin.com/in/larry-heiman/"
+      }
+    ],
+    "file": "green-speak-efficiency.jpg",
+    "alt": "A speaker in a striped shirt smiles beside a screen with a chart of a home's monthly electricity use, in a stone-walled room with large windows onto the woods.",
+    "permission": true
+  },
+  {
+    "id": "creation-care-day",
+    "status": "verified",
+    "title": "Rev. Calissa Dauterman preaching on Creation Care Day in April 2026 at Dunwoody Methodist.",
+    "file": "creation-care-day.jpg",
+    "alt": "A pastor smiles while speaking beside a wooden cross and lit candles. The screen behind shows hands holding the Earth and the words Creation Care Sunday.",
+    "permission": true
   }
 ]
