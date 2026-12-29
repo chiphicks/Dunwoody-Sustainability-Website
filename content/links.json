@@ -199,15 +199,5 @@
     "facebook": "https://www.facebook.com/cityofatlanta/",
     "instagram": "https://www.instagram.com/cityofatlantaga/",
     "lastChecked": "2026-12-27"
-  },
-  {
-    "id": "georgia-psc",
-    "status": "verified",
-    "title": "Georgia Public Service Commission",
-    "summary": "The state commission that oversees electric, natural gas and telephone companies, including Georgia Power's rates.",
-    "page": "policy-and-grants",
-    "level": "state",
-    "url": "https://psc.ga.gov/",
-    "lastChecked": "2026-12-27"
   }
 ]

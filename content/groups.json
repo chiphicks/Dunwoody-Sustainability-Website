@@ -88,5 +88,15 @@
     "signUpUrl": "https://www.treesatlanta.org/get-involved/events/",
     "sourceUrl": "https://www.treesatlanta.org/get-involved/events/",
     "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "georgia-psc",
+    "status": "verified",
+    "title": "Georgia Public Service Commission",
+    "summary": "Your voice matters here. Five commissioners, elected statewide, decide how much Georgia Power can charge. If you're concerned about data centers and rising power bills, this is the group to lobby for positive change. You don't have to be an expert. Send a comment online, or sign up to speak during the first hour of any hearing day in Atlanta. You can also watch the meetings live online.",
+    "signUpUrl": "https://psc.ga.gov/public-comments/",
+    "linkText": "Send the commission a comment",
+    "sourceUrl": "https://psc.ga.gov/about-the-psc/",
+    "lastChecked": "2026-12-29"
   }
 ]

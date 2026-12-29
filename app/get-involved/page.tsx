@@ -13,7 +13,7 @@ export default function GetInvolved() {
       <PageHeader title="Get Involved" art={<BandArt scene="involved" />}>Join, Learn, Take Action</PageHeader>
       <div className="wrap section">
         <section>
-          <h2>Volunteer Opportunities</h2>
+          <h2>Volunteer &amp; Advocacy Opportunities</h2>
           <p>Links go to each organizer&apos;s own page.</p>
           <p>
             Want something on the calendar? <Link href="/events">See Events</Link>

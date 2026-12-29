@@ -14,7 +14,7 @@ export function LinkCards({ links }: { links: PageLink[] }) {
   );
 }
 
-export function LinkCard({ link }: { link: PageLink }) {
+function LinkCard({ link }: { link: PageLink }) {
   const { id, status, title, summary, url, logo, facebook, instagram, linkedin } = link;
   return (
     <li id={id} className={status === "placeholder" ? "item is-placeholder" : "item"}>
