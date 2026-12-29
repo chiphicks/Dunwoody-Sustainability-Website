@@ -6,7 +6,7 @@ export const BUSINESS_SECTIONS = [
   { id: "refilleries", title: "Refilleries", category: "refillery" },
   { id: "sustainable-goods", title: "Sustainable goods", category: "sustainable goods" },
   { id: "secondhand", title: "Secondhand", category: "secondhand" },
-  { id: "solar", title: "Solar", category: "solar" },
+  { id: "solar", title: "Solar & Batteries", category: "solar" },
   { id: "regenerative-landscaping", title: "Regenerative landscaping", category: "regenerative landscaping" },
   { id: "native-plant-nurseries", title: "Native plant nurseries", category: "native plant nurseries" },
 ] as const;
