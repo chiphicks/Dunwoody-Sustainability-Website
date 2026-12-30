@@ -10,7 +10,9 @@ export const metadata: Metadata = { title: "Get Involved" };
 export default function GetInvolved() {
   return (
     <>
-      <PageHeader title="Get Involved" art={<BandArt scene="involved" />}>Join, Learn, Take Action</PageHeader>
+      <PageHeader title="Get Involved in Sustainability" art={<BandArt scene="involved" />}>
+        Join, learn, and take action to improve the quality of life in your community
+      </PageHeader>
       <div className="wrap section">
         <section>
           <h2>Volunteer &amp; Advocacy Opportunities</h2>
