@@ -12,7 +12,7 @@ export default function Learn() {
   const links = linksFor("learn");
   return (
     <>
-      <PageHeader title="Learn" art={<BandArt scene="learn" />}>Practical environmental sustainability guidance for homes, landscapes and businesses in Dunwoody</PageHeader>
+      <PageHeader title="Learn About Sustainability" art={<BandArt scene="learn" />}>Practical environmental sustainability guidance for homes, landscapes and businesses in Dunwoody</PageHeader>
       <div className="wrap section">
         <ul className="guide-links">
           {allGuides.map((guide) => (
