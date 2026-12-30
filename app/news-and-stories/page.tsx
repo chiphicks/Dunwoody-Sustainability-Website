@@ -35,7 +35,7 @@ export default function NewsAndStories() {
 
   return (
     <>
-      <PageHeader title="News & Stories" art={<BandArt scene="news" />}>
+      <PageHeader title="Sustainability News &amp; Stories" art={<BandArt scene="news" />}>
         Recent articles about sustainability in Dunwoody, metro Atlanta and beyond
       </PageHeader>
       <div className="wrap section">
