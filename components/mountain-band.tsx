@@ -37,9 +37,9 @@ function Hiker({ x, y }: { x: number; y: number }) {
       <rect className="hiker-pack" x="-31" y="-89" width="23" height="39" rx="8" transform="rotate(8 -20 -70)" />
       <path className="hiker-roll" d="M-29 -93 L-11 -90" />
       <path className="hiker-shirt" d="M-2 -50 L3 -78" />
-      <path className="hiker-hair" d="M0 -106 C-12 -106 -16 -96 -20 -88" />
       <circle className="hiker-skin" cx="8" cy="-103" r="11.5" />
-      <path className="hiker-smile" d="M12 -98 Q15 -97 17 -100" />
+      <path className="hiker-hair" d="M-4 -110 C-9 -101 -9 -90 -12 -80 C-7 -74 4 -74 9 -79 C6 -86 8 -92 7 -98 C6 -103 8 -106 11 -110 Z" />
+      <path className="hiker-smile" d="M11.5 -97 Q14.5 -94.5 17 -97.5" />
       <circle className="ink" cx="14" cy="-104" r="1.5" />
       <path className="hiker-hat" d="M-4 -107 C-5 -122 18 -124 20 -110 Z" />
       <path className="hiker-brim" d="M-9 -106 L27 -110" />
