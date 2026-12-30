@@ -20,7 +20,7 @@ export default async function Events({ searchParams }: PageProps<"/events">) {
 
   return (
     <>
-      <PageHeader title="Events" art={<BandArt scene="events" />}>
+      <PageHeader title="Green Events Near You" art={<BandArt scene="events" />}>
         Discover and join upcoming sustainability-related events in and around Dunwoody. Check the organizer&apos;s page before you go
       </PageHeader>
       <div className="wrap section">
