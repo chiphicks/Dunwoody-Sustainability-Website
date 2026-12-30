@@ -18,7 +18,14 @@ export default async function PolicyAndGrants() {
 
   return (
     <>
-      <PageHeader title="Policy &amp; Grants Supporting Sustainability" art={<BandArt scene="policy" />}>
+      <PageHeader
+        title={
+          <>
+            <span className="title-lead">Policy &amp; Grants</span> <span>Supporting Sustainability</span>
+          </>
+        }
+        art={<BandArt scene="policy" />}
+      >
         Laws, regulations, ordinances, guidelines and grant opportunities affecting the environment. Always confirm the details on the official page
       </PageHeader>
       <div className="wrap section">

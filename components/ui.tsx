@@ -4,7 +4,7 @@ import type { TextLink } from "@/lib/content";
 import { formatDate } from "@/lib/dates";
 
 /** The pale green band at the top of a page, with a drawing beside the title. Its line of text has no final period. */
-export function PageHeader({ title, art, children }: { title: string; art: ReactNode; children: ReactNode }) {
+export function PageHeader({ title, art, children }: { title: ReactNode; art: ReactNode; children: ReactNode }) {
   return (
     <header className="page-header">
       <div className="wrap">

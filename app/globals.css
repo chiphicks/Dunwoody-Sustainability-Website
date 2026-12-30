@@ -191,6 +191,11 @@ ul { padding-left: 1.2rem; }
 .page-header p { font-size: 1.25rem; line-height: 1.35; margin: 0.9rem 0 0; }
 .page-header .wrap:has(.header-photo) p { max-width: 30ch; text-wrap: balance; }
 .page-header:has(.header-photo) h1 { font-size: clamp(1.8rem, 3.6vw, 2.5rem); }
+/* A long title that fits its column on one line, with larger first words. Below the smallest size it wraps between the two parts. */
+.page-header .wrap > div:has(.title-lead) { container-type: inline-size; }
+.page-header h1:has(.title-lead) { font-size: clamp(1.5rem, 5cqw, 2.4rem); }
+.title-lead { font-size: 1.2em; }
+.title-lead, .title-lead + span { white-space: nowrap; }
 .wildflower-band, .band-art { align-self: end; }
 .wildflower-row { max-width: 18rem; margin: 1.75rem auto 0; }
 .ridge-far { fill: #b9d3d6; }
