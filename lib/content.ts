@@ -29,13 +29,13 @@ export type Program = Base & Sourced & {
   appliesTo?: string;
   deadline?: string;
 };
-export type Shop = Base & Sourced & { category: string; city?: string; address?: string; website?: string };
+export type Shop = Base & Sourced & { category: string; city?: string; address?: string; website?: string; links?: TextLink[] };
 export type Group = Base & Sourced & { city?: string; logo?: string; signUpUrl?: string; linkText?: string } & Social;
 export type PageLink = Base & Social & { page: string; logo?: string; url?: string; lastChecked?: string };
 export type Article = Base & { publication?: string; published?: string; region: string; topic?: string; url?: string; lastChecked?: string };
-/** Words in a caption that link to a website. */
-export type CaptionLink = { text: string; url: string };
-export type Photo = Pick<Base, "id" | "status"> & { title?: string; file?: string; alt?: string; credit?: string; links?: CaptionLink[]; featured?: boolean };
+/** Words in a caption or summary that link to a website. */
+export type TextLink = { text: string; url: string };
+export type Photo = Pick<Base, "id" | "status"> & { title?: string; file?: string; alt?: string; credit?: string; links?: TextLink[]; featured?: boolean };
 export type Guide = Base & { lastChecked?: string; sources?: { title: string; url: string }[] };
 type Site = {
   name: string;

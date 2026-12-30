@@ -1,5 +1,6 @@
 import Image from "next/image";
-import type { ComponentProps, ReactNode } from "react";
+import { Fragment, type ComponentProps, type ReactNode } from "react";
+import type { TextLink } from "@/lib/content";
 import { formatDate } from "@/lib/dates";
 
 /** The pale green band at the top of a page, with a drawing beside the title. Its line of text has no final period. */
@@ -41,6 +42,28 @@ export function ContentLink({ href, title, children, "aria-label": label }: Comp
   );
 }
 
+/** Text with the first mention of each listed name turned into a link. */
+export function LinkedText({ text, links = [] }: { text: string; links?: TextLink[] }) {
+  const found = links
+    .map((link) => ({ ...link, start: text.indexOf(link.text) }))
+    .sort((a, b) => a.start - b.start);
+  const last = found.at(-1);
+  return (
+    <>
+      {found.map((link, i) => {
+        const previous = found[i - 1];
+        return (
+          <Fragment key={link.url}>
+            {text.slice(previous ? previous.start + previous.text.length : 0, link.start)}
+            <ContentLink href={link.url}>{link.text}</ContentLink>
+          </Fragment>
+        );
+      })}
+      {text.slice(last ? last.start + last.text.length : 0)}
+    </>
+  );
+}
+
 /** Links to the page that confirms a listing. */
 export function Source({ url }: { url?: string }) {
   if (!url) return null;
@@ -66,6 +89,7 @@ export function LastChecked({ items }: { items: { lastChecked?: string }[] }) {
 export function Item({
   id,
   title,
+  href,
   placeholder,
   label,
   badge,
@@ -74,6 +98,8 @@ export function Item({
 }: {
   id: string;
   title: string;
+  /** Turns the title into a link. */
+  href?: string;
   placeholder: boolean;
   label?: string;
   badge?: ReactNode;
@@ -87,7 +113,7 @@ export function Item({
       <div className="item-head">
         {badge}
         <div>
-          <h3>{title}</h3>
+          <h3>{href ? <ContentLink href={href}>{title}</ContentLink> : title}</h3>
           {label && <p className="label">{label}</p>}
         </div>
         {logo && <Image className="item-logo" src={`/logos/${logo}`} alt="" width={132} height={72} />}

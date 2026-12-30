@@ -21,7 +21,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 | --- | --- | --- |
 | `events.json` | `start`, `city`, `place`, `organizer` | `end` |
 | `programs.json` | `level`, `kind`, `state`, `appliesTo` | `deadline` |
-| `shops.json` | `category`, `city`, `address`, `website` | `address` for solar and lawn care, which come to you |
+| `shops.json` | `category`, `city`, `address`, `website` | `address` for solar and lawn care, which come to you; `links` |
 | `groups.json` | `signUpUrl` | `city` (leave it out when the title already says it), `logo`, `linkText`, `facebook`, `instagram` |
 | `links.json` | `page`, `url`, `lastChecked` (no `sourceUrl`) | `logo`, `facebook`, `instagram`, `linkedin` |
 | `articles.json` | `publication`, `published`, `region`, `url`, `lastChecked` (no `sourceUrl`) | `topic` (required outside Dunwoody) |
@@ -42,7 +42,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 - **`logo`**: a file in `public/logos`, taken from the group's own site, or our own drawing. Read the site's terms first and leave the logo out if they don't allow it. The Dunwoody Nature Center's terms need the center's permission, which the site owner got for its logo in December 2026. The Dunwoody Garden Club also gave permission for its logo. Drawdown Georgia, the University of Georgia, Georgia Tech, Yale and EVHybridNoire limit the use of theirs, so ask them first.
 - **`linkText`**: what the link says, when "Visit" plus the title doesn't read well.
 - **`title`** in the gallery is the caption. Leave it out to show a caption placeholder.
-- **`links`** in the gallery turns words in the caption into links: a list of `text` (copied exactly from the caption) and `url`. Use the person's or group's own site.
+- **`links`** turns words in a gallery caption or a business's summary into links: a list of `text` (copied exactly from the caption or summary) and `url`. On Green Businesses the name links to `website`, and `sourceUrl` isn't shown. Use the person's or group's own site.
 - **`featured`** (`true`) puts a gallery photo in the top row, where all photos share one height, so wide ones show larger and tall ones smaller. Keep it to two.
 - **`alt`** describes the photo for people who can't see it. Don't name anyone unless they agreed.
 - **Photo files** are public as soon as they reach GitHub. Get permission and remove location data first.

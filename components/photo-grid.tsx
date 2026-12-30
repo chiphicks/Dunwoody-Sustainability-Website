@@ -1,33 +1,16 @@
 "use client";
 
 import Image, { type StaticImageData } from "next/image";
-import { Fragment, useRef, useState } from "react";
-import { ContentLink } from "@/components/ui";
-import type { CaptionLink } from "@/lib/content";
+import { useRef, useState } from "react";
+import { LinkedText } from "@/components/ui";
+import type { TextLink } from "@/lib/content";
 
-type Photo = { id: string; title?: string; links?: CaptionLink[]; alt?: string; credit?: string; featured?: boolean; image: StaticImageData | null };
-
-/** The caption, with the first mention of each linked name turned into a link. */
-function captionParts(title: string, links: CaptionLink[]) {
-  const found = links
-    .map((link) => ({ ...link, start: title.indexOf(link.text) }))
-    .sort((a, b) => a.start - b.start);
-  return found.map(({ text, url, start }, i) => {
-    const previous = found[i - 1];
-    return (
-      <Fragment key={url}>
-        {title.slice(previous ? previous.start + previous.text.length : 0, start)}
-        <ContentLink href={url}>{text}</ContentLink>
-        {i === found.length - 1 && title.slice(start + text.length)}
-      </Fragment>
-    );
-  });
-}
+type Photo = { id: string; title?: string; links?: TextLink[]; alt?: string; credit?: string; featured?: boolean; image: StaticImageData | null };
 
 function Caption({ photo }: { photo: Photo }) {
   return (
     <figcaption>
-      {photo.title ? (photo.links?.length ? captionParts(photo.title, photo.links) : photo.title) : <span className="placeholder-tag">Placeholder: caption to come</span>}
+      {photo.title ? <LinkedText text={photo.title} links={photo.links} /> : <span className="placeholder-tag">Placeholder: caption to come</span>}
       {photo.credit && <span> Photo: {photo.credit}</span>}
     </figcaption>
   );

@@ -181,13 +181,19 @@
     "id": "ark-coffeehaus",
     "status": "verified",
     "title": "Ark Coffeehaus",
-    "summary": "A 2024 Dunwoody Sustainability Hero. This coffee shop cooks with local ingredients, serves on compostable plates and cups, and sends food scraps to a family farm. It also sells sustainable products. Open Monday to Saturday 7 a.m. to 4 p.m.",
+    "summary": "A 2024 Dunwoody Sustainability Hero (see dunwoodyga.gov). This coffee shop cooks with local ingredients, serves on compostable plates and cups, and sends food scraps to a family farm. It also sells sustainable products. Open Monday to Saturday 7 a.m. to 4 p.m.",
     "category": "coffee and restaurants",
     "city": "Dunwoody",
     "address": "4448 Tilly Mill Rd, Suite G",
     "website": "https://www.arkcoffeehaus.com/",
     "sourceUrl": "https://www.dunwoodyga.gov/Home/Components/News/News/697/10181",
-    "lastChecked": "2026-12-29"
+    "lastChecked": "2026-12-29",
+    "links": [
+      {
+        "text": "dunwoodyga.gov",
+        "url": "https://www.dunwoodyga.gov/Home/Components/News/News/697/10181"
+      }
+    ]
   },
   {
     "id": "simply-thai-cuisine",
@@ -205,11 +211,17 @@
     "id": "oak-avenue-landscaping",
     "status": "verified",
     "title": "Oak Avenue Landscaping",
-    "summary": "A 2023 Dunwoody Sustainability Hero. It mows, trims and plants with all-electric equipment that runs on solar-charged batteries, so it's quieter than gas, and it favors native plants.",
+    "summary": "A 2023 Dunwoody Sustainability Hero (see dunwoodyga.gov). It mows, trims and plants with all-electric equipment that runs on solar-charged batteries, so it's quieter than gas, and it favors native plants.",
     "category": "lawn care",
     "city": "Dunwoody",
     "website": "https://oakavenuelandscaping.com/",
     "sourceUrl": "https://www.dunwoodyga.gov/Home/Components/News/News/579",
-    "lastChecked": "2026-12-29"
+    "lastChecked": "2026-12-29",
+    "links": [
+      {
+        "text": "dunwoodyga.gov",
+        "url": "https://www.dunwoodyga.gov/Home/Components/News/News/579"
+      }
+    ]
   }
 ]

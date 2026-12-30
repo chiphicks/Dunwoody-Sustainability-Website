@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { BandArt } from "@/components/band-art";
-import { ContentLink, Item, LastChecked, PageHeader, Source } from "@/components/ui";
+import { Item, LastChecked, LinkedText, PageHeader } from "@/components/ui";
 import { allShops, areaOf, site } from "@/lib/content";
 import { BUSINESS_SECTIONS } from "@/lib/sections";
 
@@ -30,17 +30,14 @@ export default function GreenBusinesses() {
                     key={shop.id}
                     id={shop.id}
                     title={shop.title}
+                    href={shop.website}
                     placeholder={shop.status === "placeholder"}
                     label={shop.city}
                   >
-                    <p>{shop.summary}</p>
+                    <p>
+                      <LinkedText text={shop.summary} links={shop.links} />
+                    </p>
                     {shop.address && <p>{shop.address}</p>}
-                    {shop.website && (
-                      <p>
-                        <ContentLink href={shop.website}>Visit {shop.title}</ContentLink>
-                      </p>
-                    )}
-                    <Source url={shop.sourceUrl} />
                   </Item>
                 ))}
               </ul>

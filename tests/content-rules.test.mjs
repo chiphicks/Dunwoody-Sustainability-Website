@@ -91,6 +91,7 @@ test("only businesses that come to you can leave out the address", () => {
   assert.equal(check("shops", shop), "");
   assert.match(check("shops", { ...shop, category: "secondhand" }), /missing address/);
   assert.match(check("shops", { ...shop, category: "repair" }), /Use one of/);
+  assert.match(check("shops", { ...shop, links: [{ text: "not there", url: "https://example.org" }] }), /aren't in its summary/);
 });
 
 test("links need a web address, and social links go to the right site", () => {
