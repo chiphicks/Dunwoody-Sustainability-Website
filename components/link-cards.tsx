@@ -19,11 +19,12 @@ function LinkCard({ link }: { link: PageLink }) {
   return (
     <li id={id} className={status === "placeholder" ? "item is-placeholder" : "item"}>
       {status === "placeholder" && <PlaceholderTag />}
-      <div className="item-head">
-        <h3>{url ? <ContentLink href={url}>{title}</ContentLink> : title}</h3>
+      <div className="wrap-logo">
+        {/* First, so the title and text wrap around it */}
         {logo && <Image className="item-logo" src={`/logos/${logo}`} alt="" width={132} height={72} />}
+        <h3>{url ? <ContentLink href={url}>{title}</ContentLink> : title}</h3>
+        <p>{summary}</p>
       </div>
-      <p>{summary}</p>
       {(facebook || instagram || linkedin) && (
         <SocialLinks owner={title} links={{ Facebook: facebook, Instagram: instagram, LinkedIn: linkedin }} />
       )}
