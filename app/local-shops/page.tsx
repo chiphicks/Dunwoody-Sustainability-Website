@@ -33,6 +33,8 @@ export default function GreenBusinesses() {
                     href={shop.website}
                     placeholder={shop.status === "placeholder"}
                     label={shop.city}
+                    logo={shop.logo}
+                    wrapLogo
                   >
                     <p>
                       <LinkedText text={shop.summary} links={shop.links} />

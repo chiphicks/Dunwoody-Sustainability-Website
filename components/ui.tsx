@@ -94,6 +94,7 @@ export function Item({
   label,
   badge,
   logo,
+  wrapLogo,
   children,
 }: {
   id: string;
@@ -105,20 +106,37 @@ export function Item({
   badge?: ReactNode;
   /** A file in public/logos. The title already names the group, so it has no alt text. */
   logo?: string;
+  /** Lets the text wrap around the logo, for longer descriptions. */
+  wrapLogo?: boolean;
   children: ReactNode;
 }) {
+  const art = logo && <Image className="item-logo" src={`/logos/${logo}`} alt="" width={132} height={72} />;
+  const heading = (
+    <div>
+      <h3>{href ? <ContentLink href={href}>{title}</ContentLink> : title}</h3>
+      {label && <p className="label">{label}</p>}
+    </div>
+  );
   return (
     <li id={id} className={placeholder ? "item is-placeholder" : "item"}>
       {placeholder && <PlaceholderTag />}
-      <div className="item-head">
-        {badge}
-        <div>
-          <h3>{href ? <ContentLink href={href}>{title}</ContentLink> : title}</h3>
-          {label && <p className="label">{label}</p>}
+      {art && wrapLogo ? (
+        <div className="wrap-logo">
+          {/* First, so the title and text wrap around it */}
+          {art}
+          {heading}
+          {children}
         </div>
-        {logo && <Image className="item-logo" src={`/logos/${logo}`} alt="" width={132} height={72} />}
-      </div>
-      {children}
+      ) : (
+        <>
+          <div className="item-head">
+            {badge}
+            {heading}
+            {art}
+          </div>
+          {children}
+        </>
+      )}
     </li>
   );
 }

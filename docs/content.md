@@ -21,7 +21,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 | --- | --- | --- |
 | `events.json` | `start`, `city`, `place`, `organizer` | `end` |
 | `programs.json` | `level`, `kind`, `state`, `appliesTo` | `deadline` |
-| `shops.json` | `category`, `city`, `address`, `website` | `address` for solar and lawn care, which come to you; `links` |
+| `shops.json` | `category`, `city`, `address`, `website` | `address` for solar and lawn care, which come to you; `links`, `logo` |
 | `groups.json` | `signUpUrl` | `city` (leave it out when the title already says it), `logo`, `linkText`, `facebook`, `instagram` |
 | `links.json` | `page`, `url`, `lastChecked` (no `sourceUrl`) | `logo`, `facebook`, `instagram`, `linkedin` |
 | `articles.json` | `publication`, `published`, `region`, `url`, `lastChecked` (no `sourceUrl`) | `topic` (required outside Dunwoody) |
@@ -39,7 +39,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 - **`region`**: dunwoody, or atlanta-and-beyond for everywhere else.
 - **`topic`**: the Learn article an `atlanta-and-beyond` story goes with: native-plants (includes trees), composting, recycling, energy-efficiency, electric-vehicles or solar (includes batteries). A topic with no stories doesn't show.
 - **`facebook`**, **`instagram`** and **`linkedin`**: only accounts the organization links to from its own site.
-- **`logo`**: a file in `public/logos`, taken from the group's own site, or our own drawing. Read the site's terms first and leave the logo out if they don't allow it. The Dunwoody Nature Center's terms need the center's permission, which the site owner got for its logo in December 2026. The Dunwoody Garden Club and Drawdown Georgia also gave permission for theirs. The University of Georgia, Georgia Tech, Yale and EVHybridNoire limit the use of theirs, so ask them first.
+- **`logo`**: a file in `public/logos`, taken from the group's own site, or our own drawing. Read the site's terms first and leave the logo out if they don't allow it. The Dunwoody Nature Center's terms need the center's permission, which the site owner got for its logo in December 2026. The Dunwoody Garden Club, Drawdown Georgia and Ark Coffeehaus also gave permission for theirs. The University of Georgia, Georgia Tech, Yale and EVHybridNoire limit the use of theirs, so ask them first.
 - **`linkText`**: what the link says, when "Visit" plus the title doesn't read well.
 - **`title`** in the gallery is the caption. Leave it out to show a caption placeholder.
 - **`links`** turns words in a gallery caption or a business's summary into links: a list of `text` (copied exactly from the caption or summary) and `url`. On Green Businesses the name links to `website`, and `sourceUrl` isn't shown. Use the person's or group's own site.

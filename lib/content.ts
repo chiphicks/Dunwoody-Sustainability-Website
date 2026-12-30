@@ -29,7 +29,7 @@ export type Program = Base & Sourced & {
   appliesTo?: string;
   deadline?: string;
 };
-export type Shop = Base & Sourced & { category: string; city?: string; address?: string; website?: string; links?: TextLink[] };
+export type Shop = Base & Sourced & { category: string; city?: string; address?: string; website?: string; links?: TextLink[]; logo?: string };
 export type Group = Base & Sourced & { city?: string; logo?: string; signUpUrl?: string; linkText?: string } & Social;
 export type PageLink = Base & Social & { page: string; logo?: string; url?: string; lastChecked?: string };
 export type Article = Base & { publication?: string; published?: string; region: string; topic?: string; url?: string; lastChecked?: string };
