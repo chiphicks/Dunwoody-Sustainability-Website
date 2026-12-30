@@ -9,7 +9,9 @@
     "address": "32 N Avondale Rd",
     "website": "https://joyfuljarra.com/",
     "sourceUrl": "https://joyfuljarra.com/pages/locations",
-    "lastChecked": "2026-12-27"
+    "lastChecked": "2026-12-27",
+    "facebook": "https://www.facebook.com/joyfuljarra",
+    "instagram": "https://www.instagram.com/joyfuljarra/"
   },
   {
     "id": "rooftop-trails",
@@ -21,7 +23,9 @@
     "address": "114 E Ponce de Leon Ave",
     "website": "https://www.rooftoptrails.com/",
     "sourceUrl": "https://www.rooftoptrails.com/contact/",
-    "lastChecked": "2026-12-27"
+    "lastChecked": "2026-12-27",
+    "facebook": "https://www.facebook.com/rooftoptrails",
+    "instagram": "https://www.instagram.com/rooftop_trails"
   },
   {
     "id": "sevananda",
@@ -33,7 +37,9 @@
     "address": "467 Moreland Ave NE",
     "website": "https://www.sevananda.coop/",
     "sourceUrl": "https://www.sevananda.coop/",
-    "lastChecked": "2026-12-27"
+    "lastChecked": "2026-12-27",
+    "facebook": "https://www.facebook.com/Sevananda.ATL",
+    "instagram": "https://www.instagram.com/sevananda_atl/"
   },
   {
     "id": "goodwill-perimeter",
@@ -45,7 +51,9 @@
     "address": "1165 Perimeter Center West",
     "website": "https://goodwillng.org/gw-locations/perimeter-center-store-donation-center-30338/",
     "sourceUrl": "https://goodwillng.org/gw-locations/perimeter-center-store-donation-center-30338/",
-    "lastChecked": "2026-12-27"
+    "lastChecked": "2026-12-27",
+    "facebook": "https://www.facebook.com/GoodwillofNorthGeorgia",
+    "instagram": "https://www.instagram.com/goodwill_ng/"
   },
   {
     "id": "better-tomorrow-solar",
@@ -57,7 +65,9 @@
     "address": "1074 Memorial Dr SE",
     "website": "https://www.bettertomorrowsolar.com/",
     "sourceUrl": "https://www.bettertomorrowsolar.com/",
-    "lastChecked": "2026-12-27"
+    "lastChecked": "2026-12-27",
+    "facebook": "https://www.facebook.com/bettertomorrowsolar",
+    "instagram": "https://www.instagram.com/bettertomorrowsolarga/"
   },
   {
     "id": "cherry-street-energy",
@@ -69,7 +79,8 @@
     "address": "1000 Marietta St NW",
     "website": "https://www.cherrystreet.com/",
     "sourceUrl": "https://www.cherrystreet.com/",
-    "lastChecked": "2026-12-27"
+    "lastChecked": "2026-12-27",
+    "instagram": "https://www.instagram.com/cherrystreetenergy/"
   },
   {
     "id": "sunpath-solar",
@@ -80,7 +91,9 @@
     "city": "Atlanta",
     "website": "https://sunpath.solar/",
     "sourceUrl": "https://www.solarpowerworldonline.com/suppliers/sunpath-solar/",
-    "lastChecked": "2026-12-27"
+    "lastChecked": "2026-12-27",
+    "facebook": "https://www.facebook.com/profile.php?id=61551612671287",
+    "instagram": "https://www.instagram.com/sunpath.solar/"
   },
   {
     "id": "canopy-thrift",
@@ -92,7 +105,8 @@
     "address": "8607 Roswell Rd",
     "website": "https://ourcac.org/canopythrift/",
     "sourceUrl": "https://ourcac.org/canopythrift/",
-    "lastChecked": "2026-12-27"
+    "lastChecked": "2026-12-27",
+    "facebook": "https://www.facebook.com/CommunityAssistanceCenter/"
   },
   {
     "id": "svdp-chamblee",
@@ -104,7 +118,9 @@
     "address": "5463 Peachtree Rd",
     "website": "https://svdpgeorgia.org/what-we-do/thrift-stores/",
     "sourceUrl": "https://svdpgeorgia.org/what-we-do/thrift-stores/",
-    "lastChecked": "2026-12-27"
+    "lastChecked": "2026-12-27",
+    "facebook": "https://www.facebook.com/SVdPGeorgia/",
+    "instagram": "https://www.instagram.com/svdpgeorgia/"
   },
   {
     "id": "attic-treasures",
@@ -116,7 +132,9 @@
     "address": "3534 Broad St",
     "website": "https://www.assistanceleague.org/chapter/atlanta/attic-treasures-thrift-shop-2/",
     "sourceUrl": "https://www.assistanceleague.org/chapter/atlanta/attic-treasures-thrift-shop-2/",
-    "lastChecked": "2026-12-27"
+    "lastChecked": "2026-12-27",
+    "facebook": "https://www.facebook.com/AssistanceLeagueAtlanta/",
+    "instagram": "https://www.instagram.com/assistanceleagueatlanta/"
   },
   {
     "id": "my-favorite-place",
@@ -128,7 +146,8 @@
     "address": "5596 Peachtree Blvd",
     "website": "https://www.facebook.com/myfavoriteplaceatlanta/",
     "sourceUrl": "https://maps.apple.com/place?place-id=I431A88A0059A1CEB",
-    "lastChecked": "2026-12-28"
+    "lastChecked": "2026-12-28",
+    "facebook": "https://www.facebook.com/myfavoriteplaceatlanta/"
   },
   {
     "id": "shades-of-green",
@@ -140,7 +159,9 @@
     "address": "2835 Washington St",
     "website": "https://shadesofgreenpermaculture.com/",
     "sourceUrl": "https://shadesofgreenpermaculture.com/",
-    "lastChecked": "2026-12-27"
+    "lastChecked": "2026-12-27",
+    "facebook": "https://www.facebook.com/shadesofgreenpermaculture/",
+    "instagram": "https://www.instagram.com/shades_of_green_permaculture/"
   },
   {
     "id": "roots-down",
@@ -151,7 +172,8 @@
     "city": "Georgia",
     "website": "https://www.rootsdownregen.com/",
     "sourceUrl": "https://www.bcorporation.net/en-us/find-a-b-corp/company/roots-down-llc/",
-    "lastChecked": "2026-12-27"
+    "lastChecked": "2026-12-27",
+    "instagram": "https://www.instagram.com/rootsdownga/"
   },
   {
     "id": "stellar-roots",
@@ -163,7 +185,9 @@
     "address": "105 Covecrest Dr",
     "website": "https://www.stellarrootsherbs.com/",
     "sourceUrl": "https://www.stellarrootsherbs.com/hours",
-    "lastChecked": "2026-12-27"
+    "lastChecked": "2026-12-27",
+    "facebook": "https://www.facebook.com/stellarrootsherbfarm",
+    "instagram": "https://www.instagram.com/stellar.roots.herb.farm"
   },
   {
     "id": "cottage-garden-natives",
@@ -175,7 +199,9 @@
     "address": "6244 Holt Rd",
     "website": "https://www.cottagegardennatives.com/home",
     "sourceUrl": "https://www.cottagegardennatives.com/home",
-    "lastChecked": "2026-12-27"
+    "lastChecked": "2026-12-27",
+    "facebook": "https://www.facebook.com/cottagegardennatives",
+    "instagram": "https://www.instagram.com/cottagegardennatives"
   },
   {
     "id": "ark-coffeehaus",
@@ -194,7 +220,9 @@
         "text": "dunwoodyga.gov",
         "url": "https://www.dunwoodyga.gov/Home/Components/News/News/697/10181"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/arkcoffeehaus",
+    "instagram": "https://www.instagram.com/arkcoffeehaus"
   },
   {
     "id": "simply-thai-cuisine",
@@ -206,7 +234,8 @@
     "address": "4639 North Shallowford Rd",
     "website": "https://www.instagram.com/simplythaicuisine/",
     "sourceUrl": "https://www.dunwoodyga.gov/government/departments/community-development/about/sustainability-committee",
-    "lastChecked": "2026-12-29"
+    "lastChecked": "2026-12-29",
+    "instagram": "https://www.instagram.com/simplythaicuisine/"
   },
   {
     "id": "oak-avenue-landscaping",
@@ -223,6 +252,8 @@
         "text": "dunwoodyga.gov",
         "url": "https://www.dunwoodyga.gov/Home/Components/News/News/579"
       }
-    ]
+    ],
+    "facebook": "https://www.facebook.com/oakavelandscape",
+    "instagram": "https://www.instagram.com/oak_avenue_landscaping"
   }
 ]

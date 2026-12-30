@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { BandArt } from "@/components/band-art";
+import { SocialLinks } from "@/components/social-links";
 import { Item, LastChecked, LinkedText, PageHeader } from "@/components/ui";
 import { allShops, areaOf, site } from "@/lib/content";
 import { BUSINESS_SECTIONS } from "@/lib/sections";
@@ -40,6 +41,9 @@ export default function GreenBusinesses() {
                     <p>
                       <LinkedText text={shop.summary} links={shop.links} />
                     </p>
+                    {(shop.facebook || shop.instagram) && (
+                      <SocialLinks owner={shop.title} links={{ Facebook: shop.facebook, Instagram: shop.instagram }} />
+                    )}
                   </Item>
                 ))}
               </ul>
