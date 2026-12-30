@@ -33,7 +33,8 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 - **`level`**: local, state, national.
 - **`kind`**: grant, incentive, regulation, plan.
 - **`state`**: open, limited, closed (may reopen), ended, in effect, proposed. The page doesn't show `kind` or `state` (only search does), so the summary has to say when a program is limited, closed, ended or only proposed.
-- **`category`**: refillery, sustainable goods, coffee and restaurants, secondhand, solar, lawn care (includes regenerative landscaping) or native plant nurseries for businesses.
+- **`category`**: food and drinks (includes grocery stores), lawn care (includes regenerative landscaping), native plant nurseries, refillery, secondhand or solar for businesses.
+- **`address`** for a business: the street address only, with no suite or unit number. The page shows it before the city.
 - **`page`**: where a link from `links.json` appears. Use a guide's id for "Who else to follow" in that article, `learn` for the main Learn page, or `policy-and-grants` for "Local government support" on that page.
 - **`articles.json`** is the News & Stories page. Copy the headline exactly as `title`, and write `summary` in your own words. Never paste text or photos from the article. **`published`** is the date on the article, as `YYYY-MM-DD`. The page puts the newest first.
 - **`region`**: dunwoody, or atlanta-and-beyond for everywhere else.

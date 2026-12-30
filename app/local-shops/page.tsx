@@ -13,7 +13,8 @@ export default function GreenBusinesses() {
   return (
     <>
       <PageHeader title="Green Businesses" art={<BandArt scene="businesses" />}>
-        Places to refill, reuse, thrift, go solar, buy native plants and create a more sustainable landscape
+        Places to eat and drink sustainably; refill, reuse and thrift; buy native plants; create and maintain a more
+        sustainable landscape; and go solar
       </PageHeader>
       <div className="wrap section">
         {BUSINESS_SECTIONS.map(({ id, category, title }) => {
@@ -32,14 +33,13 @@ export default function GreenBusinesses() {
                     title={shop.title}
                     href={shop.website}
                     placeholder={shop.status === "placeholder"}
-                    label={shop.city}
+                    label={[shop.address, shop.city].filter(Boolean).join(", ")}
                     logo={shop.logo}
                     wrapLogo
                   >
                     <p>
                       <LinkedText text={shop.summary} links={shop.links} />
                     </p>
-                    {shop.address && <p>{shop.address}</p>}
                   </Item>
                 ))}
               </ul>
