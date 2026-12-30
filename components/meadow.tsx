@@ -206,16 +206,15 @@ export function Meadow() {
   );
 }
 
-/** A row of the same wildflowers for the pale band at the top of a page. */
-export function WildflowerBand() {
+/** A small row of the same wildflowers, for the space under a short piece of text. */
+export function WildflowerRow() {
   return (
     <svg
-      className="meadow wildflower-band"
+      className="meadow wildflower-row"
       viewBox="0 66 640 300"
       role="img"
       aria-label="Drawing of native Georgia wildflowers: Georgia asters, purple coneflowers, butterfly weed and brown-eyed Susans."
     >
-      <path className="band-hill" d="M-6000 344 H-1600 C-1000 318 -500 350 0 336 C220 328 420 346 640 334 C1000 320 1500 346 2200 332 H6000 V400 H-6000 Z" />
       <GeorgiaAster x={44} y={146} />
       <Coneflower x={138} y={104} />
       <ButterflyWeed x={228} y={238} />
@@ -223,7 +222,7 @@ export function WildflowerBand() {
       <Coneflower x={436} y={134} />
       <ButterflyWeed x={518} y={244} />
       <GeorgiaAster x={582} y={140} />
-      <path className="band-hill-near" d="M-6000 356 H-1600 C-900 342 -400 360 0 350 C200 344 420 358 640 348 C1000 338 1500 356 2200 346 H6000 V400 H-6000 Z" />
+      <path className="band-hill-near" d="M0 366 C60 350 180 346 320 350 C460 346 580 350 640 366 Z" />
     </svg>
   );
 }

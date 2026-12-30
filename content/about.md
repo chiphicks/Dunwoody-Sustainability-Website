@@ -2,7 +2,7 @@
 
 Caring for the Earth has always been my passion. It's what led me to law school and to volunteer in community parks wherever I've lived. Now that I'm retired, environmental sustainability is my focus. I believe most people care about the environment and don't want to see future generations inherit a mess.
 
-In developing this Green Guide, my hope and prayer is to bring useful sustainability information to the greater Dunwoody community, to make it easier for people to find information they want and need. Each of us can make small changes that collectively make big improvements for our planet.
+In developing this Green Guide, my hope is to bring useful sustainability information to the greater Dunwoody community and make it easy to find in one place. Each of us can make small changes that, together, help protect our planet. I also hope and pray that this guide inspires you to join me in working toward a more sustainable future.
 
 ## My background
 

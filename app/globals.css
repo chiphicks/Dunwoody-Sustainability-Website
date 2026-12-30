@@ -190,7 +190,35 @@ ul { padding-left: 1.2rem; }
 .page-header .wrap > :not(svg) { position: relative; z-index: 1; margin-block: 2rem 3rem; }
 .page-header p { font-size: 1.25rem; line-height: 1.35; margin: 0.9rem 0 0; }
 .page-header .wrap:has(.header-photo) p { max-width: 30ch; text-wrap: balance; }
+.page-header:has(.header-photo) h1 { font-size: clamp(1.8rem, 3.6vw, 2.5rem); }
 .wildflower-band, .band-art { align-self: end; }
+.wildflower-row { max-width: 18rem; margin: 1.75rem auto 0; }
+.ridge-far { fill: #b9d3d6; }
+.ridge-mid { fill: #97bfba; }
+.trail { fill: #e6d3ad; }
+.owl { fill: #96693f; }
+.owl-wing { fill: #6b4527; }
+.owl-chest { fill: #ecd9b8; }
+.owl-face { fill: #cf8f52; }
+.owl-bib { fill: #fffaf0; }
+.owl-bars, .owl-feet { fill: none; stroke: #6b4527; stroke-width: 2.4; stroke-linecap: round; }
+.owl-feet { stroke: #3b2417; stroke-width: 4; }
+.hiker path { stroke-linecap: round; stroke-linejoin: round; }
+.hiker-leg, .hiker-back-leg, .hiker-arm, .hiker-back-arm, .hiker-boot, .hiker-shirt, .hiker-roll, .hiker-hair, .hiker-pole, .hiker-brim, .hiker-smile { fill: none; }
+.hiker-leg { stroke: #6f6248; stroke-width: 11; }
+.hiker-back-leg { stroke: #574c37; stroke-width: 11; }
+.hiker-boot { stroke: #3b2417; stroke-width: 9; }
+.hiker-shirt { stroke: #1f9fc0; stroke-width: 21; }
+.hiker-arm { stroke: #46bcd8; stroke-width: 8; }
+.hiker-back-arm { stroke: #167d98; stroke-width: 8; }
+.hiker-pack { fill: #cf5f2b; }
+.hiker-roll { stroke: #8567d6; stroke-width: 9; }
+.hiker-hair { stroke: #d9a94e; stroke-width: 9; }
+.hiker-skin { fill: #efbf98; }
+.hiker-smile { stroke: #1d1512; stroke-width: 1.4; }
+.hiker-hat { fill: #f2a51e; }
+.hiker-brim { stroke: #d98a10; stroke-width: 4.5; }
+.hiker-pole { stroke: #3b2417; stroke-width: 2.8; }
 .band-art { width: 21rem; }
 .band-hill { fill: #cfe3d7; }
 .band-hill-near { fill: #a9cdb9; }

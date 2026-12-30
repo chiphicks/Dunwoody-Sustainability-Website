@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Markdown from "react-markdown";
 import { ContactEmail } from "@/components/contact";
-import { WildflowerBand } from "@/components/meadow";
+import { WildflowerRow } from "@/components/meadow";
+import { MountainBand } from "@/components/mountain-band";
 import { SocialLinks } from "@/components/social-links";
 import { ContentLink, PageHeader } from "@/components/ui";
 import { aboutText, site } from "@/lib/content";
@@ -38,7 +39,7 @@ export default async function AboutMe() {
         title="About Anne"
         art={
           <>
-            <WildflowerBand />
+            <MountainBand />
             <Image
               className="header-photo"
               src={portrait}
@@ -57,6 +58,7 @@ export default async function AboutMe() {
             <section key={text} className="about">
               <div className="prose">
                 <Markdown components={{ a: ContentLink }}>{text}</Markdown>
+                {i === 0 && <WildflowerRow />}
               </div>
               {PHOTOS[i] && (
                 <figure>
