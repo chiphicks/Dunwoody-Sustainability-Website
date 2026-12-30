@@ -25,9 +25,6 @@ export default async function Events({ searchParams }: PageProps<"/events">) {
       </PageHeader>
       <div className="wrap section">
         <nav aria-label="Filter events by area" className="filters">
-          <Link href="/events" aria-current={selected ? undefined : "true"}>
-            All areas
-          </Link>
           {AREAS.map((name) => (
             <Link
               key={name}
@@ -39,12 +36,19 @@ export default async function Events({ searchParams }: PageProps<"/events">) {
           ))}
         </nav>
         <p>
+          {selected && (
+            <>
+              <Link href="/events">Show events in all areas</Link>
+              <br />
+            </>
+          )}
           Want to help year-round? <Link href="/get-involved">Get Involved</Link>
         </p>
         {AREAS.filter((name) => !selected || name === selected).map((name) => (
           <section key={name}>
             <h2>{areaName(name)}</h2>
             {name === "Nearby" && <p>{site.cities.Nearby.join(", ")}</p>}
+            {name === "Elsewhere" && <p>Includes online events</p>}
             <EventList events={shown.filter((event) => areaOf(event.city) === name)} />
           </section>
         ))}

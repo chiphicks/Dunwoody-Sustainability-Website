@@ -33,7 +33,7 @@ async function allEntries(): Promise<Entry[]> {
   );
   const pages = [
     { href: "/learn", title: "Learn", summary: "Practical environmental sustainability guidance for homes, landscapes and businesses in Dunwoody." },
-    { href: "/events", title: "Events", summary: "What's coming up in Dunwoody, nearby cities, Atlanta and online." },
+    { href: "/events", title: "Events", summary: "What's coming up in Dunwoody, nearby cities, elsewhere in Georgia and online." },
     { href: "/get-involved", title: "Get Involved", summary: "Year-round ways to volunteer, speak up and take part near Dunwoody." },
     { href: "/local-shops", title: "Green Businesses", summary: "Refilleries, coffee, thrift stores, solar companies, lawn care and native plant nurseries." },
     { href: "/policy-and-grants", title: "Policy & Grants", summary: "Laws, regulations, ordinances, guidelines and grant opportunities affecting the environment." },
