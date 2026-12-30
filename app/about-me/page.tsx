@@ -74,8 +74,10 @@ export default async function AboutMe() {
         <section className="about-end">
           <div className="contact">
             <div>
-              <h2>Email me</h2>
-              <p>Write with a question, an idea, or an event or business I should list.</p>
+              <p>
+                <strong className="lead-in">Email me</strong> with a question, an idea, or an event or business I should
+                list.
+              </p>
               <p>
                 <ContactEmail />
               </p>

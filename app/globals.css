@@ -374,6 +374,7 @@ article.prose > :first-child { margin-top: 0; }
 .contact > div > :last-child { margin-bottom: 0; }
 /* About Anne: each section has a photo, on the right and then on the left */
 .about { display: grid; grid-template-columns: minmax(0, 1fr) 18rem; gap: 1.5rem 4rem; align-items: start; }
+.lead-in { font-size: clamp(1.4rem, 1.2rem + 0.7vw, 1.75rem); font-weight: 650; letter-spacing: -0.015em; } /* Matches h2 */
 .about img, .about-end img { display: block; width: 100%; height: auto; border-radius: 10px; }
 .about:nth-of-type(even) { grid-template-columns: 18rem minmax(0, 1fr); }
 .about:nth-of-type(even) figure { order: -1; }
