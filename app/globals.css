@@ -430,5 +430,6 @@ body:has(.viewer[open]) { overflow: hidden; }
 
 footer { background: var(--pine); color: #fff; padding-block: 2.5rem; }
 footer a { color: #fff; }
+footer p { max-width: none; }
 footer p:last-child { margin: 0; }
 footer .placeholder-tag { margin: 0; }
