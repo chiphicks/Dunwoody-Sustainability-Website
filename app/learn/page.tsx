@@ -34,7 +34,7 @@ export default function Learn() {
           ))}
         </ul>
         <section className="follow">
-          <h2>Who else to follow</h2>
+          <h2 className="heading-bar">Who Else to Follow:</h2>
           <LinkCards links={links} />
         </section>
         <LastChecked items={links} />

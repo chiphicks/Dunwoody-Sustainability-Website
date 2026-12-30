@@ -298,6 +298,7 @@ ul { padding-left: 1.2rem; }
 .item-head { display: flex; gap: 1rem; align-items: flex-start; }
 .item-logo { flex: none; width: 8.25rem; height: 4.5rem; margin: 0 0 0.6rem auto; object-fit: contain; object-position: right top; }
 @media (max-width: 30rem) { .item-logo { width: 6rem; height: 3.5rem; } }
+.heading-bar { padding: 0.6rem 1.5rem; background: #c5dfcf; border-radius: 10px; }
 .wrap-logo { display: flow-root; }
 .wrap-logo .item-logo { float: right; margin: 0 0 0.5rem 1rem; }
 .date-badge { flex: none; width: 3.6rem; overflow: hidden; text-align: center; background: var(--mist); border-radius: 6px; line-height: 1.2; margin-bottom: 0.6rem; }
