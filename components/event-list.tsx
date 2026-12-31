@@ -12,6 +12,11 @@ function DateBadge({ start }: { start: string }) {
   );
 }
 
+/** The place and city on one line. An online event's place already says it's online. */
+function where({ place, city }: SiteEvent) {
+  return city === "Online" && place ? place : [place, city].filter(Boolean).join(", ");
+}
+
 export function EventList({ events }: { events: SiteEvent[] }) {
   if (events.length === 0) {
     return <p className="empty">Nothing here in the next two months yet. New events are added as we confirm them.</p>;
@@ -25,7 +30,6 @@ export function EventList({ events }: { events: SiteEvent[] }) {
           title={event.title}
           href={event.sourceUrl}
           placeholder={event.status === "placeholder"}
-          label={event.city}
           badge={event.start && <DateBadge start={event.start} />}
         >
           {event.start && (
@@ -33,7 +37,7 @@ export function EventList({ events }: { events: SiteEvent[] }) {
               <time dateTime={event.start}>{formatWhen(event.start, event.end)}</time>
             </p>
           )}
-          {event.place && <p>{event.place}</p>}
+          {where(event) && <p>{where(event)}</p>}
           <p>{event.summary}</p>
         </Item>
       ))}

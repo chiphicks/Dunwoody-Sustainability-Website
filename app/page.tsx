@@ -55,7 +55,7 @@ export default async function Home() {
       <section className="band">
         <div className="wrap section">
           <h2>Learn the basics</h2>
-          <ul className="guide-links">
+          <ul className="basics">
             {allGuides.map((guide) => (
               <li key={guide.id}>
                 <Link href={`/learn/${guide.id}`}>{guide.title}</Link>

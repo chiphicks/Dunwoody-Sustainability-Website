@@ -29,7 +29,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 | `guides.json` | `sources` (a list of `title` and `url`), `lastChecked` | |
 
 - **Times** are Dunwoody local time: `2027-04-10T09:00`, or `2027-04-10` for all day.
-- **`city`** must be listed in `site.json`, which also sets its area. Use `Online` for online events, which show under Elsewhere in Georgia.
+- **`city`** must be listed in `site.json`, which also sets its area. Use `Online` for online events, which show under Elsewhere in Georgia, and start their `place` with "Online". An event's page shows the place and city on one line, so leave the city out of `place`.
 - **`level`**: local, state, national.
 - **`kind`**: grant, incentive, regulation, plan.
 - **`state`**: open, limited, closed (may reopen), ended, in effect, proposed. The page doesn't show `kind` or `state` (only search does), so the summary has to say when a program is limited, closed, ended or only proposed.
