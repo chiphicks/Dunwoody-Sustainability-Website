@@ -3,6 +3,7 @@ import { Figtree } from "next/font/google";
 import Image from "next/image";
 import Link from "next/link";
 import { ContactEmail } from "@/components/contact";
+import { Disclaimer } from "@/components/disclaimer";
 import { Nav, type NavPage } from "@/components/nav";
 import { SearchIcon } from "@/components/search";
 import { VisitorCounter } from "@/components/visitor-counter";
@@ -65,14 +66,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="wrap">
             <p>
               <strong>{site.name}</strong>. Created by <Link href="/about-me">{site.contact.fullName}</Link>. This is an
-              independent community project, not an official City of Dunwoody website.
+              independent guide, not affiliated with the City of Dunwoody.
             </p>
-            <p>
-              This site is for general information only and isn&apos;t legal, tax, financial or professional advice. Events,
-              hours, prices, grants and laws can change, so please confirm details with the source before you rely on them.
-              Business listings are personal recommendations, not guarantees. Links to other websites are provided for
-              convenience and logos belong to those site owners.
-            </p>
+            <Disclaimer />
             <p>
               Contact {site.contact.name} at <ContactEmail /> with any questions.
             </p>
