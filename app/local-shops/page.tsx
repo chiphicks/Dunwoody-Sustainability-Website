@@ -18,7 +18,7 @@ export default function GreenBusinesses() {
         Where to eat and drink more sustainably; Shop, refill, reuse and thrift; Create and maintain a more sustainable
         landscape; and Go solar
       </PageHeader>
-      <div className="banded">
+      <div className="wrap banded">
         {BUSINESS_SECTIONS.map(({ id, category, title }) => {
           const shops = allShops
             .filter((shop) => shop.category === category)
@@ -26,41 +26,35 @@ export default function GreenBusinesses() {
           return (
             <section key={id} id={id}>
               <header className="section-band">
-                <div className="wrap">
-                  <h2>{title}</h2>
-                  <SectionArt id={id} />
-                </div>
+                <h2>{title}</h2>
+                <SectionArt id={id} />
               </header>
-              <div className="wrap">
-                {shops.length === 0 && <p className="empty">Nothing confirmed here yet.</p>}
-                <ul className="cards">
-                  {shops.map((shop) => (
-                    <Item
-                      key={shop.id}
-                      id={shop.id}
-                      title={shop.title}
-                      href={shop.website}
-                      placeholder={shop.status === "placeholder"}
-                      label={[shop.address, shop.city].filter(Boolean).join(", ")}
-                      logo={shop.logo}
-                      wrapLogo
-                    >
-                      <p>
-                        <LinkedText text={shop.summary} links={shop.links} />
-                      </p>
-                      {(shop.facebook || shop.instagram) && (
-                        <SocialLinks owner={shop.title} links={{ Facebook: shop.facebook, Instagram: shop.instagram }} />
-                      )}
-                    </Item>
-                  ))}
-                </ul>
-              </div>
+              {shops.length === 0 && <p className="empty">Nothing confirmed here yet.</p>}
+              <ul className="cards">
+                {shops.map((shop) => (
+                  <Item
+                    key={shop.id}
+                    id={shop.id}
+                    title={shop.title}
+                    href={shop.website}
+                    placeholder={shop.status === "placeholder"}
+                    label={[shop.address, shop.city].filter(Boolean).join(", ")}
+                    logo={shop.logo}
+                    wrapLogo
+                  >
+                    <p>
+                      <LinkedText text={shop.summary} links={shop.links} />
+                    </p>
+                    {(shop.facebook || shop.instagram) && (
+                      <SocialLinks owner={shop.title} links={{ Facebook: shop.facebook, Instagram: shop.instagram }} />
+                    )}
+                  </Item>
+                ))}
+              </ul>
             </section>
           );
         })}
-        <div className="wrap">
-          <LastChecked items={allShops} />
-        </div>
+        <LastChecked items={allShops} />
       </div>
     </>
   );

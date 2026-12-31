@@ -196,11 +196,10 @@ ul { padding-left: 1.2rem; }
 .page-header h1:has(.title-lead) { font-size: clamp(1.5rem, 5cqw, 2.4rem); }
 .title-lead { font-size: 1.2em; }
 .title-lead, .title-lead + span { white-space: nowrap; }
-/* Green Businesses: a green band across the page for each category */
+/* Green Businesses: a green band over the cards in each category */
 .banded { padding-block: clamp(1.75rem, 4vw, 2.5rem) clamp(2.5rem, 6vw, 4.5rem); }
 .banded > section + section { margin-top: 2.5rem; }
-.section-band { background: #d9eadf; }
-.section-band .wrap { display: flex; align-items: center; gap: 1.75rem; }
+.section-band { display: flex; align-items: center; gap: 1.75rem; padding-inline: 1.5rem; background: #d9eadf; border-radius: 10px; }
 .section-band h2 { margin: 0; }
 .section-art { flex: none; align-self: end; display: block; width: auto; height: 5.5rem; margin-top: 0.6rem; }
 .grass, .grass-back, .field-row, .barn-trim, .barn-door, .bucket-handle, .rail, .hanger { fill: none; stroke-linecap: round; stroke-linejoin: round; }
@@ -311,7 +310,7 @@ ul { padding-left: 1.2rem; }
   .page-header .wrap > :not(svg) { margin-block: 1.5rem 0.75rem; }
   .wildflower-band { grid-column: 1 / -1; order: 1; max-width: 27rem; justify-self: center; }
   .band-art { width: 11rem; justify-self: end; }
-  .section-band .wrap { gap: 1rem; }
+  .section-band { gap: 1rem; padding-inline: 1rem; }
   .section-art { height: 4.25rem; }
   .header-photo { width: 6.5rem; }
 }
