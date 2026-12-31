@@ -68,7 +68,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               independent community project, not an official City of Dunwoody website.
             </p>
             <p>
-              Contact {site.contact.name}: <ContactEmail />
+              Contact {site.contact.name} at <ContactEmail /> with any questions.
             </p>
           </div>
         </footer>
