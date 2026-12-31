@@ -68,6 +68,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               independent community project, not an official City of Dunwoody website.
             </p>
             <p>
+              This site is for general information only and isn&apos;t legal, tax, financial or professional advice. Events,
+              hours, prices, grants and laws can change, so please confirm details with the source before you rely on them.
+              Business listings are personal recommendations, not guarantees. Links to other websites are provided for
+              convenience and logos belong to those site owners.
+            </p>
+            <p>
               Contact {site.contact.name} at <ContactEmail /> with any questions.
             </p>
           </div>
