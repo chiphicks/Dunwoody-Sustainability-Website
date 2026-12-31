@@ -21,7 +21,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 | --- | --- | --- |
 | `events.json` | `start`, `city`, `place`, `organizer` | `end` |
 | `programs.json` | `level`, `kind`, `state`, `appliesTo` | `deadline` |
-| `shops.json` | `category`, `city`, `address`, `website` | `address` for solar and lawn care, which come to you; `links`, `logo`, `facebook`, `instagram` |
+| `shops.json` | `category`, `city`, `address`, `website` | `address` for solar, lawn care and pickup services, which come to you; `links`, `logo`, `facebook`, `instagram` |
 | `groups.json` | `signUpUrl` | `city` (leave it out when the title already says it), `logo`, `linkText`, `facebook`, `instagram` |
 | `links.json` | `page`, `url`, `lastChecked` (no `sourceUrl`) | `logo`, `facebook`, `instagram`, `linkedin` |
 | `articles.json` | `publication`, `published`, `region`, `url`, `lastChecked` (no `sourceUrl`) | `topic` (required outside Dunwoody) |
@@ -33,14 +33,15 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 - **`level`**: local, state, national.
 - **`kind`**: grant, incentive, regulation, plan.
 - **`state`**: open, limited, closed (may reopen), ended, in effect, proposed. The page doesn't show `kind` or `state` (only search does), so the summary has to say when a program is limited, closed, ended or only proposed.
-- **`category`**: food and drinks (includes grocery stores), lawn care (includes regenerative landscaping), native plant nurseries, refillery, secondhand or solar for businesses.
+- **`category`**: food and beverage (includes grocery stores and farmers markets), lawn care (includes regenerative landscaping), native plant nurseries, pickup services (compost and recycling picked up at home), refillery, secondhand or solar for businesses.
+- **Farmers markets**: give the days, hours and season in the summary, and update the season dates when the market posts new ones.
 - **`address`** for a business: the street address only, with no suite or unit number. The page shows it before the city.
 - **`page`**: where a link from `links.json` appears. Use a guide's id for "Who else to follow" in that article, `learn` for the main Learn page, or `policy-and-grants` for "Local government support" on that page.
 - **`articles.json`** is the News & Stories page. Copy the headline exactly as `title`, and write `summary` in your own words. Never paste text or photos from the article. **`published`** is the date on the article, as `YYYY-MM-DD`. The page puts the newest first.
 - **`region`**: dunwoody, or atlanta-and-beyond for everywhere else.
 - **`topic`**: the Learn article an `atlanta-and-beyond` story goes with: native-plants (includes trees), composting, recycling, energy-efficiency, electric-vehicles or solar (includes batteries). A topic with no stories doesn't show.
 - **`facebook`**, **`instagram`** and **`linkedin`**: only accounts the organization links to from its own site. A store run by a larger organization can use that organization's accounts.
-- **`logo`**: a file in `public/logos`, taken from the group's own site, or our own drawing. Read the site's terms first and leave the logo out if they don't allow it. The Dunwoody Nature Center's terms need the center's permission, which the site owner got for its logo in December 2026. The Dunwoody Garden Club, Drawdown Georgia and Ark Coffeehaus also gave permission for theirs. The University of Georgia, Georgia Tech, Yale and EVHybridNoire limit the use of theirs, so ask them first.
+- **`logo`**: a file in `public/logos`, taken from the group's own site, or our own drawing. Read the site's terms first and leave the logo out if they don't allow it. The Dunwoody Nature Center's terms need the center's permission, which the site owner got for its logo in December 2026. The Dunwoody Garden Club, Drawdown Georgia, Ark Coffeehaus, Joyful Jarra and Shades of Green Permaculture also gave permission for theirs. The University of Georgia, Georgia Tech, Yale and EVHybridNoire limit the use of theirs, so ask them first.
 - **`linkText`**: what the link says, when "Visit" plus the title doesn't read well.
 - **`title`** in the gallery is the caption. Leave it out to show a caption placeholder.
 - **`links`** turns words in a gallery caption or a business's summary into links: a list of `text` (copied exactly from the caption or summary) and `url`. On Green Businesses the name links to `website`, and `sourceUrl` isn't shown. Use the person's or group's own site.
