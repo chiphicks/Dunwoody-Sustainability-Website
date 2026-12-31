@@ -10,7 +10,7 @@ Never invent an event, business, law, grant, date or quote. If it can't be confi
 
 A verified item in any list except articles, links, the gallery and guides also needs:
 
-- `sourceUrl`: the `https://` page that confirms it. Prefer the organizer's or agency's own page. An event's name links to it, so use the event's own page when there is one.
+- `sourceUrl`: the `https://` page that confirms it. Prefer the organizer's or agency's own page. An event's name links to it, so use the event's own page when there is one. The organizer is kept in the file for search and checking, and is not shown on the page.
 - `lastChecked`: the date someone last opened that page and confirmed the details, as `YYYY-MM-DD`. Each page shows its oldest date once, at the bottom.
 
 A placeholder's title starts with "Placeholder", except for guides. It has no dates, addresses or links.

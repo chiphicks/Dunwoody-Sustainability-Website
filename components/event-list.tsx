@@ -33,19 +33,8 @@ export function EventList({ events }: { events: SiteEvent[] }) {
               <time dateTime={event.start}>{formatWhen(event.start, event.end)}</time>
             </p>
           )}
-          {event.place && (
-            <p>
-              {event.place}. Hosted by {event.organizer}.
-            </p>
-          )}
+          {event.place && <p>{event.place}</p>}
           <p>{event.summary}</p>
-          {event.start && (
-            <p>
-              <a href={`/events/${event.id}/calendar.ics`} aria-label={`Add to calendar: ${event.title}`}>
-                Add to calendar
-              </a>
-            </p>
-          )}
         </Item>
       ))}
     </ul>
