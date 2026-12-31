@@ -200,9 +200,9 @@ ul { padding-left: 1.2rem; }
 .banded { padding-block: clamp(1.75rem, 4vw, 2.5rem) clamp(2.5rem, 6vw, 4.5rem); }
 .banded > section + section { margin-top: 2.5rem; }
 .section-band { background: #d9eadf; }
-.section-band .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.section-band .wrap { display: flex; align-items: center; gap: 1.75rem; }
 .section-band h2 { margin: 0; }
-.section-art { flex: none; align-self: end; display: block; width: 11rem; height: auto; margin-top: 0.6rem; }
+.section-art { flex: none; align-self: end; display: block; width: auto; height: 5.5rem; margin-top: 0.6rem; }
 .grass, .grass-back, .field-row, .barn-trim, .barn-door, .bucket-handle, .rail, .hanger { fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .grass { stroke: #5da77f; stroke-width: 4; }
 .grass-back { stroke: #3f9270; stroke-width: 4; }
@@ -311,7 +311,8 @@ ul { padding-left: 1.2rem; }
   .page-header .wrap > :not(svg) { margin-block: 1.5rem 0.75rem; }
   .wildflower-band { grid-column: 1 / -1; order: 1; max-width: 27rem; justify-self: center; }
   .band-art { width: 11rem; justify-self: end; }
-  .section-art { width: 8.5rem; }
+  .section-band .wrap { gap: 1rem; }
+  .section-art { height: 4.25rem; }
   .header-photo { width: 6.5rem; }
 }
 

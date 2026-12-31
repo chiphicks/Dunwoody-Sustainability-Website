@@ -179,21 +179,27 @@ function SolarAndBattery() {
   );
 }
 
-/** One drawing for each category, by its id in lib/sections.ts. */
-const SECTION_ART: Record<string, ReactNode> = {
-  "food-and-beverage": <FarmToTable />,
-  "lawn-care": <NativeLandscape />,
-  "native-plant-nurseries": <PottedNatives />,
-  "pickup-services": <PickupTruck />,
-  refilleries: <RefillJars />,
-  secondhand: <ClothesRail />,
-  solar: <SolarAndBattery />,
+/**
+ * One drawing for each category, by its id in lib/sections.ts, with where it
+ * starts and ends so that it sits right beside the category's name.
+ */
+const SECTION_ART: Record<string, { from: number; to: number; art: ReactNode }> = {
+  "food-and-beverage": { from: 0, to: 292, art: <FarmToTable /> },
+  "lawn-care": { from: 0, to: 300, art: <NativeLandscape /> },
+  "native-plant-nurseries": { from: 24, to: 276, art: <PottedNatives /> },
+  "pickup-services": { from: 14, to: 294, art: <PickupTruck /> },
+  refilleries: { from: 78, to: 254, art: <RefillJars /> },
+  secondhand: { from: 16, to: 284, art: <ClothesRail /> },
+  solar: { from: 0, to: 278, art: <SolarAndBattery /> },
 };
 
 export function SectionArt({ id }: { id: string }) {
+  const drawing = SECTION_ART[id];
+  if (!drawing) return null;
+  const { from, to, art } = drawing;
   return (
-    <svg className="section-art" viewBox="0 0 300 150" aria-hidden="true">
-      {SECTION_ART[id]}
+    <svg className="section-art" viewBox={`${from} 0 ${to - from} 150`} aria-hidden="true">
+      {art}
     </svg>
   );
 }
