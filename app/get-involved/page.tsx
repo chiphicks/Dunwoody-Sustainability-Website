@@ -30,6 +30,7 @@ export default function GetInvolved() {
                 placeholder={group.status === "placeholder"}
                 label={group.city}
                 logo={group.logo}
+                wrapLogo
               >
                 <p>
                   <LinkedText text={group.summary} links={group.links} />
