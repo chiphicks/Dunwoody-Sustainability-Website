@@ -3,7 +3,7 @@
     "id": "joyful-jarra",
     "status": "verified",
     "title": "Joyful Jarra",
-    "summary": "Bring a clean container and refill dish soap, laundry detergent, shampoo and more, priced by the ounce. Open Wednesday to Saturday 10 a.m. to 6 p.m. and Sunday 10 a.m. to 4 p.m. Joyful Jarra also frequently has a booth with products at the Dunwoody Homeowners Association (DHA) Farmers Market at Brook Run Park.",
+    "summary": "Refilling is one of the simplest ways to reduce waste, save packaging from the landfill, and build a more sustainable routine. Bring a clean container (or use one of their donated jars) and refill dish soap, laundry detergent, shampoo and more, priced by the ounce. Everyday home and personal care products offered without the waste of single-use packaging. Open Wednesday to Saturday 10 a.m. to 6 p.m. and Sunday 10 a.m. to 4 p.m. Joyful Jarra frequently has a booth with products at the DHA Farmers Market at Brook Run Park.",
     "category": "refillery",
     "city": "Avondale Estates",
     "address": "32 N Avondale Rd",
@@ -12,7 +12,13 @@
     "lastChecked": "2026-12-27",
     "facebook": "https://www.facebook.com/joyfuljarra",
     "instagram": "https://www.instagram.com/joyfuljarra/",
-    "logo": "joyful-jarra.webp"
+    "logo": "joyful-jarra.webp",
+    "links": [
+      {
+        "text": "DHA Farmers Market",
+        "url": "https://dunwoodyga.org/dha-farmers-market/"
+      }
+    ]
   },
   {
     "id": "rooftop-trails",
