@@ -1,4 +1,4 @@
-import { Item, Source } from "@/components/ui";
+import { Item } from "@/components/ui";
 import type { SiteEvent } from "@/lib/content";
 import { formatDate, formatWhen } from "@/lib/dates";
 
@@ -23,6 +23,7 @@ export function EventList({ events }: { events: SiteEvent[] }) {
           key={event.id}
           id={event.id}
           title={event.title}
+          href={event.sourceUrl}
           placeholder={event.status === "placeholder"}
           label={event.city}
           badge={event.start && <DateBadge start={event.start} />}
@@ -45,7 +46,6 @@ export function EventList({ events }: { events: SiteEvent[] }) {
               </a>
             </p>
           )}
-          <Source url={event.sourceUrl} />
         </Item>
       ))}
     </ul>
