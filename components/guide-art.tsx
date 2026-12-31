@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { SectionArt } from "@/components/section-art";
 import { ButterflyWeed, Coneflower, Sun } from "@/components/meadow";
 
 /** Coneflowers and butterfly weed. */
@@ -176,3 +177,42 @@ export const GUIDE_ART: Record<string, ReactNode> = {
   "electric-vehicles": <ElectricCar />,
   solar: <SolarHome />,
 };
+
+/** A shade tree with a coneflower and butterfly weed. */
+function PlantsAndTrees() {
+  return (
+    <g>
+      <path className="trunk" d="M88 206 C93 176 93 150 90 118 H110 C107 150 107 176 112 206 Z" />
+      <circle className="canopy" cx="64" cy="102" r="34" />
+      <circle className="canopy" cx="136" cy="102" r="34" />
+      <circle className="canopy" cx="100" cy="66" r="46" />
+      <circle className="canopy-light" cx="84" cy="56" r="24" />
+      <circle className="canopy-light" cx="136" cy="98" r="17" />
+      <circle className="canopy-light" cx="58" cy="104" r="15" />
+      <g transform="translate(48 -52) scale(0.72)">
+        <Coneflower x={196} y={150} />
+        <ButterflyWeed x={290} y={236} />
+      </g>
+    </g>
+  );
+}
+
+/** The part of each drawing to show beside a topic's name on News & Stories: left, top, width and height. */
+const TOPIC_ART: Record<string, { box: string; art: ReactNode }> = {
+  "native-plants": { box: "28 18 256 188", art: <PlantsAndTrees /> },
+  composting: { box: "44 4 256 202", art: GUIDE_ART.composting },
+  recycling: { box: "66 24 242 182", art: GUIDE_ART.recycling },
+  "energy-efficiency": { box: "28 8 292 198", art: GUIDE_ART["energy-efficiency"] },
+  "electric-vehicles": { box: "14 68 282 140", art: GUIDE_ART["electric-vehicles"] },
+};
+
+/** A small drawing for a topic. Solar uses the one from Green Businesses, because it shows a battery. */
+export function TopicArt({ id }: { id: string }) {
+  const drawing = TOPIC_ART[id];
+  if (!drawing) return <SectionArt id={id} />;
+  return (
+    <svg className="section-art" viewBox={drawing.box} aria-hidden="true">
+      <g className="meadow">{drawing.art}</g>
+    </svg>
+  );
+}

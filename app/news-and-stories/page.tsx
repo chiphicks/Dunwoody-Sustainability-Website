@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { BandArt } from "@/components/band-art";
+import { TopicArt } from "@/components/guide-art";
 import { ContentLink, LastChecked, PageHeader, PlaceholderTag } from "@/components/ui";
 import { allArticles, allGuides, type Article } from "@/lib/content";
 import { formatDate } from "@/lib/dates";
@@ -47,7 +48,10 @@ export default function NewsAndStories() {
           <h2>Metro Atlanta and beyond</h2>
           {topics.map(({ id, title, items }) => (
             <section key={id} id={`topic-${id}`} className="topic">
-              <h3>{title}</h3>
+              <header className="topic-head">
+                <h3>{title}</h3>
+                <TopicArt id={id} />
+              </header>
               <Articles items={items} heading="h4" />
             </section>
           ))}

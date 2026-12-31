@@ -339,7 +339,12 @@ ul { padding-left: 1.2rem; }
 .result-title { font-size: 1.25rem; }
 .item h3, .item h4 { margin-bottom: 0.35rem; white-space: pre-line; }
 .topic { margin-top: 1.75rem; }
-.topic > h3 { font-size: 1.3rem; }
+.topic-head { display: flex; align-items: center; gap: 1.25rem; }
+.topic-head h3 { margin: 0; font-size: 1.3rem; }
+.topic-head .section-art { height: 4.25rem; margin: 0; }
+/* White paper wouldn't show on the white page */
+.topic-head .cal-page { fill: #dde8e2; }
+.topic-head .recycle-line { stroke: #dde8e2; }
 .topic .cards { margin-top: 0.8rem; }
 .label { color: var(--soft); margin-bottom: 0.35rem; }
 .label::first-letter { text-transform: uppercase; }
