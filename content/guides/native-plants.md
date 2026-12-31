@@ -1,6 +1,6 @@
-Native plants are the ones that grew here long before our neighborhoods did. They give native insects, birds and other wildlife the food and shelter they need. Once established, plants suited to their spot need less care, and less mowing, than a lawn.
+Native plants took root here long before our neighborhoods did. They provide native insects, birds and other wildlife with the food and shelter they need. Once established, plants suited to their location need less maintenance than a traditional lawn, so you can avoid fossil fuel-burning lawn equipment. You also get a more resilient landscape, cleaner air and quieter weekends.
 
-You don't have to redo your whole yard. Converting one small section to native plants makes a real difference, and it adds up when neighbors do the same.
+You don't have to redo your whole yard. Converting even one small section to native plants helps, and when many neighbors do the same, together we make a big difference for our planet.
 
 ## Start with one small patch
 
@@ -44,6 +44,10 @@ Mature trees shade us, clean the air and soak up stormwater. Native oaks alone f
 ## Plants to remove first
 
 Privet, English ivy, Chinese and Japanese wisteria, Japanese honeysuckle, kudzu and Bradford pear are among the invasive plants found in DeKalb County.
+
+## Plant a garden at your place of worship
+
+If you want to help your church, synagogue or mosque develop a native plant garden, contact [Georgia Interfaith Power and Light (GIPL)](https://gipl.org/rewilding) for help. A native plant or pollinator garden is a meaningful way for a congregation to care for local wildlife and prepare its grounds for a changing climate.
 
 ## Learn more and find plants
 
