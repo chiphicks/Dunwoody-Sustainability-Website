@@ -36,10 +36,9 @@ A traditional manicured lawn does very little for wildlife. Rewilding means givi
 
 Mature trees shade us, clean the air and soak up stormwater. Native oaks alone feed more than 940 kinds of caterpillars across the country, and one brood of chickadees can need 6,000 to 9,000 caterpillars.
 
-- Prune shade trees in winter. Take out dead, diseased, dying or damaged wood first, and don't remove too much at once.
+- Prune shade trees in winter. Take out dead, diseased, dying or damaged wood first, and don't remove too much at once. Call a Certified Arborist for an assessment.
 - Spread mulch 3 to 4 inches deep, and keep it away from the trunk.
 - Water mature trees deeply after two to four weeks without normal rain.
-- Call a certified arborist for anything you can't safely reach from the ground.
 - Before removing a tree, read [Dunwoody's tree rules](/policy-and-grants#dunwoody-tree-rules).
 
 ## Plants to remove first
