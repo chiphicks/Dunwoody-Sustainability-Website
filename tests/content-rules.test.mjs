@@ -102,6 +102,12 @@ test("links need a web address, and social links go to the right site", () => {
   assert.match(check("links", { ...link, instagram: "https://www.facebook.com/example" }), /doesn't go to www.instagram.com/);
 });
 
+test("the B Corp mark links to the B Corp directory", () => {
+  const shop = { id: "s", status: "verified", title: "S", summary: "S", category: "solar", city: "Dunwoody", website: "https://example.com", sourceUrl: "https://example.com", lastChecked: event.lastChecked };
+  assert.equal(check("shops", { ...shop, bCorpUrl: "https://www.bcorporation.net/en-us/find-a-b-corp/company/example/" }), "");
+  assert.match(check("shops", { ...shop, bCorpUrl: "https://example.com/b-corp" }), /B Corp directory/);
+});
+
 test("articles need a publication and a date that isn't in the future", () => {
   const article = {
     id: "test-article", status: "verified", title: "Test", summary: "Test", publication: "Test Times",

@@ -4,7 +4,7 @@ You don't have to redo your whole yard. Converting even one small section to nat
 
 ## Start with one small patch
 
-- Pick a corner of lawn, a strip along the driveway or the ground under a tree.
+- Pick a corner of lawn, an area around the mailbox, a strip along the driveway or the ground under a tree.
 - Match the plant to the spot. Sun, shade and soil matter more to a plant's survival than anything else.
 - Water new plants until they settle in, even the ones that handle drought later.
 - Add another patch when you're ready.

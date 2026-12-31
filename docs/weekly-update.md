@@ -5,6 +5,7 @@ Instructions for the scheduled Claude Code task. Follow [content.md](content.md)
 1. Start from the latest `main` on a new branch. If an earlier weekly pull request is still open, update that one instead.
 2. Open the `sourceUrl` of every verified event, program, shop and group, every guide source, the `url` of every item in `links.json` and `articles.json`, and every `facebook` and `instagram` link.
     - Details still match: set `lastChecked` to today.
+    - The business has a `bCorpUrl`: open it. If the page is gone or no longer says it is certified, remove `bCorpUrl` and say so in the summary.
     - Details changed: correct the item and set `lastChecked` to today.
     - The page won't open or no longer mentions it: leave the item and its `lastChecked` alone, and report it.
 3. Remove events that ended more than 30 days ago.

@@ -95,6 +95,7 @@ export function Item({
   badge,
   logo,
   wrapLogo,
+  bCorpUrl,
   children,
 }: {
   id: string;
@@ -108,6 +109,8 @@ export function Item({
   logo?: string;
   /** Lets the text wrap around the logo, for longer descriptions. */
   wrapLogo?: boolean;
+  /** The business's page in the B Corp directory. Shows the Certified B Corp mark, linked to that page, under the logo. */
+  bCorpUrl?: string;
   children: ReactNode;
 }) {
   const art = logo && <Image className="item-logo" src={`/logos/${logo}`} alt="" width={132} height={72} />;
@@ -123,7 +126,16 @@ export function Item({
       {art && wrapLogo ? (
         <div className="wrap-logo">
           {/* First, so the title and text wrap around it */}
-          {art}
+          {bCorpUrl ? (
+            <div className="logo-stack">
+              {art}
+              <ContentLink href={bCorpUrl} aria-label="Certified B Corporation listing">
+                <Image className="b-corp" src="/logos/certified-b-corp.png" alt="Certified B Corporation" width={60} height={101} />
+              </ContentLink>
+            </div>
+          ) : (
+            art
+          )}
           {heading}
           {children}
         </div>

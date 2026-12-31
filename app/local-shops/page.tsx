@@ -41,6 +41,7 @@ export default function GreenBusinesses() {
                     label={[shop.address, shop.city].filter(Boolean).join(", ")}
                     logo={shop.logo}
                     wrapLogo
+                    bCorpUrl={shop.bCorpUrl}
                   >
                     <p>
                       <LinkedText text={shop.summary} links={shop.links} />
