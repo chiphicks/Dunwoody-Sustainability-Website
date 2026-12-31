@@ -14,8 +14,8 @@ export default function GreenBusinesses() {
   return (
     <>
       <PageHeader title="Green Businesses" art={<BandArt scene="businesses" />}>
-        Places to eat and drink sustainably; refill, reuse and thrift; buy native plants; create and maintain a more
-        sustainable landscape; and go solar
+        Where to eat and drink more sustainably; Shop, refill, reuse and thrift; Create and maintain a more sustainable
+        landscape; and Go solar
       </PageHeader>
       <div className="wrap section">
         {BUSINESS_SECTIONS.map(({ id, category, title }) => {
