@@ -90,6 +90,18 @@
     "lastChecked": "2026-12-27"
   },
   {
+    "id": "second-helpings-atlanta",
+    "status": "verified",
+    "title": "Second Helpings Atlanta",
+    "summary": "A nonprofit food rescue organization whose mission is to end hunger and food waste in the Metro Atlanta area by rescuing healthy, nutritious surplus food and distributing it to those in need. With a community of volunteers, SHA serves as the link between its network of food donors and partner agencies who feed the hungry on a daily basis. The food it rescues every day gets diverted from landfills and is used to feed those in need, making Atlanta a more environmentally responsible metropolitan area.",
+    "city": "Atlanta",
+    "signUpUrl": "https://secondhelpingsatlanta.org/volunteer/",
+    "facebook": "https://www.facebook.com/SecondHelpingsATL/",
+    "instagram": "https://www.instagram.com/secondhelpingsatl/",
+    "sourceUrl": "https://secondhelpingsatlanta.org/",
+    "lastChecked": "2026-12-31"
+  },
+  {
     "id": "georgia-psc",
     "status": "verified",
     "title": "Georgia Public Service Commission",
