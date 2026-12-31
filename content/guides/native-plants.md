@@ -26,9 +26,10 @@ A traditional manicured lawn does very little for wildlife. Rewilding means givi
 
 ## Leave the leaves
 
-- Most butterflies and moths spend winter in fallen leaves, and about 70 percent of bee species nest in the ground.
+- Most butterflies and moths spend winter in fallen leaves, and about 70% of bee species nest in the ground.
 - Rake leaves whole into garden beds or around trees. Skip shredding, which harms the insects inside.
 - A thin layer on the grass is fine.
+- As they biodegrade, leaves become an excellent source of nutrients for your yard.
 - Wait until late spring to clean up your beds.
 
 ## Look after your trees

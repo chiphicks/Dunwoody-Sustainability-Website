@@ -6,16 +6,16 @@ The typical new electric car can travel about 311 miles on a full charge, based 
 
 ## Batteries have improved
 
-- Battery pack prices have dropped more than 90 percent since 2010.
-- A study of more than 22,700 electric vehicles found that batteries lose about 2.3 percent of their capacity a year. After eight years, the average battery should still hold about 82 percent.
+- Battery pack prices have dropped more than 90% since 2010.
+- A study of more than 22,700 electric vehicles found that batteries lose about 2.3% of their capacity a year. After eight years, the average battery should still hold about 82%.
 - Makers typically cover the battery for eight years or 100,000 miles.
-- Electric cars use 87 to 91 percent of their energy to move. Gas cars use 16 to 25 percent.
+- Electric cars use 87% to 91% of their energy to move. Gas cars use 16% to 25%.
 
 Over its lifetime, an electric car typically causes less climate pollution than a gas car, even counting the battery and the electricity.
 
 ## Consider a used one
 
-Americans bought about 40,000 used electric vehicles in November 2026, up 56 percent from a year before. Many are cars coming back from leases, so there's more to choose from. The average asking price was $36,657.
+Americans bought about 40,000 used electric vehicles in November 2026, up 56% from a year before. Many are cars coming back from leases, so there's more to choose from. The average asking price was $36,657.
 
 Before you buy, ask for a battery health report, how much warranty is left and which charging plug the car uses.
 

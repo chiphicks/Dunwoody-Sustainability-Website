@@ -1,14 +1,14 @@
 Most of our energy still comes from burning fossil fuels, so every bit we save means less pollution. No single light switch changes the world. Thousands of homes doing little things every day does, and it lowers your bill too.
 
-Heating and cooling make up about 43 percent of a typical home's energy bill, so that's the best place to start.
+Heating and cooling make up about 43% of a typical home's energy bill, so that's the best place to start.
 
 ## Little things to do this week
 
 These work for renters too.
 
-- Turn the thermostat back while you sleep or are out. That can save up to 10 percent a year on heating and cooling.
+- Turn the thermostat back while you sleep or are out. That can save up to 10% a year on heating and cooling.
 - Change your air filter: every month for standard filters, every three months for pleated ones.
-- Block drafts around doors and windows. Sealing air leaks can save 5 to 30 percent of energy use a year.
+- Block drafts around doors and windows. Sealing air leaks can save 5% to 30% of energy use a year.
 - Swap your most-used bulbs for LEDs.
 - Wash clothes in cold water, and hang some of them to dry.
 - Turn off lights, screens and chargers you aren't using.
@@ -35,7 +35,7 @@ Check each program before you start work, because amounts and rules change.
 
 ## Save energy on the way there
 
-Transportation is the largest source of greenhouse gas emissions in the United States, at 28 percent in 2022.
+Transportation is the largest source of greenhouse gas emissions in the United States, at 28% in 2022.
 
 - Walk or bike to the store for small trips.
 - Carpool to work, school and practice.

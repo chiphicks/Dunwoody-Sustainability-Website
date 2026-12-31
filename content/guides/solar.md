@@ -1,13 +1,13 @@
 Solar panels cost far less than they used to, and each one makes more power. That makes solar one of the best tools we have for lowering energy bills, cutting pollution and keeping the lights on when storms hit.
 
-Batteries are getting cheaper too, as the technology improves and they store more energy in less space. Battery pack prices have fallen about 92 percent since 2010, even with a small rise in 2026. Solar paired with batteries means resilience, and that matters more and more as our weather becomes more volatile.
+Batteries are getting cheaper too, as the technology improves and they store more energy in less space. Battery pack prices have fallen about 92% since 2010, even with a small rise in 2026. Solar paired with batteries means resilience, and that matters more and more as our weather becomes more volatile.
 
 You don't have to cover your roof tomorrow. Asking for a quote, or asking your school or congregation whether it has looked into solar, is a good first step.
 
 ## Cheaper and better every year
 
-- **Lower cost:** The price of solar panels fell about 96 percent between 2000 and 2024, from $6.29 to $0.26 per watt after inflation.
-- **More power:** Home solar panels are about 50 percent more efficient than in 2010, so you need fewer of them.
+- **Lower cost:** The price of solar panels fell about 96% between 2000 and 2024, from $6.29 to $0.26 per watt after inflation.
+- **More power:** Home solar panels are about 50% more efficient than in 2010, so you need fewer of them.
 - **Made in Georgia:** Qcells builds panels in Dalton and Cartersville. In 2026 it began making the solar cells inside them in Cartersville too.
 
 ## Help with energy costs
@@ -20,7 +20,7 @@ Savings depend on your roof, your bill and how you pay for the system. Get the n
 
 Solar with batteries can keep a building running when the grid goes down. That turns it into a place where neighbors can charge phones, keep medicine cold and find shelter.
 
-New Bethel AME Church in Lithonia did this in 2026. Its panels and batteries are expected to cover about 80 percent of the church's yearly energy needs, and help it serve as a resilience hub in severe weather.
+New Bethel AME Church in Lithonia did this in 2026. Its panels and batteries are expected to cover about 80% of the church's yearly energy needs, and help it serve as a resilience hub in severe weather.
 
 Solar panels alone shut off in an outage, to protect the people repairing the lines. You need a battery to keep power on.
 

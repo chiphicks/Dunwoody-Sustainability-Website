@@ -55,17 +55,17 @@ The city usually holds one [electronics event](https://www.dunwoodyga.gov/commun
 
 ## Waste reduction is better than recycling
 
-Recycling is a good thing to do, but the end result may disappoint you. Only about 9 percent of the plastic waste in the U.S. was recycled in 2018, the latest year in the [EPA's national count](https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/plastics-material-specific-data). Plastic bottles and jugs marked #1 or #2 do better, so keep putting those in your cart.
+Recycling is a good thing to do, but the end result may disappoint you. Only about 9% of the plastic waste in the U.S. was recycled in 2018, the latest year in the [EPA's national count](https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/plastics-material-specific-data). Plastic bottles and jugs marked #1 or #2 do better, so keep putting those in your cart.
 
 Other packaging has a [much better chance](https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/containers-and-packaging-product-specific) of being recycled:
 
 | Material | Recycled in the U.S., 2018 |
 | --- | --- |
-| Cardboard boxes | About 97 percent |
-| Steel cans and packaging | About 74 percent |
-| Aluminum drink cans | About 50 percent |
-| Glass bottles and jars | About 31 percent |
-| All plastics | About 9 percent |
+| Cardboard boxes | About 97% |
+| Steel cans and packaging | About 74% |
+| Aluminum drink cans | About 50% |
+| Glass bottles and jars | About 31% |
+| All plastics | About 9% |
 
 There's another reason to use less plastic. Over time it breaks into tiny pieces called microplastics, and we can take them in through food, water and air. Scientists are still learning what that means for our health. The FDA says [current evidence doesn't show a risk](https://www.fda.gov/food/environmental-contaminants-food/microplastics-and-nanoplastics-foods) at the levels found in food. If you'd like to cut back, a few [easy habits](https://health.osu.edu/health/general-health/reducing-microplastics-better-health) help, like not heating food in plastic and carrying a metal water bottle.
 

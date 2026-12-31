@@ -7,6 +7,7 @@ Never invent an event, business, law, grant, date or quote. If it can't be confi
 - `id`: lowercase letters, numbers and dashes, never reused.
 - `status`: `verified` or `placeholder`.
 - `title` and `summary`: plain language, one or two sentences. Put `\n` in a title to start a new line on its card.
+- Percentages use the sign: `70%`, not "70 percent". For a range, `16% to 25%`. Keep the published wording in an official title, such as a law or an article.
 
 A verified item in any list except articles, links, the gallery and guides also needs:
 
