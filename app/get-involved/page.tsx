@@ -16,9 +16,9 @@ export default function GetInvolved() {
       <div className="wrap section">
         <section>
           <h2>Volunteer &amp; Advocacy Opportunities</h2>
-          <p>Each name links to the organizer&apos;s own page.</p>
           <p>
-            Want something on the calendar? <Link href="/events">See Events</Link>
+            Get involved and take action with sustainably-minded organizations. Specific events can be found{" "}
+            <Link href="/events">here</Link>.
           </p>
           <ul className="cards">
             {allGroups.map((group) => (
