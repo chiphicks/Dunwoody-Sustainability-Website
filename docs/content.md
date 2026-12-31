@@ -22,7 +22,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 | `events.json` | `start`, `city`, `place`, `organizer` | `end` |
 | `programs.json` | `level`, `kind`, `state`, `appliesTo` | `deadline` |
 | `shops.json` | `category`, `city`, `address`, `website` | `address` for solar, lawn care and pickup services, which come to you; `links`, `logo`, `facebook`, `instagram` |
-| `groups.json` | `signUpUrl` | `city` (leave it out when the title already says it), `logo`, `linkText`, `facebook`, `instagram` |
+| `groups.json` | `signUpUrl` | `city` (leave it out when the title already says it), `links`, `logo`, `facebook`, `instagram` |
 | `links.json` | `page`, `url`, `lastChecked` (no `sourceUrl`) | `logo`, `facebook`, `instagram`, `linkedin` |
 | `articles.json` | `publication`, `published`, `region`, `url`, `lastChecked` (no `sourceUrl`) | `topic` (required outside Dunwoody) |
 | `gallery.json` | `file`, `alt`, `permission` | `title`, `links`, `credit`, `featured` |
@@ -42,9 +42,9 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 - **`topic`**: the Learn article an `atlanta-and-beyond` story goes with: native-plants (includes trees), composting, recycling, energy-efficiency, electric-vehicles or solar (includes batteries). A topic with no stories doesn't show.
 - **`facebook`**, **`instagram`** and **`linkedin`**: only accounts the organization links to from its own site. A store run by a larger organization can use that organization's accounts.
 - **`logo`**: a file in `public/logos`, taken from the group's own site, or our own drawing. Read the site's terms first and leave the logo out if they don't allow it. The Dunwoody Nature Center's terms need the center's permission, which the site owner got for its logo in December 2026. The Dunwoody Garden Club, Drawdown Georgia, Ark Coffeehaus, Joyful Jarra and Shades of Green Permaculture also gave permission for theirs. The University of Georgia, Georgia Tech, Yale and EVHybridNoire limit the use of theirs, so ask them first.
-- **`linkText`**: what the link says, when "Visit" plus the title doesn't read well.
+- **`signUpUrl`**: the group's own page. On Get Involved the name links to it, and `sourceUrl` isn't shown.
 - **`title`** in the gallery is the caption. Leave it out to show a caption placeholder.
-- **`links`** turns words in a gallery caption or a business's summary into links: a list of `text` (copied exactly from the caption or summary) and `url`. On Green Businesses the name links to `website`, and `sourceUrl` isn't shown. Use the person's or group's own site.
+- **`links`** turns words in a gallery caption or a business's or group's summary into links: a list of `text` (copied exactly from the caption or summary) and `url`. On Green Businesses the name links to `website`, and `sourceUrl` isn't shown. Use the person's or group's own site.
 - **`featured`** (`true`) puts a gallery photo in the top row, where all photos share one height, so wide ones show larger and tall ones smaller. Keep it to two.
 - **`alt`** describes the photo for people who can't see it. Don't name anyone unless they agreed.
 - **Photo files** are public as soon as they reach GitHub. Get permission and remove location data first.

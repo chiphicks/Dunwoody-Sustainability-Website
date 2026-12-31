@@ -72,7 +72,6 @@
     "city": "Decatur",
     "logo": "gipl.webp",
     "signUpUrl": "https://gipl.org/green-team",
-    "linkText": "Visit GIPL's Green Team page",
     "facebook": "https://www.facebook.com/GeorgiaIPL",
     "instagram": "https://www.instagram.com/GeorgiaIPL/",
     "sourceUrl": "https://gipl.org/green-team",
@@ -117,9 +116,14 @@
     "status": "verified",
     "title": "Georgia Public Service Commission",
     "summary": "Your voice matters here. Five commissioners, elected statewide, decide how much Georgia Power can charge. If you're concerned about data centers and rising power bills, this is the group to lobby for positive change. You don't have to be an expert. Send a comment online, or sign up to speak during the first hour of any hearing day in Atlanta. You can also watch the meetings live online.",
-    "signUpUrl": "https://psc.ga.gov/public-comments/",
-    "linkText": "Send the commission a comment",
+    "signUpUrl": "https://psc.ga.gov/about-the-psc/",
     "sourceUrl": "https://psc.ga.gov/about-the-psc/",
-    "lastChecked": "2026-12-29"
+    "lastChecked": "2026-12-29",
+    "links": [
+      {
+        "text": "Send a comment online",
+        "url": "https://psc.ga.gov/public-comments/"
+      }
+    ]
   }
 ]
