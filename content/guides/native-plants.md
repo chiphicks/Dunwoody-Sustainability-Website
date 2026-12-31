@@ -1,4 +1,4 @@
-Native plants took root here long before our neighborhoods did. They provide native insects, birds and other wildlife with the food and shelter they need. Once established, plants suited to their location need less maintenance than a traditional lawn, so you can avoid fossil fuel-burning lawn equipment. You also get a more resilient landscape, cleaner air and quieter weekends.
+Native plants took root here long before our neighborhoods did. They provide native insects, birds and other wildlife with the food and shelter they need. Once established, plants suited to their location need less maintenance than a traditional lawn and you can avoid fossil fuel-burning lawn equipment. The result is a more resilient landscape suited for the climate that benefits the entire ecosystem.
 
 You don't have to redo your whole yard. Converting even one small section to native plants helps, and when many neighbors do the same, together we make a big difference for our planet.
 

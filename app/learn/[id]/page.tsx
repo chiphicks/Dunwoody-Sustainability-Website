@@ -28,6 +28,8 @@ export default async function GuidePage({ params }: PageProps<"/learn/[id]">) {
   const guide = allGuides.find((item) => item.id === id);
   if (!guide) notFound();
   const text = await guideText(id);
+  // The opening is everything above the first heading. It's larger and as wide as the page.
+  const [opening] = text.split(/^## /m, 1);
   const links = linksFor(id);
 
   return (
@@ -40,11 +42,14 @@ export default async function GuidePage({ params }: PageProps<"/learn/[id]">) {
           {guide.status === "placeholder" && (
             <p className="placeholder-tag">Placeholder, guide not written yet</p>
           )}
+          <div className="opening">
+            <Markdown components={{ a: ContentLink }}>{opening}</Markdown>
+          </div>
           <Markdown
             remarkPlugins={[remarkGfm]}
             components={{ a: ContentLink, h2: ({ children }) => <h2 id={slug(String(children))}>{children}</h2> }}
           >
-            {text}
+            {text.slice(opening.length)}
           </Markdown>
           {links.length > 0 && (
             <section>

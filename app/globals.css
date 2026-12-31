@@ -382,8 +382,10 @@ ul { padding-left: 1.2rem; }
 .follow { margin-top: 3.5rem; }
 
 /* Learn articles */
-article.prose { max-width: 54rem; }
+article.prose > :not(:where(.opening)) { max-width: 54rem; }
+article.prose > p { max-width: 65ch; }
 article.prose > :first-child { margin-top: 0; }
+.opening p { max-width: none; margin-bottom: 0.8rem; font-size: 1.2rem; }
 .prose .cards li { max-width: none; margin-bottom: 0; }
 .prose h2, .section > section { scroll-margin-top: 1.5rem; }
 
