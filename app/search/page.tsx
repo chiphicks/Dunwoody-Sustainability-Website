@@ -83,7 +83,7 @@ async function allEntries(): Promise<Entry[]> {
       href: `/${GUIDE_IDS.has(link.page) ? "learn/" : ""}${link.page}#${link.id}`,
       title: link.title,
       summary: link.summary,
-      label: link.page === "policy-and-grants" ? "Government office" : "Who else to follow",
+      label: { "policy-and-grants": "Government office", "news-and-stories": "Local news" }[link.page] ?? "Who else to follow",
       text: `link ${link.page === "policy-and-grants" ? "government" : "group resource"} ${link.summary}`,
       placeholder: link.status === "placeholder",
     })),

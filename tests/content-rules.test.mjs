@@ -97,6 +97,7 @@ test("only businesses that come to you can leave out the address", () => {
 test("links need a web address, and social links go to the right site", () => {
   const link = { id: "l", status: "verified", title: "L", summary: "L", page: "learn", url: "https://example.com", lastChecked: event.lastChecked };
   assert.equal(check("links", { ...link, facebook: "https://www.facebook.com/example" }), "");
+  assert.equal(check("links", { ...link, x: "https://x.com/example", youtube: "https://www.youtube.com/@example" }), "");
   assert.match(check("links", { ...link, url: undefined }), /missing url/);
   assert.match(check("links", { ...link, instagram: "https://www.facebook.com/example" }), /doesn't go to www.instagram.com/);
 });
@@ -107,6 +108,8 @@ test("articles need a publication and a date that isn't in the future", () => {
     published: "2027-04-09", region: "dunwoody", url: "https://example.com/article", lastChecked: "2027-04-09",
   };
   assert.equal(check("articles", article), "");
+  assert.equal(check("articles", { ...article, region: "dunwoody", column: "crier-letters" }), "");
+  assert.match(check("articles", { ...article, column: "crier-letters", region: "atlanta-and-beyond" }), /region must be dunwoody/);
   assert.match(check("articles", { ...article, publication: "" }), /missing publication/);
   assert.match(check("articles", { ...article, published: "2027-04-11" }), /published date in the future/);
   assert.match(check("articles", { ...article, region: "mars" }), /Use one of/);

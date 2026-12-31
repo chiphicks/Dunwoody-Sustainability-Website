@@ -236,5 +236,18 @@
     "facebook": "https://www.facebook.com/cityofatlanta/",
     "instagram": "https://www.instagram.com/cityofatlantaga/",
     "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "aha-connection",
+    "status": "verified",
+    "title": "The Aha! Connection",
+    "summary": "Dunwoody news and events, with a free email newsletter.",
+    "page": "news-and-stories",
+    "url": "https://www.theahaconnection.com/",
+    "facebook": "https://www.facebook.com/theahaconnection/",
+    "instagram": "https://www.instagram.com/theahaconnection/",
+    "x": "https://x.com/ahaconnection",
+    "youtube": "https://www.youtube.com/channel/UCdqoPK6X3PyymXoFiDbHyXQ/",
+    "lastChecked": "2026-12-31"
   }
 ]
