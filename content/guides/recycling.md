@@ -65,10 +65,10 @@ Other packaging has a [much better chance](https://www.epa.gov/facts-and-figures
 | Glass bottles and jars | About 31% |
 | All plastics | About 9% |
 
-There's another reason to use less plastic. Over time it breaks into tiny pieces called microplastics, and we can take them in through food, water and air. Scientists are still learning what that means for our health. If you'd like to cut back, a few [easy habits](https://health.osu.edu/health/general-health/reducing-microplastics-better-health) help, like not heating food in plastic and carrying a metal water bottle.
+There's another reason to use less plastic. Over time it breaks into tiny pieces called microplastics, and we can take them in through food, water and air. Scientists are still learning what that means for our health. To reduce health and environmental risks, here are some easy tips:
 
-Small swaps add up:
-
+- Don't heat food in plastic.
+- Carry a metal water bottle.
 - Look for products packaged in cardboard, metal or glass instead of plastic.
 - Bring your own jars to a nearby [refillery](/local-shops) and fill them again and again.
 - Carry your own bags, and buy secondhand when you can.
