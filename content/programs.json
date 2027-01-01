@@ -66,6 +66,42 @@
     "lastChecked": "2026-12-27"
   },
   {
+    "id": "dekalb-clean-energy-plan",
+    "status": "verified",
+    "title": "DeKalb County 100% Clean Energy and Transportation Transition Plan",
+    "summary": "The county's guide for moving to clean energy. Its goals are 100% renewable electricity for county operations by 2035 and for the whole community by 2045, and for all energy, including transportation, by 2050. County commissioners adopted it in April 2025. Read the full plan (PDF).",
+    "links": [
+      {
+        "text": "full plan (PDF)",
+        "url": "https://freight.cargo.site/m/I2251370993939457493430171811726/DeKalb-Clean-Energy-Transportation-Transition-Plan-with-Appendix---Final.pdf"
+      }
+    ],
+    "level": "local",
+    "kind": "plan",
+    "state": "in effect",
+    "appliesTo": "DeKalb County",
+    "sourceUrl": "https://dekalbcountyga.legistar.com/LegislationDetail.aspx?ID=7268765&GUID=63A1792C-145C-4139-93D2-463045847CCA",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "id": "dekalb-2050-unified-plan",
+    "status": "verified",
+    "title": "DeKalb County 2050 Unified Plan",
+    "summary": "The county's long-range plan for land use and transportation, with guidance on sustainability, walking, biking and transit. The land use part is for areas outside cities like Dunwoody. County commissioners adopted it in November 2022. An update, the 2055 Unified Plan, is expected in late 2027.",
+    "links": [
+      {
+        "text": "2055 Unified Plan",
+        "url": "https://engagedekalb.dekalbcountyga.gov/2055-comp-plan"
+      }
+    ],
+    "level": "local",
+    "kind": "plan",
+    "state": "in effect",
+    "appliesTo": "DeKalb County",
+    "sourceUrl": "https://dekalbcountyga.gov/news/2023-02-03/dekalb-county-adopts-2050-unified-plan",
+    "lastChecked": "2027-01-01"
+  },
+  {
     "id": "georgia-her",
     "status": "verified",
     "title": "Georgia Home Efficiency Rebates (HER)",

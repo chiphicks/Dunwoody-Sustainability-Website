@@ -34,7 +34,12 @@ export default async function PolicyAndGrants() {
           return (
             <section key={level} id={level}>
               <h2>{title}</h2>
-              {level === "national" && <p>Hopefully, more grants and other incentives will be approved in 2027.</p>}
+              {level === "national" && (
+                <p>
+                  Many clean energy grants and other sustainability-related federal incentives were cancelled in 2025
+                  and 2026. Hopefully, this trend will change in 2027.
+                </p>
+              )}
               {programs.length === 0 && <p className="empty">Nothing confirmed here yet.</p>}
               <ul className="cards">
                 {programs.map((program) => {
