@@ -12,9 +12,9 @@ You don't have to cover your roof tomorrow. Asking for a quote, or asking your s
 
 ## Help with energy costs
 
-Sunlight is free, and it doesn't go up in price. A solar system can cut the power you buy for 25 years or more, which helps families, schools and congregations with tight budgets.
+Sunlight is a clean, free source of power. A solar system can be purchased or leased (see options under the [Solar Power Free-Market Financing Act](/policy-and-grants#georgia-solar-financing-act)), and the panels last for 25 years or more. If your roof gets good sunlight and is fairly new, get an estimate from one or more solar companies on these options.
 
-Savings depend on your roof, your bill and how you pay for the system. Get the numbers for your own home before you decide.
+Savings depend on your roof, your bill and how you pay for the system.
 
 ## Stronger communities
 
