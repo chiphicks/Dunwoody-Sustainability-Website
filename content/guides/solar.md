@@ -24,6 +24,12 @@ New Bethel AME Church in Lithonia did this in 2026. Its panels and batteries are
 
 Solar panels alone shut off in an outage, to protect the people repairing the lines. You need a battery to keep power on.
 
+## Help your place of worship go solar
+
+If you want to help your church, synagogue or mosque go solar and keep its lights on in a storm, contact [Georgia Interfaith Power & Light (GIPL)](https://gipl.org/solar) for help. GIPL works with faith communities and religious schools. It can assess your building, bring you proposals from installers it has vetted, and help you look for grants.
+
+Solar lowers a congregation's power bills and its carbon emissions. It also sets an example for the whole neighborhood, and it's a visible way to care for the Earth we share.
+
 ## Myths and facts
 
 **"Hail will destroy the panels."** Panels are covered with tough, industrial-strength glass, and they have survived most hail. Very large hail, over about 1¾ inches, can break them. Kia trusts them: after hail damaged more than 13,000 vehicles at its West Point, Georgia plant in 2023, it put up [canopies topped with solar panels](https://www.vpslp.com/blog/kia-combines-hail-protection-shield-with-solar-panels-at-georgia-assembly-plant/) that protect the cars and make power.
