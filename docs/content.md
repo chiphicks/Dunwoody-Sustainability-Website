@@ -49,7 +49,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 - **`signUpUrl`**: the group's own page. On Get Involved the name links to it, and `sourceUrl` isn't shown.
 - **`title`** in the gallery is the caption. Leave it out to show a caption placeholder.
 - **`links`** turns words in a gallery caption or a summary in `programs.json`, `shops.json`, `groups.json` or `links.json` into links: a list of `text` (copied exactly from the caption or summary) and `url`. On Green Businesses the name links to `website`, and `sourceUrl` isn't shown. Use the person's or group's own site.
-- **Learn articles** (`content/guides`): everything above the first `##` heading is the opening, which shows larger and as wide as the page. Keep it short. A line with only `[[tree-benefits]]` or `[[invasive-plants]]` shows that drawing there, so leave those lines in place.
+- **Learn articles** (`content/guides`): everything above the first `##` heading is the opening, which shows larger and as wide as the page. Keep it short. A line with only `[[tree-benefits]]` or `[[invasive-plants]]` shows that drawing there, so leave those lines in place. In the recycling article, the lines that start with `>` just above the Yes and No list are the green box with the blue cart.
 - **`featured`** (`true`) puts a gallery photo in the top row, where all photos share one height, so wide ones show larger and tall ones smaller. Keep it to two.
 - **`alt`** describes the photo for people who can't see it. Don't name anyone unless they agreed.
 - **Photo files** are public as soon as they reach GitHub. Get permission and remove location data first.

@@ -4,6 +4,10 @@ Recycling works best when the right things go in the cart. In Dunwoody, DeKalb C
 
 DeKalb County collects recycling every week, on your trash day. A 35-gallon cart is free, and a 65-gallon cart costs $28.80 once. [Request a cart](https://dekalbcountyga.gov/departments/public-works/solid-waste-management/recycling-program) online or call 404-294-2900.
 
+> This [short video](https://www.youtube.com/watch?v=wWtDe0DnhXw) has more details about what DeKalb's recycling program accepts and what it doesn't.
+>
+> Empty everything, rinse it if it's dirty, and put it in loose, never in a bag. The wrong items can spoil a whole cart.
+
 | Yes | No |
 | --- | --- |
 | Plastic bottles, jugs and tubs marked #1 or #2 | Plastics #3 to #7 |
@@ -11,8 +15,6 @@ DeKalb County collects recycling every week, on your trash day. A 35-gallon cart
 | Newspaper, magazines, mail, office paper | Shredded paper |
 | Frozen food boxes, food and drink cartons | Glass |
 | Metal and aluminum cans | Styrofoam, batteries, electronics |
-
-Empty everything, rinse it if it's dirty, and put it in loose, never in a bag. The wrong items can spoil a whole cart. This [short video](https://www.youtube.com/watch?v=wWtDe0DnhXw) has more details about what DeKalb's recycling program accepts and what it doesn't.
 
 ## Where to take the hard stuff
 

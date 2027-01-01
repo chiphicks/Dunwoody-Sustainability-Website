@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { BandArt } from "@/components/band-art";
+import { CartTip } from "@/components/cart-tip";
 import { LinkCards } from "@/components/link-cards";
 import { InvasivePlants } from "@/components/invasive-plants";
 import { TreeBenefits } from "@/components/tree-benefits";
@@ -65,7 +66,12 @@ export default async function GuidePage({ params }: PageProps<"/learn/[id]">) {
                 <Markdown
                   key={i}
                   remarkPlugins={[remarkGfm]}
-                  components={{ a: ContentLink, h2: ({ children }) => <h2 id={slug(String(children))}>{children}</h2> }}
+                  components={{
+                    a: ContentLink,
+                    h2: ({ children }) => <h2 id={slug(String(children))}>{children}</h2>,
+                    // Text marked with > in the recycling guide goes in the box with the blue cart.
+                    ...(id === "recycling" && { blockquote: ({ children }) => <CartTip>{children}</CartTip> }),
+                  }}
                 >
                   {part}
                 </Markdown>
