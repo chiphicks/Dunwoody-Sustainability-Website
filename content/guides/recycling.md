@@ -35,7 +35,7 @@ Empty everything, rinse it if it's dirty, and put it in loose, never in a bag. T
 
 Home Depot and Staples run these programs across their stores. Call yours before a special trip.
 
-## The places
+## Recycling Facilities and Events
 
 **CHaRM, the Center for Hard to Recycle Materials**
 
