@@ -1,4 +1,4 @@
-Recycling works best when the right things go in the cart. In Dunwoody, DeKalb County collects recycling, and some of the harder items have a home nearby too. You don't need to learn it all at once. Pick one thing you usually throw away and find its place below.
+Recycling works best when the right things go in the cart. In Dunwoody, DeKalb County collects recycling, and some of the harder items have a home nearby too.
 
 ## What goes in your blue rollaway curbside cart
 
