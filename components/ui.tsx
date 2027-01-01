@@ -64,16 +64,6 @@ export function LinkedText({ text, links = [] }: { text: string; links?: TextLin
   );
 }
 
-/** Links to the page that confirms a listing. */
-export function Source({ url }: { url?: string }) {
-  if (!url) return null;
-  return (
-    <p className="source">
-      <ContentLink href={url}>Source: {new URL(url).hostname.replace(/^www\./, "")}</ContentLink>
-    </p>
-  );
-}
-
 /** One line for the bottom of a page. It gives the oldest date, so it is true for every item shown. */
 export function LastChecked({ items }: { items: { lastChecked?: string }[] }) {
   const dates = items.flatMap(({ lastChecked }) => lastChecked ?? []).sort();

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { connection } from "next/server";
 import { BandArt } from "@/components/band-art";
 import { LinkCards } from "@/components/link-cards";
-import { Item, LastChecked, PageHeader, Source } from "@/components/ui";
+import { Item, LastChecked, PageHeader } from "@/components/ui";
 import { allPrograms, linksFor } from "@/lib/content";
 import { todayInDunwoody } from "@/lib/content-rules.mjs";
 import { formatDate } from "@/lib/dates";
@@ -43,17 +43,16 @@ export default async function PolicyAndGrants() {
                       key={program.id}
                       id={program.id}
                       title={program.title}
+                      href={program.sourceUrl}
                       placeholder={program.status === "placeholder"}
                     >
                       <p>{program.summary}</p>
-                      {program.appliesTo && <p>Who it applies to: {program.appliesTo}</p>}
                       {program.deadline && (
                         <p>
                           Deadline: <time dateTime={program.deadline}>{formatDate(program.deadline)}</time>
                           {closed && " (passed)"}
                         </p>
                       )}
-                      <Source url={program.sourceUrl} />
                     </Item>
                   );
                 })}

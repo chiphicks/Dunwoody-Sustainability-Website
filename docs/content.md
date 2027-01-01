@@ -34,6 +34,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 - **`level`**: local, state, national.
 - **`kind`**: grant, incentive, regulation, plan.
 - **`state`**: open, limited, closed (may reopen), ended, in effect, proposed. The page doesn't show `kind` or `state` (only search does), so the summary has to say when a program is limited, closed, ended or only proposed.
+- **`appliesTo`**: who can use a program or must follow a rule. Only search uses it, so the summary has to say anything a reader needs to know, such as a limit to some counties. On Policy & Grants the name links to `sourceUrl`.
 - **`category`**: food and beverage (includes grocery stores and farmers markets), lawn care (includes regenerative landscaping), native plant nurseries, pickup services (compost and recycling picked up at home), refillery, secondhand or solar for businesses.
 - **Farmers markets**: give the days, hours and season in the summary, and update the season dates when the market posts new ones.
 - **`address`** for a business: the street address only, with no suite or unit number. The page shows it before the city.
