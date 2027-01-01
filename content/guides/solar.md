@@ -48,7 +48,7 @@ Solar lowers a congregation's power bills and its carbon emissions. It also sets
 6. **Read the contract slowly.** Ask about the interest rate, liens on your home, and what happens if you sell. Walk away from anyone who promises free solar or rushes you.
 7. **Get the permit.** Dunwoody requires a [permit for rooftop solar](/policy-and-grants#dunwoody-solar-permit). Check your homeowners association's rules too.
 
-The [federal tax credit for home solar](/policy-and-grants#federal-solar-credit) ended for spending after 2025, so be careful with ads that still promise it.
+The [federal tax credit for home solar](https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb) ended for spending after 2025, so be careful with ads that still promise it.
 
 ## Read more
 

@@ -317,6 +317,8 @@ ul { padding-left: 1.2rem; }
 
 .cards { list-style: none; padding: 0; margin: 1.25rem 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr)); gap: 1.25rem; }
 .cards .item { display: flex; flex-direction: column; padding: 1.4rem 1.5rem; border: 1px solid var(--line); border-radius: 10px; }
+#national .cards .item:only-child { grid-column: 1 / -1; }
+#national .cards .item:only-child p { max-width: none; }
 .cards .item:target { box-shadow: 0 0 0 3px var(--susan); }
 .coming-up .cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
 .item-head { display: flex; gap: 1rem; align-items: flex-start; }

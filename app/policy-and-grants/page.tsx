@@ -34,6 +34,7 @@ export default async function PolicyAndGrants() {
           return (
             <section key={level} id={level}>
               <h2>{title}</h2>
+              {level === "national" && <p>Hopefully, more grants and other incentives will be approved in 2027.</p>}
               {programs.length === 0 && <p className="empty">Nothing confirmed here yet.</p>}
               <ul className="cards">
                 {programs.map((program) => {

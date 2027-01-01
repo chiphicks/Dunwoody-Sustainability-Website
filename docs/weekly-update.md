@@ -8,7 +8,7 @@ Instructions for the scheduled Claude Code task. Follow [content.md](content.md)
     - The business has a `bCorpUrl`: open it. If the page is gone or no longer says it is certified, remove `bCorpUrl` and say so in the summary.
     - Details changed: correct the item and set `lastChecked` to today.
     - The page won't open or no longer mentions it: leave the item and its `lastChecked` alone, and report it.
-3. Remove events that ended more than 30 days ago.
+3. Remove events that ended more than 30 days ago, and national programs that have expired. Fix any link to a program you remove. In a new year, check the line under National programs in `app/policy-and-grants/page.tsx`, which names the year.
 4. Look for new events and programs, Dunwoody first. Add only what an official or organizer page confirms, including the year. A search result or saved copy is not enough. The site shows each event from two months before its first day, so add later ones too and don't remove them for being months away.
     - Add an event only if it is within about a 90-minute drive of Dunwoody. Online events are fine.
     - Check [Atlanta Climate Week](https://atlantacw.org/) for its next dates.

@@ -162,51 +162,16 @@
     "lastChecked": "2026-12-27"
   },
   {
-    "id": "federal-solar-credit",
+    "id": "federal-business-solar-credit",
     "status": "verified",
-    "title": "Federal home solar tax credit (25D)",
-    "summary": "This credit has ended. It covered 30% of the cost of home solar and other clean energy equipment, and isn't available for spending after December 31, 2025.",
+    "title": "Federal solar tax credit for businesses (48E)",
+    "summary": "A tax credit that can be worth 30% or more of the cost of a solar system for a business. New projects must be installed and in service, meaning up and running, by the end of 2027. Tax-exempt groups, such as places of worship, may be able to get it as a payment. Talk with a tax professional before you sign a contract.",
     "level": "national",
     "kind": "incentive",
-    "state": "ended",
-    "appliesTo": "Homeowners",
-    "sourceUrl": "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
-    "lastChecked": "2026-12-27"
-  },
-  {
-    "id": "federal-home-improvement-credit",
-    "status": "verified",
-    "title": "Federal home energy improvement credit (25C)",
-    "summary": "This credit has ended. It isn't available for anything placed in service after December 31, 2025.",
-    "level": "national",
-    "kind": "incentive",
-    "state": "ended",
-    "appliesTo": "Homeowners",
-    "sourceUrl": "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
-    "lastChecked": "2026-12-27"
-  },
-  {
-    "id": "federal-ev-credits",
-    "status": "verified",
-    "title": "Federal electric vehicle tax credits (30D and 25E)",
-    "summary": "These credits for new and used clean vehicles have ended. They aren't available for vehicles acquired after September 30, 2025.",
-    "level": "national",
-    "kind": "incentive",
-    "state": "ended",
-    "appliesTo": "Vehicle buyers",
-    "sourceUrl": "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
-    "lastChecked": "2026-12-27"
-  },
-  {
-    "id": "federal-ev-charger-credit",
-    "status": "verified",
-    "title": "Federal EV charger tax credit (30C)",
-    "summary": "This credit has ended. It isn't available for charging equipment placed in service after June 30, 2026.",
-    "level": "national",
-    "kind": "incentive",
-    "state": "ended",
-    "appliesTo": "People and businesses that installed chargers",
-    "sourceUrl": "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
-    "lastChecked": "2026-12-27"
+    "state": "open",
+    "deadline": "2027-12-31",
+    "appliesTo": "Businesses and tax-exempt organizations that install solar",
+    "sourceUrl": "https://www.irs.gov/pub/irs-drop/n-25-42.pdf",
+    "lastChecked": "2027-01-01"
   }
 ]

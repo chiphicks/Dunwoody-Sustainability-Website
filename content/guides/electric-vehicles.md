@@ -34,4 +34,4 @@ Before you buy, ask for a battery health report, how much warranty is left and w
 ## Incentives
 
 - [Georgia Power](/policy-and-grants#georgia-power-ev-charger) offers up to $300 toward a Level 2 home charger while funds last.
-- Federal tax credits for [new and used electric cars](/policy-and-grants#federal-ev-credits) and [home chargers](/policy-and-grants#federal-ev-charger-credit) have ended. Dealers and carmakers may still offer their own deals.
+- Federal tax credits for new and used electric cars and home chargers [have ended](https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb). Dealers and carmakers may still offer their own deals.
