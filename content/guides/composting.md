@@ -1,6 +1,4 @@
-Food buried in a landfill gives off methane, a powerful greenhouse gas. The EPA estimates that food waste causes 58% of the methane that escapes from city landfills. Composting keeps food out of the landfill and turns it into something your garden can use.
-
-Every banana peel counts. Start with coffee grounds and vegetable scraps, and build from there.
+Food buried in a landfill gives off methane, a powerful greenhouse gas. The EPA estimates that food waste causes 58% of the methane that escapes from city landfills. Composting keeps food out of the landfill and turns it into something your garden can use. Every banana peel counts. Start with coffee grounds and vegetable scraps, and build from there.
 
 ## Have it picked up
 
