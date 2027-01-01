@@ -9,7 +9,7 @@ Instructions for the scheduled Claude Code task. Follow [content.md](content.md)
     - Details changed: correct the item and set `lastChecked` to today.
     - The page won't open or no longer mentions it: leave the item and its `lastChecked` alone, and report it.
 3. Remove events that ended more than 30 days ago.
-4. Look for new events and programs, Dunwoody first. Add only what an official or organizer page confirms, including the year. A search result or saved copy is not enough. The site shows each event from two months before its first day, so add later ones too and don't remove them for being far away.
+4. Look for new events and programs, Dunwoody first. Add only what an official or organizer page confirms, including the year. A search result or saved copy is not enough. The site shows each event from two months before its first day, so add later ones too and don't remove them for being months away.
     - Add an event only if it is within about a 90-minute drive of Dunwoody. Online events are fine.
     - Check [Atlanta Climate Week](https://atlantacw.org/) for its next dates.
 5. Look for new sustainability articles for `articles.json`, Dunwoody first, then metro Atlanta and beyond, with a mix of the Learn topics. Open each one to confirm its headline, publication and date. Skip opinion pieces, ads and election coverage. Don't add to or remove from the box of letters and AHA Connection articles (items with a `column`), because the site owner chooses those. Add no more than three a week, and suggest removing any that are out of date.
