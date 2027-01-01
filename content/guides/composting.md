@@ -1,18 +1,5 @@
 Food buried in a landfill gives off methane, a powerful greenhouse gas. The EPA estimates that food waste causes 58% of the methane that escapes from city landfills. Composting keeps food out of the landfill and turns it into something your garden can use. Every banana peel counts. Start with coffee grounds and vegetable scraps, and build from there.
 
-## Have it picked up
-
-[CompostNow](https://www.compostnow.org/services/for-your-home) collects food scraps from homes and businesses in the Atlanta area, including Dunwoody.
-
-- You get a bin, and they swap it for a clean one every week or every other week.
-- It takes things a backyard pile can't, including meat, dairy and small bones.
-- Home plans start at $29 a month, and the first two pickups are free.
-- Homes get an update on their impact after every pickup. Businesses get monthly reports.
-
-This also works for apartments, workplaces and congregations.
-
-We hope Dunwoody can form a partnership with CompostNow in the near future, similar to the [City of Chamblee's curbside program](https://www.compostnow.org/community-programs/chamblee-compost-service), which cuts the monthly fee for residents to just $19, plus a one-time $19 setup fee!
-
 ## Do it in your backyard
 
 You need a small patch of ground, or a lidded bin.
@@ -40,3 +27,16 @@ A bin of red wiggler worms can live indoors, at 59 to 77 degrees, and turn food 
 - Use a bin with a lid and no gaps wider than a quarter inch.
 
 The EPA's [guide to composting at home](https://www.epa.gov/recycle/composting-home) walks through every step.
+
+## Have it picked up
+
+[CompostNow](https://www.compostnow.org/services/for-your-home) collects food scraps from homes and businesses in the Atlanta area, including Dunwoody.
+
+- You get a bin, and they swap it for a clean one every week or every other week.
+- It takes things a backyard pile can't, including meat, dairy and small bones.
+- Home plans start at $29 a month, and the first two pickups are free.
+- Homes get an update on their impact after every pickup. Businesses get monthly reports.
+
+This also works for apartments, workplaces and congregations.
+
+We hope Dunwoody can form a partnership with CompostNow in the near future, similar to the [City of Chamblee's curbside program](https://www.compostnow.org/community-programs/chamblee-compost-service), which cuts the monthly fee for residents to just $19, plus a one-time $19 setup fee!
