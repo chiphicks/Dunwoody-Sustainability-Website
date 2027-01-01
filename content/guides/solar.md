@@ -41,7 +41,7 @@ Solar lowers a congregation's power bills and its carbon emissions. It also sets
 ## If you're thinking about solar at home
 
 1. **Save energy first.** A [more efficient home](/learn/energy-efficiency) needs a smaller system.
-2. **Check your roof.** Look at its age, its shade and how much sun it gets. If it needs replacing soon, do both jobs together.
+2. **Check your roof.** Look at its age, its shade and how much sun it gets. If it needs replacing soon, installing solar panels on a new roof makes good sense. Be sure to tell your roof installer of any solar plans so they can make any helpful accommodations.
 3. **Get several bids.** Compare system size, expected output, full cost and warranties. Our list of [solar companies](/local-shops#better-tomorrow-solar) is a place to start.
 4. **Compare ways to pay.** You can buy, borrow, lease, or pay only for the power the panels make. A [2015 Georgia law](/policy-and-grants#georgia-solar-financing-act) allows the last two, which can remove most of the upfront cost. The full text is in the [Georgia Code](https://law.justia.com/codes/georgia/2024/title-46/chapter-3/article-1/part-4/section-46-3-61/).
 5. **Ask how extra power is credited.** Georgia Power pays less for power you send to the grid than you pay to buy it, so using your own solar during the day saves the most.
