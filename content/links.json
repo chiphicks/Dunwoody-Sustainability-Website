@@ -121,6 +121,18 @@
     "lastChecked": "2026-12-27"
   },
   {
+    "id": "georgia-native-plant-society",
+    "status": "verified",
+    "title": "Georgia Native Plant Society",
+    "summary": "A wealth of information on native plants, plus frequent plant walks, called rambles, in area parks. See the calendar for dates.",
+    "page": "native-plants",
+    "url": "https://gnps.org/",
+    "links": [{ "text": "calendar", "url": "https://gnps.org/calendar/" }],
+    "facebook": "https://www.facebook.com/GeorgiaNativePlant/",
+    "instagram": "https://www.instagram.com/georgianativeplantsociety/",
+    "lastChecked": "2027-01-01"
+  },
+  {
     "id": "kendeda-building",
     "status": "verified",
     "title": "The Kendeda Building at Georgia Tech",

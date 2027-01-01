@@ -64,8 +64,3 @@ English ivy and nandina are both very common in Dunwoody. Nandina's red berries 
 ## Plant a garden at your place of worship
 
 If you want to help your church, synagogue or mosque develop a native plant garden, contact [Georgia Interfaith Power and Light (GIPL)](https://gipl.org/rewilding) for help. A native plant or pollinator garden is a meaningful way for a congregation to care for local wildlife and prepare its grounds for a changing climate.
-
-## Learn more and find plants
-
-- The [Georgia Native Plant Society](https://gnps.org) has a wealth of information and frequent plant walks, called rambles, in area parks. Board Chair Michael Cowan leads them himself. Dates are on its [calendar](https://gnps.org/calendar/).
-- [Cottage Garden Natives](/local-shops#cottage-garden-natives) in Lithonia grows plants native to the Georgia Piedmont and the Southeast.

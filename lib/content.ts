@@ -31,7 +31,7 @@ export type Program = Base & Sourced & {
 };
 export type Shop = Base & Sourced & { category: string; city?: string; address?: string; website?: string; links?: TextLink[]; logo?: string; bCorpUrl?: string } & Social;
 export type Group = Base & Sourced & { city?: string; logo?: string; signUpUrl?: string; links?: TextLink[] } & Social;
-export type PageLink = Base & Social & { page: string; logo?: string; url?: string; lastChecked?: string };
+export type PageLink = Base & Social & { page: string; links?: TextLink[]; logo?: string; url?: string; lastChecked?: string };
 export type Article = Base & { publication?: string; published?: string; region: string; topic?: string; column?: "crier-letters" | "aha-connection"; url?: string; lastChecked?: string };
 /** Words in a caption or summary that link to a website. */
 export type TextLink = { text: string; url: string };
