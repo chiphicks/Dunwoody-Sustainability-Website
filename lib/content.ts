@@ -70,6 +70,9 @@ export function areaOf(city: string) {
   return Object.keys(site.cities).find((area) => site.cities[area].includes(city));
 }
 
+/** A line with just a name in double brackets, such as [[tree-benefits]], shows that picture there in a guide. */
+export const PICTURE = /^\[\[([a-z-]+)\]\]$/m;
+
 export function guideText(id: string) {
   return readFile(path.join(process.cwd(), "content", "guides", `${id}.md`), "utf8");
 }

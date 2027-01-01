@@ -34,16 +34,32 @@ A traditional manicured lawn does very little for wildlife. Rewilding means givi
 
 ## Look after your trees
 
-Mature trees shade us, clean the air and soak up stormwater. Native oaks alone feed more than 940 kinds of caterpillars across the country, and one brood of chickadees can need 6,000 to 9,000 caterpillars.
+Mature trees shade us, clean the air and soak up stormwater. Native trees also feed local wildlife. For example, native oaks alone feed more than 940 kinds of caterpillars across the country, and one brood of chickadees can need 6,000 to 9,000 caterpillars.
+
+[[tree-benefits]]
+
+Other native trees that do a lot for wildlife around Atlanta:
+
+- **Black cherry:** Cherries and their relatives feed more than 400 kinds of caterpillars. Birds eat the fruit.
+- **Blackgum:** Its flowers feed native bees, and its fruit feeds birds.
+- **River birch:** Insects shelter in its peeling bark, and hummingbirds sip its sap.
+- **Downy serviceberry:** It blooms in early spring, when pollinators need it, and its berries feed birds.
+- **Eastern redcedar:** It's evergreen, so it shelters birds all year.
+
+To keep your trees healthy:
 
 - Prune shade trees in winter. Take out dead, diseased, dying or damaged wood first, and don't remove too much at once. Call a Certified Arborist for an assessment.
 - Spread mulch 3 to 4 inches deep, and keep it away from the trunk.
 - Water mature trees deeply after two to four weeks without normal rain.
 - Before removing a tree, read [Dunwoody's tree rules](/policy-and-grants#dunwoody-tree-rules).
 
-## Plants to remove first
+## Remove invasive plants first
 
-Privet, English ivy, Chinese and Japanese wisteria, Japanese honeysuckle, kudzu and Bradford pear are among the invasive plants found in DeKalb County.
+[[invasive-plants]]
+
+Invasive plants spread fast and choke out the good natives. They take the light, water and space that native plants need, and vines such as kudzu and English ivy can smother or weaken whole trees.
+
+English ivy and nandina are both very common in Dunwoody. Nandina's red berries look cheerful, but they can poison the birds that eat them. Privet, Chinese and Japanese wisteria, Japanese honeysuckle, kudzu and Bradford pear are also among the invasive plants found in DeKalb County.
 
 ## Plant a garden at your place of worship
 

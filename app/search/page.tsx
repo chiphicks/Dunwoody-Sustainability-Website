@@ -3,7 +3,7 @@ import Link from "next/link";
 import { BandArt } from "@/components/band-art";
 import { SearchBox } from "@/components/search";
 import { PageHeader, PlaceholderTag } from "@/components/ui";
-import { aboutText, allArticles, allEvents, allGroups, allGuides, allLinks, allPrograms, allShops, guideText, site } from "@/lib/content";
+import { aboutText, allArticles, allEvents, allGroups, allGuides, allLinks, allPrograms, allShops, guideText, PICTURE, site } from "@/lib/content";
 import { upcoming } from "@/lib/content-rules.mjs";
 import { formatDate, formatWhen } from "@/lib/dates";
 import { search } from "@/lib/search.mjs";
@@ -28,7 +28,7 @@ async function allEntries(): Promise<Entry[]> {
   const guides = await Promise.all(
     allGuides.map(async (guide) => ({
       ...guide,
-      text: guide.status === "verified" ? await guideText(guide.id) : "",
+      text: guide.status === "verified" ? (await guideText(guide.id)).replace(new RegExp(PICTURE, "gm"), "") : "",
     })),
   );
   const pages = [
