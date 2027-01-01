@@ -1,4 +1,4 @@
-Recycling works best when the right things go in the cart. In Dunwoody, DeKalb County collects recycling, and some of the harder items have a home nearby too.
+Recycling works best when the right things go in the cart. In Dunwoody, DeKalb County collects recycling, and some of the harder items have a home nearby too. Notably, the [Center for Hard to Recycle Materials (CHaRM)](https://livethrive.org/charm/) has two locations, one in DeKalb and one in Atlanta, that take a wide variety of materials.
 
 ## What goes in your blue rollaway curbside cart
 
@@ -41,7 +41,7 @@ Home Depot and Staples run these programs across their stores. Call yours before
 
 - 1225 Columbia Drive, Decatur: Wednesday 9 a.m. to 2 p.m., Saturday 8 a.m. to 2 p.m.
 - 1110 Hill Street SE, Atlanta: Tuesday and Thursday 9 a.m. to 2 p.m., Saturday 8 a.m. to 2 p.m.
-- [Book an appointment](https://livethrive.org/charm/book-an-appointment/) first. They don't take cash.
+- [Book an appointment](https://livethrive.org/charm/book-an-appointment/) first.
 - Both sites take Christmas trees after the holidays.
 
 **[Morgan Falls Recycling Center](https://keepnorthfultonbeautiful.org/what-we-do-%26-dont-accept), run by [Keep North Fulton Beautiful](https://keepnorthfultonbeautiful.org/)**
