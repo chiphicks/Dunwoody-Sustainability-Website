@@ -1,4 +1,4 @@
-Electric vehicles have come a long way in a few years. They go farther, their batteries last, and many more used ones are for sale. If a car is part of your life, making your next one electric is a big step. If you aren't ready, driving a little less helps too.
+Electric vehicles (EVs) have come a long way in recent years. Manufacturers offer more options and many used EVs are available on the market. Also, EV batteries generally last longer and charging stations are becoming more prevalent around Georgia. If a car is part of your life, making your next one electric is a big step. If you aren't ready, driving a little less helps too.
 
 ## They go farther now
 
