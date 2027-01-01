@@ -47,7 +47,7 @@ export default async function Events({ searchParams }: PageProps<"/events">) {
         {AREAS.filter((name) => !selected || name === selected).map((name) => (
           <section key={name}>
             <h2>{areaName(name)}</h2>
-            {name === "Nearby" && <p>{site.cities.Nearby.join(", ")}</p>}
+            {name === "Nearby" && <p className="one-line">{site.cities.Nearby.join(", ")}</p>}
             {name === "Elsewhere" && <p>Includes online events</p>}
             <EventList events={shown.filter((event) => areaOf(event.city) === name)} />
           </section>
