@@ -33,6 +33,14 @@ Georgia Power customers can book a [free in-home energy audit](https://www.georg
 
 Check each program before you start work, because amounts and rules change.
 
+## Help your place of worship save energy
+
+Homes and other buildings produced about 30% of Georgia's greenhouse gas emissions in 2017. That's why [Drawdown Georgia](https://www.drawdownga.org/solutions/buildings-materials/) counts retrofits, which means upgrading the buildings we already have, among its climate solutions. For a congregation, they're also one of the easier places to start.
+
+If you want to help your church, synagogue or mosque use less energy, contact [Georgia Interfaith Power & Light (GIPL)](https://gipl.org/power-wise) about its Power-Wise program. It starts with a professional energy audit and a plan made for your buildings. GIPL says the upgrades it recommends can save up to 20% on energy bills, which leaves more for the congregation's mission and its neighbors.
+
+Since 2003, GIPL has done more than 400 energy audits for faith communities across Georgia. It has also awarded more than $1 million in [matching grants](https://gipl.org/funding) for upgrades they couldn't otherwise afford.
+
 ## Save energy on the way there
 
 Transportation is the largest source of greenhouse gas emissions in the United States, at 28% in 2022.
