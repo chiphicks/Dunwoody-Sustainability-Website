@@ -65,7 +65,7 @@ export default async function PolicyAndGrants() {
         })}
         <section id={OFFICES_SECTION.id}>
           <h2>{OFFICES_SECTION.title}</h2>
-          <p>
+          <p className="one-line">
             Dunwoody&apos;s very own Sustainability Committee can be found{" "}
             <Link href="/get-involved#sustainability-committee">here</Link>. Other nearby city and county sustainability
             efforts are below:
