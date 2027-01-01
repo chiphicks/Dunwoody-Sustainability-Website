@@ -75,11 +75,8 @@ export default async function AboutMe() {
           <div className="contact">
             <div>
               <p>
-                <strong className="lead-in">Email me</strong> with a question, an idea, or an event or business I should
-                list.
-              </p>
-              <p>
-                <ContactEmail />
+                <strong className="lead-in">Email me</strong> at <ContactEmail /> with a question, an idea, or an event
+                or business I should list.
               </p>
             </div>
             <div>
