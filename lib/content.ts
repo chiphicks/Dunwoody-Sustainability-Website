@@ -28,6 +28,7 @@ export type Program = Base & Sourced & {
   state?: string;
   appliesTo?: string;
   deadline?: string;
+  links?: TextLink[];
 };
 export type Shop = Base & Sourced & { category: string; city?: string; address?: string; website?: string; links?: TextLink[]; logo?: string; bCorpUrl?: string } & Social;
 export type Group = Base & Sourced & { city?: string; logo?: string; signUpUrl?: string; links?: TextLink[] } & Social;

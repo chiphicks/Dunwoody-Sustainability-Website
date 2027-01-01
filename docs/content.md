@@ -21,7 +21,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 | File | Required | Optional |
 | --- | --- | --- |
 | `events.json` | `start`, `city`, `place`, `organizer` | `end` |
-| `programs.json` | `level`, `kind`, `state`, `appliesTo` | `deadline` |
+| `programs.json` | `level`, `kind`, `state`, `appliesTo` | `deadline`, `links` |
 | `shops.json` | `category`, `city`, `address`, `website` | `address` for solar, lawn care and pickup services, which come to you; `links`, `logo`, `bCorpUrl`, `facebook`, `instagram` |
 | `groups.json` | `signUpUrl` | `city` (leave it out when the title already says it), `links`, `logo`, `facebook`, `instagram` |
 | `links.json` | `page`, `url`, `lastChecked` (no `sourceUrl`) | `links`, `logo`, `facebook`, `instagram`, `linkedin`, `x`, `youtube` |
@@ -48,7 +48,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 - **`bCorpUrl`**: the business's own page in the B Corp directory (bcorporation.net). It shows the Certified B Corp logo under the business's logo, linked to that page. Use it only while the page is there, and take it out if the business loses its certification. B Lab's rules (brand.bcorp.com/visual-identity) say sites like this one need B Lab's permission, so ask before adding it to another business. Don't recolor or change the logo file.
 - **`signUpUrl`**: the group's own page. On Get Involved the name links to it, and `sourceUrl` isn't shown.
 - **`title`** in the gallery is the caption. Leave it out to show a caption placeholder.
-- **`links`** turns words in a gallery caption or a summary in `shops.json`, `groups.json` or `links.json` into links: a list of `text` (copied exactly from the caption or summary) and `url`. On Green Businesses the name links to `website`, and `sourceUrl` isn't shown. Use the person's or group's own site.
+- **`links`** turns words in a gallery caption or a summary in `programs.json`, `shops.json`, `groups.json` or `links.json` into links: a list of `text` (copied exactly from the caption or summary) and `url`. On Green Businesses the name links to `website`, and `sourceUrl` isn't shown. Use the person's or group's own site.
 - **Learn articles** (`content/guides`): everything above the first `##` heading is the opening, which shows larger and as wide as the page. Keep it short. A line with only `[[tree-benefits]]` or `[[invasive-plants]]` shows that drawing there, so leave those lines in place.
 - **`featured`** (`true`) puts a gallery photo in the top row, where all photos share one height, so wide ones show larger and tall ones smaller. Keep it to two.
 - **`alt`** describes the photo for people who can't see it. Don't name anyone unless they agreed.

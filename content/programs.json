@@ -39,7 +39,13 @@
     "id": "dunwoody-tree-rules",
     "status": "verified",
     "title": "Dunwoody tree and stream buffer rules",
-    "summary": "On single-family lots, you need a permit and an arborist's report to remove a tree within 75 feet of a stream. Elsewhere on the lot no removal permit is needed, but you may have to replant to keep the minimum number of trees. Other types of property have stricter permit rules.",
+    "summary": "On single-family lots, you currently need a permit and an arborist's report only to remove a tree within 75 feet of a stream. Other types of property have stricter permit rules. Dunwoody's proposed Unified Development Ordinance code rewrite (see UDO rewrite) proposes stricter requirements for tree removal on single-family residential property. However, those changes will not be finalized until later in 2027.",
+    "links": [
+      {
+        "text": "UDO rewrite",
+        "url": "https://www.dunwoodyga.gov/government/master-plans/community-development/dunwoody-code-rewrite-2025"
+      }
+    ],
     "level": "local",
     "kind": "regulation",
     "state": "in effect",
