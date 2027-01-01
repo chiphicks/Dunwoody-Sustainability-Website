@@ -74,3 +74,7 @@ Small swaps add up:
 - Look for products packaged in cardboard, metal or glass instead of plastic.
 - Bring your own jars to a nearby [refillery](/local-shops) and fill them again and again.
 - Carry your own bags, and buy secondhand when you can.
+
+## Help your place of worship cut waste
+
+Planning a big meal or event at your church, synagogue or mosque? Ask [Georgia Interfaith Power & Light (GIPL)](https://gipl.org/zero-waste) for a zero-waste audit. Its staff come to the event, measure what could be composted, what could be recycled and what goes to the landfill, and suggest ways to cut each one. They can also help your congregation start composting and use less plastic.
