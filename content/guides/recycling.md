@@ -49,7 +49,7 @@ Empty everything, rinse it if it's dirty, and put it in loose, never in a bag. T
 
 **Dunwoody's Annual Events**
 
-The city usually holds one [electronics event](https://www.dunwoodyga.gov/community/electronics-recycling) and one [household hazardous waste event](https://www.dunwoodyga.gov/community/household-hazardous-waste-event) a year. Register early, because slots fill up.
+The city usually holds one [electronics event](https://www.dunwoodyga.gov/community/electronics-recycling) and one [household hazardous waste event](https://www.dunwoodyga.gov/community/household-hazardous-waste-event) a year. Register early because slots fill up.
 
 ## Waste reduction is better than recycling
 
