@@ -46,7 +46,7 @@ Solar lowers a congregation's power bills and its carbon emissions. It also sets
 4. **Compare ways to pay.** You can buy, borrow, lease, or pay only for the power the panels make. A [2015 Georgia law](/policy-and-grants#georgia-solar-financing-act) allows the last two, which can remove most of the upfront cost. The full text is in the [Georgia Code](https://law.justia.com/codes/georgia/2024/title-46/chapter-3/article-1/part-4/section-46-3-61/).
 5. **Ask how extra power is credited.** Georgia Power pays less for power you send to the grid than you pay to buy it, so using your own solar during the day saves the most.
 6. **Read the contract slowly.** Ask about the interest rate, liens on your home, and what happens if you sell. Walk away from anyone who promises free solar or rushes you.
-7. **Get the permit.** Dunwoody has a [faster permit for rooftop solar](/policy-and-grants#dunwoody-solar-permit). Check your homeowners association's rules too.
+7. **Get the permit.** Dunwoody requires a [permit for rooftop solar](/policy-and-grants#dunwoody-solar-permit). Check your homeowners association's rules too.
 
 The [federal tax credit for home solar](/policy-and-grants#federal-solar-credit) ended for spending after 2025, so be careful with ads that still promise it.
 
