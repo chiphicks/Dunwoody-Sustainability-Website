@@ -47,9 +47,9 @@ Empty everything, rinse it if it's dirty, and put it in loose, never in a bag. T
 - 470 Morgan Falls Road, Sandy Springs. Open 9 a.m. to 5 p.m. every day but Wednesday and Sunday.
 - It doesn't take Styrofoam, plastic bags, chemicals or most furniture. Check the [full list, fees and hours](https://keepnorthfultonbeautiful.org/what-we-do-%26-dont-accept) before you go.
 
-**Dunwoody's yearly events**
+**Dunwoody's Annual Events**
 
-The city usually holds one [electronics event](https://www.dunwoodyga.gov/community/electronics-recycling) and one [household hazardous waste event](https://www.dunwoodyga.gov/community/household-hazardous-waste-event) a year. Register early, because registration can close before the day.
+The city usually holds one [electronics event](https://www.dunwoodyga.gov/community/electronics-recycling) and one [household hazardous waste event](https://www.dunwoodyga.gov/community/household-hazardous-waste-event) a year. Register early, because slots fill up.
 
 ## Waste reduction is better than recycling
 
