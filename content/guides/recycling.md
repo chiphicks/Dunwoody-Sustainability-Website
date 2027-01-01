@@ -12,7 +12,7 @@ DeKalb County collects recycling every week, on your trash day. A 35-gallon cart
 | Frozen food boxes, food and drink cartons | Glass |
 | Metal and aluminum cans | Styrofoam, batteries, electronics |
 
-Empty everything, rinse it if it's dirty, and put it in loose, never in a bag. The wrong items can spoil a whole cart. This [short video](https://www.youtube.com/watch?v=wWtDe0DnhXw) has more.
+Empty everything, rinse it if it's dirty, and put it in loose, never in a bag. The wrong items can spoil a whole cart. This [short video](https://www.youtube.com/watch?v=wWtDe0DnhXw) has more details about DeKalb's recycling policies.
 
 ## Where to take the hard stuff
 
