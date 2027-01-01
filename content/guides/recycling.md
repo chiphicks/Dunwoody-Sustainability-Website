@@ -33,8 +33,6 @@ Empty everything, rinse it if it's dirty, and put it in loose, never in a bag. T
 | Mattresses and tires | CHaRM, for a fee |
 | Pumpkins and food scraps | [Compost them](/learn/composting) |
 
-Home Depot and Staples run these programs across their stores. Call yours before a special trip.
-
 ## Recycling Facilities and Events
 
 **CHaRM, the Center for Hard to Recycle Materials**
@@ -67,7 +65,7 @@ Other packaging has a [much better chance](https://www.epa.gov/facts-and-figures
 | Glass bottles and jars | About 31% |
 | All plastics | About 9% |
 
-There's another reason to use less plastic. Over time it breaks into tiny pieces called microplastics, and we can take them in through food, water and air. Scientists are still learning what that means for our health. The FDA says [current evidence doesn't show a risk](https://www.fda.gov/food/environmental-contaminants-food/microplastics-and-nanoplastics-foods) at the levels found in food. If you'd like to cut back, a few [easy habits](https://health.osu.edu/health/general-health/reducing-microplastics-better-health) help, like not heating food in plastic and carrying a metal water bottle.
+There's another reason to use less plastic. Over time it breaks into tiny pieces called microplastics, and we can take them in through food, water and air. Scientists are still learning what that means for our health. If you'd like to cut back, a few [easy habits](https://health.osu.edu/health/general-health/reducing-microplastics-better-health) help, like not heating food in plastic and carrying a metal water bottle.
 
 Small swaps add up:
 
