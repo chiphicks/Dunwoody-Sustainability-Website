@@ -117,13 +117,13 @@
     "id": "georgia-watering-hours",
     "status": "verified",
     "title": "Outdoor watering hours",
-    "summary": "Water lawns and landscapes only between 4 p.m. and 10 a.m. Drip irrigation, food gardens and hand watering with a shutoff nozzle are allowed any time.",
+    "summary": "Under the Georgia Water Stewardship Act, water lawns and landscapes only between 4 p.m. and 10 a.m. Exceptions apply to food gardens, hand watering with a hose with automatic cutoff or a handheld container, and more.",
     "level": "state",
     "kind": "regulation",
     "state": "in effect",
     "appliesTo": "Anyone on a public water system in Georgia",
     "sourceUrl": "https://epd.georgia.gov/rules-laws-enforcement/existing-rules-and-corresponding-laws/non-drought-outdoor-water-use-schedule",
-    "lastChecked": "2026-12-27"
+    "lastChecked": "2027-01-01"
   },
   {
     "id": "georgia-drought-level-1",
