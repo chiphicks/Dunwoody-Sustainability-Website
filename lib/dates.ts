@@ -14,11 +14,14 @@ export function formatDate(value: string, options?: Intl.DateTimeFormatOptions) 
 const day = { weekday: "short", month: "short", day: "numeric", year: "numeric" } as const;
 const time = { hour: "numeric", minute: "2-digit" } as const;
 
+// Non-breaking spaces keep a time such as "9:00 AM" together on a narrow screen.
+const formatTime = (value: string) => formatDate(value, time).replace(/\s/g, "\u00a0");
+
 export function formatWhen(start: string, end?: string) {
   const from = formatDate(start, day);
-  const startTime = start.length > 10 ? `, ${formatDate(start, time)}` : "";
+  const startTime = start.length > 10 ? `, ${formatTime(start)}` : "";
   if (!end) return from + startTime;
-  const endTime = end.length > 10 ? formatDate(end, time) : "";
+  const endTime = end.length > 10 ? formatTime(end) : "";
   if (end.slice(0, 10) === start.slice(0, 10)) return from + startTime + (endTime && ` to ${endTime}`);
   return `${from}${startTime} to ${formatDate(end, day)}${endTime && `, ${endTime}`}`;
 }
