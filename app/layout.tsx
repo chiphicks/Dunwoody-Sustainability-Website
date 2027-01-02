@@ -65,8 +65,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <footer>
           <div className="wrap">
             <p>
-              <strong>{site.name}</strong>. Created by <Link href="/about-me">{site.contact.fullName}</Link>. This is an
-              independent guide, not affiliated with the City of Dunwoody.
+              <strong>{site.name}</strong>. Created by <Link href="/about-me">{site.contact.fullName}</Link>. This is my
+              independent work product, not affiliated with the City of Dunwoody.
             </p>
             <Disclaimer />
             <p>
