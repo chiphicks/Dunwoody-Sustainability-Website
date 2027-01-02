@@ -38,8 +38,8 @@ main:focus { outline: none; }
 ul { padding-left: 1.2rem; }
 
 .wrap { width: min(100% - 2.5rem, 70rem); margin-inline: auto; }
-.section { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
-.section > section + section { margin-top: 3.5rem; }
+.section { padding-block: clamp(1.5rem, 3vw, 2rem); }
+.section > section + section { margin-top: 2rem; }
 
 .skip { position: absolute; left: -999px; background: var(--paper); padding: 0.75rem 1rem; z-index: 2; }
 .skip:focus { left: 1rem; top: 1rem; }
@@ -175,11 +175,13 @@ ul { padding-left: 1.2rem; }
 .turtle-light { fill: #74492c; }
 .turtle-rays { stroke: #f0b83a; stroke-width: 2.6; stroke-linecap: round; }
 .band { background: var(--mist); }
-.two-up { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+.two-up { display: grid; grid-template-columns: 1fr 1fr; gap: 0 3rem; }
 
 @media (max-width: 48rem) {
   .hero .wrap, .two-up { grid-template-columns: 1fr; }
   .hero .wrap { gap: 0; }
+  .two-up { row-gap: 1.25rem; }
+  .two-up .last-checked { margin-top: 0.5rem; }
   .hero .wrap > div { padding-bottom: 2.5rem; }
 }
 
@@ -197,8 +199,8 @@ ul { padding-left: 1.2rem; }
 .title-lead { font-size: 1.2em; }
 .title-lead, .title-lead + span { white-space: nowrap; }
 /* Green Businesses: a green band over the cards in each category */
-.banded { padding-block: clamp(1.75rem, 4vw, 2.5rem) clamp(2.5rem, 6vw, 4.5rem); }
-.banded > section + section { margin-top: 2.5rem; }
+.banded { padding-block: clamp(1.25rem, 3vw, 1.6rem) clamp(1.5rem, 3vw, 2rem); }
+.banded > section + section { margin-top: 1.75rem; }
 .section-band { display: flex; align-items: center; gap: 1.75rem; padding-inline: 1.5rem; background: #d9eadf; border-radius: 10px; }
 .section-band h2 { margin: 0; }
 .section-art { flex: none; align-self: end; display: block; width: auto; height: 5.5rem; margin-top: 0.6rem; }
@@ -344,7 +346,7 @@ ul { padding-left: 1.2rem; }
 .result-title { font-size: 1.25rem; }
 .item h3, .item h4 { margin-bottom: 0.35rem; white-space: pre-line; }
 /* News & Stories: the Dunwoody stories, with a tall box of letters and local columns on the right */
-.local-news { margin-bottom: 3rem; display: grid; grid-template-columns: minmax(0, 1fr) 20rem; gap: 2rem; }
+.local-news { margin-bottom: 2rem; display: grid; grid-template-columns: minmax(0, 1fr) 20rem; gap: 2rem; }
 .local-news .cards { margin-bottom: 0; }
 .local-voices { padding: 1.4rem 1.5rem; background: var(--mist); border-radius: 10px; }
 .local-voices section + section { margin-top: 1.5rem; padding-top: 1.4rem; border-top: 1px solid var(--line); }
@@ -353,7 +355,7 @@ ul { padding-left: 1.2rem; }
 .local-voices h4 { margin-bottom: 0.35rem; }
 .local-voices li > :last-child { margin-bottom: 0; }
 @media (max-width: 60rem) { .local-news { grid-template-columns: minmax(0, 1fr); } }
-.topic { margin-top: 1.75rem; }
+.topic { margin-top: 1.5rem; }
 .topic-head { display: flex; align-items: center; gap: 1.25rem; }
 .topic-head h3, .topic > h3 { margin: 0; font-size: 1.3rem; }
 #local h2 + .topic { margin-top: 1rem; }
@@ -366,7 +368,7 @@ ul { padding-left: 1.2rem; }
 .label { color: var(--soft); margin-bottom: 0.35rem; }
 .label::first-letter { text-transform: uppercase; }
 .when { font-weight: 650; margin-bottom: 0.35rem; }
-.last-checked { grid-column: 1 / -1; margin: 3rem 0 0; font-size: 1rem; color: var(--soft); }
+.last-checked { grid-column: 1 / -1; margin: 1.75rem 0 0; font-size: 1rem; color: var(--soft); }
 .social { display: flex; flex-wrap: wrap; gap: 0.25rem; margin-left: -9px; }
 .social a { display: grid; place-items: center; min-width: 44px; min-height: 44px; color: var(--pine); border-radius: 6px; }
 .social a:hover { color: var(--aster); }
@@ -380,12 +382,12 @@ ul { padding-left: 1.2rem; }
 .is-placeholder h3, .is-placeholder p:not(.placeholder-tag) { color: var(--soft); }
 
 .filters { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.25rem; }
-.filters + p { margin-bottom: 2.5rem; }
+.filters + p { margin-bottom: 2rem; }
 .filters a { padding: 0.45rem 1.1rem; border: 2px solid var(--pine); border-radius: 6px; color: var(--pine); text-decoration: none; font-weight: 600; }
 .filters a:hover { background: var(--mist); }
 .filters a[aria-current] { background: var(--pine); color: #fff; }
 
-.follow { margin-top: 3.5rem; }
+.follow { margin-top: 2rem; }
 
 /* Learn articles */
 article.prose > :not(:where(.opening)) { max-width: 54rem; }
@@ -498,7 +500,7 @@ article.prose > :first-child { margin-top: 0; }
 .creator img { flex: none; width: 5.5rem; height: 5.5rem; object-fit: cover; object-position: top; border-radius: 50%; }
 .creator p { margin: 0; }
 .creator a { white-space: nowrap; }
-.creator + .section { padding-top: clamp(1.75rem, 4vw, 2.5rem); }
+.creator + .section { padding-top: clamp(1.25rem, 3vw, 1.75rem); }
 .prose h2 { margin-top: 2rem; }
 
 /* Matches the blue cart. The name comes from the heading in content/guides/recycling.md. */

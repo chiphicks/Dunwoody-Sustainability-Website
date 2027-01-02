@@ -1,14 +1,18 @@
 import type { ReactNode } from "react";
 import { SectionArt } from "@/components/section-art";
 import { ButterflyWeed, Coneflower, Sun } from "@/components/meadow";
+import { SmallOak } from "@/components/wildlife";
 
-/** Coneflowers and butterfly weed. */
+/** A small red oak with coneflowers and butterfly weed. */
 function NativePlants() {
   return (
-    <g transform="translate(0 -52) scale(0.72)">
-      <Coneflower x={98} y={176} />
-      <ButterflyWeed x={218} y={212} />
-      <Coneflower x={338} y={128} />
+    <g>
+      <SmallOak x={-93} y={19} scale={0.3} />
+      <g transform="translate(0 -52) scale(0.72)">
+        <Coneflower x={270} y={206} />
+        <ButterflyWeed x={338} y={240} />
+        <Coneflower x={396} y={146} />
+      </g>
     </g>
   );
 }

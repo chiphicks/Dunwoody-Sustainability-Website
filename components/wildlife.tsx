@@ -164,6 +164,30 @@ export function RedOak() {
   );
 }
 
+const SMALL_OAK_LEAVES = [[388, 232, -50], [470, 160, -20], [590, 110, 5], [700, 168, 35], [706, 244, 40], [630, 246, -10], [508, 262, -35]] as const;
+
+/** A young red oak, with fewer and larger leaves so they still show at a small size. */
+export function SmallOak(at: Place) {
+  return (
+    <g transform={place(at)}>
+      <path className="trunk" d="M572 625 C588 540 590 440 586 270 H634 C630 440 634 540 652 625 Z" />
+      <path className="branch" d="M604 400 C586 350 556 326 520 306 M616 380 C634 340 664 320 694 300" />
+      <path
+        className="canopy"
+        d="M316 234 C300 196 338 166 368 166 C366 122 412 98 444 102 C458 54 512 40 544 56 C566 10 632 8 656 40 C700 26 744 58 742 98 C790 112 804 164 780 194 C808 232 784 282 740 282 C716 318 660 318 636 290 C604 292 570 290 546 280 C514 304 462 300 446 276 C412 276 384 266 368 254 C346 260 324 252 316 234 Z"
+      />
+      <path
+        className="canopy-light"
+        d="M326 226 C314 200 342 176 372 178 C370 134 414 110 448 114 C462 68 512 54 546 70 C570 26 628 22 648 54 C690 42 728 68 728 104 C700 84 668 84 648 104 C616 76 570 82 548 112 C512 98 470 114 458 150 C424 142 388 162 382 200 C360 196 336 206 326 226 Z"
+      />
+      {SMALL_OAK_LEAVES.map(([x, y, turn], i) => (
+        <OakLeaf key={x} x={x} y={y} turn={turn} scale={1.55} autumn={i === 1 || i === 4} />
+      ))}
+      <Acorn x={566} y={306} scale={1.7} turn={8} />
+    </g>
+  );
+}
+
 /** A tall bare trunk with an open crown, for the tree line in the distance. */
 export function Pine(at: Place) {
   return (
