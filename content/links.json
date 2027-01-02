@@ -180,7 +180,7 @@
   {
     "id": "brookhaven-sustainability",
     "status": "verified",
-    "title": "Sustainable Brookhaven",
+    "title": "Brookhaven",
     "summary": "The City of Brookhaven's sustainability framework, with pages on its Bee City USA® program, Community Wildlife Habitat™ and the Atlanta Regional Commission's Green Communities Program.",
     "page": "policy-and-grants",
     "url": "https://www.brookhavenga.gov/617/Sustainable-Brookhaven",
@@ -191,7 +191,7 @@
   {
     "id": "chamblee-sustainability",
     "status": "verified",
-    "title": "City of Chamblee Sustainability",
+    "title": "Chamblee",
     "summary": "Chamblee's sustainability plan, curbside composting program, electric vehicle chargers, front yard tree program and much more.",
     "page": "policy-and-grants",
     "url": "https://www.chambleega.com/planning_and_development/sustainability.php",
@@ -200,59 +200,66 @@
     "lastChecked": "2027-01-02"
   },
   {
+    "id": "sandy-springs-natural-resources",
+    "status": "verified",
+    "title": "Sandy Springs",
+    "summary": "How Sandy Springs protects its trees, streams and river corridor and manages stormwater. The city's free Eco-Stewardship Program teaches residents to identify native plants, remove invasive ones and restore forests. Environment Sandy Springs, a local nonprofit, works with the city and volunteers to restore natural areas in city parks.",
+    "links": [
+      { "text": "Eco-Stewardship Program", "url": "https://www.sandyspringsga.gov/sandy-springs-eco-stewardship-program" },
+      { "text": "Environment Sandy Springs", "url": "https://www.environment-sandysprings.org/" }
+    ],
+    "page": "policy-and-grants",
+    "url": "https://www.sandyspringsga.gov/natural-resource-protection/",
+    "facebook": "https://www.facebook.com/SandySpringsGA",
+    "instagram": "https://www.instagram.com/cityofsandysprings/",
+    "lastChecked": "2027-01-02"
+  },
+  {
     "id": "doraville-free-trees",
     "status": "verified",
-    "title": "City of Doraville Free Trees",
+    "title": "Doraville",
     "summary": "Doraville's partnership with Trees Atlanta to plant free front yard trees for its residents.",
     "page": "policy-and-grants",
     "url": "https://www.doravillega.us/business_detail_T9_R15.php",
     "facebook": "https://www.facebook.com/CityofDoraville",
     "instagram": "https://www.instagram.com/cityofdoravillega/",
-    "lastChecked": "2026-12-27"
-  },
-  {
-    "id": "sandy-springs-natural-resources",
-    "status": "verified",
-    "title": "City of Sandy Springs Natural Resource Protection",
-    "summary": "How Sandy Springs protects its trees, streams, river corridor and stormwater.",
-    "page": "policy-and-grants",
-    "url": "https://www.sandyspringsga.gov/natural-resource-protection/",
-    "facebook": "https://www.facebook.com/SandySpringsGA",
-    "instagram": "https://www.instagram.com/cityofsandysprings/",
-    "lastChecked": "2026-12-27"
+    "lastChecked": "2027-01-02"
   },
   {
     "id": "peachtree-corners-green-community",
     "status": "verified",
-    "title": "Peachtree Corners Green Community",
+    "title": "Peachtree Corners",
     "summary": "The city's green certification, tree and energy plans, and battery, cell phone and toner recycling at City Hall.",
     "page": "policy-and-grants",
     "url": "https://www.peachtreecornersga.gov/198/Green-Community",
     "facebook": "https://www.facebook.com/peachtreecornersga/",
     "instagram": "https://www.instagram.com/peachtreecornersga/",
-    "lastChecked": "2026-12-27"
+    "lastChecked": "2027-01-02"
   },
   {
     "id": "decatur-sustainability",
     "status": "verified",
-    "title": "City of Decatur Sustainability",
-    "summary": "Decatur's environmental sustainability plan, faster home solar permits and green building standards.",
+    "title": "Decatur",
+    "summary": "Decatur's environmental sustainability plan, faster home solar permits and green building standards. The city's Environmental Sustainability Board advises the City Commission on environmental plans and rules and helps with public education. It meets on the fourth Monday of each month.",
+    "links": [
+      { "text": "Environmental Sustainability Board", "url": "https://www.decaturga.com/bc-esb" }
+    ],
     "page": "policy-and-grants",
     "url": "https://www.decaturga.com/publicworks/page/sustainability",
     "facebook": "https://www.facebook.com/decaturga/",
     "instagram": "https://www.instagram.com/cityofdecaturga/",
-    "lastChecked": "2026-12-27"
+    "lastChecked": "2027-01-02"
   },
   {
     "id": "avondale-estates-greenspace",
     "status": "verified",
-    "title": "Avondale Estates Greenspace Advisory Committee",
+    "title": "Avondale Estates - Greenspace Advisory Committee",
     "summary": "The residents who advise Avondale Estates on its trees, parks and greenspace.",
     "page": "policy-and-grants",
     "url": "https://www.avondaleestates.org/2495/Greenspace-Advisory-Committee",
     "facebook": "https://www.facebook.com/CityofAvondaleGA",
     "instagram": "https://www.instagram.com/avondaleestates/",
-    "lastChecked": "2026-12-27"
+    "lastChecked": "2027-01-02"
   },
   {
     "id": "atlanta-sustainability",
