@@ -513,6 +513,27 @@ article.prose > :first-child { margin-top: 0; }
 .prose .sources { font-size: 0.875rem; }
 .prose .sources h2 { font-size: 1.15rem; }
 
+/* The featured garden, to the right of the sources, or below them on a small screen */
+article.prose > .article-end { max-width: none; }
+.spotlight { max-width: 30rem; margin: 2rem 0; background: #dff0e3; border-radius: 10px; overflow: hidden; }
+.spotlight > div { padding: 1rem 1.25rem 1.25rem; }
+.spotlight h2 { margin: 0 0 0.75rem; color: var(--pine); }
+.spotlight img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.spotlight .frame { aspect-ratio: 3 / 2; background: #fff; }
+.spotlight .frame .placeholder-tag { margin: 0; }
+.spotlight figcaption strong { display: block; }
+.meadow.spotlight-art { overflow: hidden; }
+.spotlight-dusk { fill: #0f4037; }
+.spotlight-beam { fill: #ffe48a; opacity: 0.5; }
+.spotlight-ground { fill: #2b6b52; }
+.spotlight-pool { fill: #e9dd84; }
+.spotlight-arm { fill: none; stroke: #93a8ab; stroke-width: 6; }
+.spotlight-lamp { fill: #93a8ab; }
+.spotlight-lens { fill: #fff6cf; }
+@media (min-width: 60.01rem) {
+  .article-end:has(.spotlight) { display: grid; grid-template-columns: minmax(0, 1fr) 24rem; align-items: start; gap: 2.5rem; }
+}
+
 /* The blue cart box, to the right of the list of what goes in it, or above it on a small screen */
 article.prose > .cart-tip { max-width: none; }
 .cart-tip { display: flex; align-items: center; gap: 1.5rem; margin: 1rem 0; padding: 1.25rem 1.5rem; background: #dff0e3; border-radius: 10px; }

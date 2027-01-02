@@ -9,6 +9,7 @@ import links from "@/content/links.json";
 import programs from "@/content/programs.json";
 import shops from "@/content/shops.json";
 import siteFile from "@/content/site.json";
+import spotlight from "@/content/spotlight.json";
 
 type Base = { id: string; status: "verified" | "placeholder"; title: string; summary: string };
 // Placeholders leave these out. The content check makes sure verified items have them.
@@ -37,6 +38,7 @@ export type Article = Base & { publication?: string; published?: string; region:
 /** Words in a caption or summary that link to a website. */
 export type TextLink = { text: string; url: string };
 export type Photo = Pick<Base, "id" | "status"> & { title?: string; file?: string; alt?: string; credit?: string; links?: TextLink[]; featured?: boolean };
+export type Spotlight = Base & Pick<Photo, "file" | "alt" | "credit" | "links">;
 export type Guide = Base & { lastChecked?: string; sources?: { title: string; url: string }[] };
 type Site = {
   name: string;
@@ -56,6 +58,8 @@ export const allLinks = links as PageLink[];
 export const allArticles = (articles as Article[]).toSorted((a, b) => (b.published ?? "").localeCompare(a.published ?? ""));
 export const allPhotos = gallery as Photo[];
 export const allGuides = guides as Guide[];
+/** The garden featured in the native plants article. The first one in the file shows. */
+export const gardenSpotlight = (spotlight as Spotlight[])[0];
 
 /** The links from links.json that belong on one page. */
 export function linksFor(page: string) {

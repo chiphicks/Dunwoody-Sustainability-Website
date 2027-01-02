@@ -7,6 +7,7 @@ import remarkGfm from "remark-gfm";
 import { BandArt } from "@/components/band-art";
 import { CartTip } from "@/components/cart-tip";
 import { LinkCards } from "@/components/link-cards";
+import { GardenSpotlight } from "@/components/garden-spotlight";
 import { InvasivePlants } from "@/components/invasive-plants";
 import { TreeBenefits } from "@/components/tree-benefits";
 import { ContentLink, LastChecked, PageHeader } from "@/components/ui";
@@ -83,18 +84,21 @@ export default async function GuidePage({ params }: PageProps<"/learn/[id]">) {
               <LinkCards links={links} />
             </section>
           )}
-          {guide.sources && (
-            <section className="sources">
-              <h2>Sources</h2>
-              <ul>
-                {guide.sources.map((source) => (
-                  <li key={source.url}>
-                    <ContentLink href={source.url}>{source.title}</ContentLink>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )}
+          <div className="article-end">
+            {guide.sources && (
+              <section className="sources">
+                <h2>Sources</h2>
+                <ul>
+                  {guide.sources.map((source) => (
+                    <li key={source.url}>
+                      <ContentLink href={source.url}>{source.title}</ContentLink>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+            {id === "native-plants" && <GardenSpotlight />}
+          </div>
           <p>
             <Link href="/learn">Back to Learn</Link>
           </p>

@@ -9,7 +9,7 @@ Never invent an event, business, law, grant, date or quote. If it can't be confi
 - `title` and `summary`: plain language, one or two sentences. Put `\n` in a title to start a new line on its card.
 - Percentages use the sign: `70%`, not "70 percent". For a range, `16% to 25%`. Keep the published wording in an official title, such as a law or an article.
 
-A verified item in any list except articles, links, the gallery and guides also needs:
+A verified item in any list except articles, links, the gallery, the garden spotlight and guides also needs:
 
 - `sourceUrl`: the `https://` page that confirms it. Prefer the organizer's or agency's own page. An event's name links to it, so use the event's own page when there is one. The organizer is kept in the file for search and checking, and is not shown on the page.
 - `lastChecked`: the date someone last opened that page and confirmed the details, as `YYYY-MM-DD`. Each page shows its oldest date once, at the bottom.
@@ -27,6 +27,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 | `links.json` | `page`, `url`, `lastChecked` (no `sourceUrl`) | `dekalb`, `links`, `logo`, `facebook`, `instagram`, `linkedin`, `x`, `youtube` |
 | `articles.json` | `publication`, `published`, `region`, `url`, `lastChecked` (no `sourceUrl`) | `topic` (required outside Dunwoody), `column` |
 | `gallery.json` | `file`, `alt`, `permission` | `title`, `links`, `credit`, `featured` |
+| `spotlight.json` | `file`, `alt`, `permission` | `links`, `credit` |
 | `guides.json` | `sources` (a list of `title` and `url`), `lastChecked` | |
 
 - **Times** are Dunwoody local time: `2027-04-10T09:00`, or `2027-04-10` for all day.
@@ -51,6 +52,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 - **`links`** turns words in a gallery caption or a summary in `programs.json`, `shops.json`, `groups.json` or `links.json` into links: a list of `text` (copied exactly from the caption or summary) and `url`. On Green Businesses the name links to `website`, and `sourceUrl` isn't shown. Use the person's or group's own site.
 - **Learn articles** (`content/guides`): everything above the first `##` heading is the opening, which shows larger and as wide as the page. Keep it short. A line with only `[[tree-benefits]]` or `[[invasive-plants]]` shows that drawing there, so leave those lines in place. In the recycling article, the lines that start with `>` just above the Yes and No list are the green box with the blue cart.
 - **`featured`** (`true`) puts a gallery photo in the top row, where all photos share one height, so wide ones show larger and tall ones smaller. Keep it to two.
+- **`spotlight.json`** is the "Native Garden Spotlight" box at the bottom of the native plants article. It holds one garden at a time: replace it to feature a new one. Put the photo in `public/gallery`, the garden's name in `title` and a sentence or two in `summary`. It stays a placeholder until there is a real photo. Don't give a home address.
 - **`alt`** describes the photo for people who can't see it. Don't name anyone unless they agreed.
 - **Photo files** are public as soon as they reach GitHub. Get permission and remove location data first.
 - **`permission`** is `true` only when the photographer, and any recognizable person, has agreed to publication.

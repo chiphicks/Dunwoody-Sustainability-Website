@@ -138,6 +138,10 @@ test("photos need permission and a real file", () => {
     findProblems("gallery", [{ ...photo, permission: true }], { ...context, fileExists: () => false }).join(),
     /isn't in public\/gallery/,
   );
+  const garden = { ...photo, summary: "S" };
+  assert.match(check("spotlight", garden), /permission/);
+  assert.equal(check("spotlight", { ...garden, permission: true }), "");
+  assert.match(findProblems("spotlight", [], context).join(), /exactly one garden/);
   const linked = { ...photo, permission: true, title: "At the market.", links: [{ text: "Market", url: "http://example.org" }] };
   assert.match(check("gallery", linked), /aren't in its caption/);
   assert.match(check("gallery", linked), /full https/);
