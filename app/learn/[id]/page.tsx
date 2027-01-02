@@ -10,7 +10,7 @@ import { LinkCards } from "@/components/link-cards";
 import { GardenSpotlight } from "@/components/garden-spotlight";
 import { InvasivePlants } from "@/components/invasive-plants";
 import { TreeBenefits } from "@/components/tree-benefits";
-import { ContentLink, LastChecked, PageHeader } from "@/components/ui";
+import { ContentLink, PageHeader } from "@/components/ui";
 import { allGuides, guideText, linksFor, PICTURE } from "@/lib/content";
 
 /** Turns a heading into an address, so a link can go straight to it. */
@@ -102,7 +102,6 @@ export default async function GuidePage({ params }: PageProps<"/learn/[id]">) {
           <p>
             <Link href="/learn">Back to Learn</Link>
           </p>
-          <LastChecked items={[guide, ...links]} />
         </article>
       </div>
     </>

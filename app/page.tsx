@@ -3,7 +3,6 @@ import Link from "next/link";
 import { connection } from "next/server";
 import { EventList } from "@/components/event-list";
 import { Meadow } from "@/components/meadow";
-import { LastChecked } from "@/components/ui";
 import { allEvents, allGuides, areaOf, site } from "@/lib/content";
 import { upcoming } from "@/lib/content-rules.mjs";
 import portrait from "@/public/about/anne-hicks-roof.jpg";
@@ -81,7 +80,6 @@ export default async function Home() {
             <Link href="/local-shops">Green businesses</Link>
           </p>
         </div>
-        <LastChecked items={next} />
       </section>
     </>
   );

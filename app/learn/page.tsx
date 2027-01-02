@@ -3,7 +3,7 @@ import Link from "next/link";
 import { BandArt } from "@/components/band-art";
 import { GUIDE_ART } from "@/components/guide-art";
 import { LinkCards } from "@/components/link-cards";
-import { LastChecked, PageHeader } from "@/components/ui";
+import { PageHeader } from "@/components/ui";
 import { allGuides, linksFor } from "@/lib/content";
 
 export const metadata: Metadata = { title: "Learn" };
@@ -37,7 +37,6 @@ export default function Learn() {
           <h2 className="heading-bar">Who Else to Follow:</h2>
           <LinkCards links={links} />
         </section>
-        <LastChecked items={links} />
       </div>
     </>
   );

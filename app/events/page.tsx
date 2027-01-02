@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { EventList } from "@/components/event-list";
 import { BandArt } from "@/components/band-art";
-import { LastChecked, PageHeader } from "@/components/ui";
+import { PageHeader } from "@/components/ui";
 import { allEvents, areaName, areaOf, site } from "@/lib/content";
 import { upcoming } from "@/lib/content-rules.mjs";
 
@@ -52,7 +52,6 @@ export default async function Events({ searchParams }: PageProps<"/events">) {
             <EventList events={shown.filter((event) => areaOf(event.city) === name)} />
           </section>
         ))}
-        <LastChecked items={shown} />
       </div>
     </>
   );

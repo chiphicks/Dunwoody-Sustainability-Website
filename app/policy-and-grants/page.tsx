@@ -3,7 +3,7 @@ import Link from "next/link";
 import { connection } from "next/server";
 import { BandArt } from "@/components/band-art";
 import { LinkCard } from "@/components/link-cards";
-import { Item, LastChecked, LinkedText, PageHeader } from "@/components/ui";
+import { Item, LinkedText, PageHeader } from "@/components/ui";
 import { allPrograms, linksFor, type Program } from "@/lib/content";
 import { todayInDunwoody } from "@/lib/content-rules.mjs";
 import { formatDate } from "@/lib/dates";
@@ -102,7 +102,6 @@ export default async function PolicyAndGrants() {
             </section>
           );
         })}
-        <LastChecked items={[...allPrograms, ...offices]} />
       </div>
     </>
   );

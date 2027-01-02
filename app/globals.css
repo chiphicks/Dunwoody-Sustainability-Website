@@ -181,7 +181,6 @@ ul { padding-left: 1.2rem; }
   .hero .wrap, .two-up { grid-template-columns: 1fr; }
   .hero .wrap { gap: 0; }
   .two-up { row-gap: 1.25rem; }
-  .two-up .last-checked { margin-top: 0.5rem; }
   .hero .wrap > div { padding-bottom: 2.5rem; }
 }
 
@@ -368,7 +367,6 @@ ul { padding-left: 1.2rem; }
 .label { color: var(--soft); margin-bottom: 0.35rem; }
 .label::first-letter { text-transform: uppercase; }
 .when { font-weight: 650; margin-bottom: 0.35rem; }
-.last-checked { grid-column: 1 / -1; margin: 1.75rem 0 0; font-size: 1rem; color: var(--soft); }
 .social { display: flex; flex-wrap: wrap; gap: 0.25rem; margin-left: -9px; }
 .social a { display: grid; place-items: center; min-width: 44px; min-height: 44px; color: var(--pine); border-radius: 6px; }
 .social a:hover { color: var(--aster); }

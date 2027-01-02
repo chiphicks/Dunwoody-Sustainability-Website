@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { BandArt } from "@/components/band-art";
 import { TopicArt } from "@/components/guide-art";
 import { SocialLinks } from "@/components/social-links";
-import { ContentLink, LastChecked, PageHeader, PlaceholderTag } from "@/components/ui";
+import { ContentLink, PageHeader, PlaceholderTag } from "@/components/ui";
 import { allArticles, allGuides, linksFor, type Article } from "@/lib/content";
 import { formatDate } from "@/lib/dates";
 
@@ -104,7 +104,6 @@ export default function NewsAndStories() {
             </section>
           ))}
         </section>
-        <LastChecked items={[...allArticles, ...linksFor("news-and-stories")]} />
       </div>
     </>
   );

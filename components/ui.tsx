@@ -1,7 +1,6 @@
 import Image from "next/image";
 import { Fragment, type ComponentProps, type ReactNode } from "react";
 import type { TextLink } from "@/lib/content";
-import { formatDate } from "@/lib/dates";
 
 /** The pale green band at the top of a page, with a drawing beside the title. Its line of text has no final period. */
 export function PageHeader({ title, art, children }: { title: ReactNode; art: ReactNode; children: ReactNode }) {
@@ -61,18 +60,6 @@ export function LinkedText({ text, links = [] }: { text: string; links?: TextLin
       })}
       {text.slice(last ? last.start + last.text.length : 0)}
     </>
-  );
-}
-
-/** One line for the bottom of a page. It gives the oldest date, so it is true for every item shown. */
-export function LastChecked({ items }: { items: { lastChecked?: string }[] }) {
-  const dates = items.flatMap(({ lastChecked }) => lastChecked ?? []).sort();
-  if (dates.length === 0) return null;
-  return (
-    <p className="last-checked">
-      Last checked <time dateTime={dates[0]}>{formatDate(dates[0])}</time>
-      {dates[0] !== dates.at(-1) && " or later"}
-    </p>
   );
 }
 

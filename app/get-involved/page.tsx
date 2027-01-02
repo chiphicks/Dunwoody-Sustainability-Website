@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { BandArt } from "@/components/band-art";
 import { SocialLinks } from "@/components/social-links";
-import { Item, LastChecked, LinkedText, PageHeader } from "@/components/ui";
+import { Item, LinkedText, PageHeader } from "@/components/ui";
 import { allGroups } from "@/lib/content";
 
 export const metadata: Metadata = { title: "Get Involved" };
@@ -44,7 +44,6 @@ export default function GetInvolved() {
             ))}
           </ul>
         </section>
-        <LastChecked items={allGroups} />
       </div>
     </>
   );
