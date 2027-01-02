@@ -76,7 +76,7 @@ export default async function Home() {
         </div>
         <div>
           <h2>Buy better, close to home</h2>
-          <p>Where to eat and drink more sustainably; shop, refill, reuse and thrift; create and maintain a more sustainable landscape; and go solar. Closest to Dunwoody first.</p>
+          <p>Where to eat and drink more sustainably; shop, refill, reuse and thrift; create and maintain a more sustainable landscape; and go solar.</p>
           <p>
             <Link href="/local-shops">Green businesses</Link>
           </p>
