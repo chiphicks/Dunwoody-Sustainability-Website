@@ -16,7 +16,7 @@ export function LinkCards({ links }: { links: PageLink[] }) {
 
 /** One card. Use "h4" under a smaller header. */
 export function LinkCard({ link, headingLevel: Heading = "h3" }: { link: PageLink; headingLevel?: "h3" | "h4" }) {
-  const { id, status, title, summary, url, links, logo, facebook, instagram, linkedin } = link;
+  const { id, status, title, summary, url, links, logo, facebook, instagram, linkedin, youtube } = link;
   return (
     <li id={id} className={status === "placeholder" ? "item is-placeholder" : "item"}>
       {status === "placeholder" && <PlaceholderTag />}
@@ -28,8 +28,8 @@ export function LinkCard({ link, headingLevel: Heading = "h3" }: { link: PageLin
           <LinkedText text={summary} links={links} />
         </p>
       </div>
-      {(facebook || instagram || linkedin) && (
-        <SocialLinks owner={title} links={{ Facebook: facebook, Instagram: instagram, LinkedIn: linkedin }} />
+      {(facebook || instagram || linkedin || youtube) && (
+        <SocialLinks owner={title} links={{ Facebook: facebook, Instagram: instagram, LinkedIn: linkedin, YouTube: youtube }} />
       )}
     </li>
   );
