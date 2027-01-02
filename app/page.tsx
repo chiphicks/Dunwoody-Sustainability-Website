@@ -68,7 +68,7 @@ export default async function Home() {
 
       <section className="wrap section two-up">
         <div>
-          <h2>Find money and know the rules</h2>
+          <h2>Find government plans, programs and support</h2>
           <p>Local, state and national programs, each with a link to its official page.</p>
           <p>
             <Link href="/policy-and-grants">Policy and grants</Link>
