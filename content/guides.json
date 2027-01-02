@@ -1,0 +1,332 @@
+[
+  {
+    "id": "native-plants",
+    "status": "verified",
+    "title": "Native plants & trees",
+    "summary": "Small steps that bring birds, bees and butterflies back to your yard.",
+    "sources": [
+      {
+        "title": "UGA Extension: Native plants, drought tolerance and pest resistance",
+        "url": "https://fieldreport.caes.uga.edu/publications/C1122/native-plants-drought-tolerance-and-pest-resistance"
+      },
+      {
+        "title": "UGA: Rewild your lawn",
+        "url": "https://fieldreport.caes.uga.edu/features/rewild-your-lawn/"
+      },
+      {
+        "title": "UGA Extension: Trees and shrubs for pollinators",
+        "url": "https://fieldreport.caes.uga.edu/publications/B1483/"
+      },
+      {
+        "title": "UGA Extension: Georgia native plant profiles 1",
+        "url": "https://fieldreport.caes.uga.edu/publications/C1380-01/georgia-native-plant-profiles-1/"
+      },
+      {
+        "title": "UGA Extension: Georgia native plant profiles 2",
+        "url": "https://fieldreport.caes.uga.edu/publications/C1380-02/georgia-native-plant-profiles-2/"
+      },
+      {
+        "title": "Xerces Society: Leave the leaves",
+        "url": "https://xerces.org/blog/leave-the-leaves"
+      },
+      {
+        "title": "UGA Extension: Leave the leaves",
+        "url": "https://site.extension.uga.edu/townsandunionag/2022/12/leave-the-leaves"
+      },
+      {
+        "title": "Homegrown National Park: The ground under your native tree",
+        "url": "https://homegrownnationalpark.org/news/press-releases/the-ground-under-your-native-tree-is-more-valuable-than-you-think/"
+      },
+      {
+        "title": "Georgia Forestry Commission: Benefits of trees",
+        "url": "https://gatrees.org/learn-explore/environmental-benefits-of-trees/"
+      },
+      {
+        "title": "UGA Extension: Pruning",
+        "url": "https://site.extension.uga.edu/fultonag/2026/02/dont-fear-the-pruning"
+      },
+      {
+        "title": "UGA Extension: Shade and street tree care",
+        "url": "https://fieldreport.caes.uga.edu/publications/B1031/shade-and-street-tree-care/"
+      },
+      {
+        "title": "UGA Extension DeKalb: Invasive plants",
+        "url": "https://site.extension.uga.edu/dekalb/2025/04/invasive-plant-species-catalog/"
+      },
+      {
+        "title": "UGA Extension Fulton: Small-leaf privet",
+        "url": "https://site.extension.uga.edu/fultonag/2025/01/setting-boundaries-with-small-leaf-privet/"
+      },
+      {
+        "title": "Trees Atlanta: Six native trees for wildlife",
+        "url": "https://www.treesatlanta.org/news/six-native-trees-to-help-atlanta-wildlife-thrive/"
+      },
+      {
+        "title": "EPA: Benefits of trees and vegetation",
+        "url": "https://www.epa.gov/heatislands/benefits-trees-and-vegetation"
+      },
+      {
+        "title": "Georgia Interfaith Power and Light: ReWilding program",
+        "url": "https://gipl.org/rewilding"
+      }
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "composting",
+    "status": "verified",
+    "title": "Composting",
+    "summary": "Turning kitchen scraps and leaves into soil, with or without a yard.",
+    "sources": [
+      {
+        "title": "EPA: Composting at home",
+        "url": "https://www.epa.gov/recycle/composting-home"
+      },
+      {
+        "title": "EPA: Methane from landfilled food waste",
+        "url": "https://epa.gov/land-research/quantifying-methane-emissions-landfilled-food-waste"
+      },
+      {
+        "title": "CompostNow: For your home",
+        "url": "https://www.compostnow.org/services/for-your-home"
+      },
+      {
+        "title": "CompostNow: Atlanta services",
+        "url": "https://www.compostnow.org/growth/compostnow-compost-services-atlanta"
+      },
+      {
+        "title": "CompostNow: City of Chamblee curbside service",
+        "url": "https://www.compostnow.org/community-programs/chamblee-compost-service"
+      }
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "recycling",
+    "status": "verified",
+    "title": "Recycling",
+    "summary": "What goes in the blue bin and where to take everything else. But start by minimizing waste wherever feasible.",
+    "sources": [
+      {
+        "title": "DeKalb County: Recycling program",
+        "url": "https://dekalbcountyga.gov/departments/public-works/solid-waste-management/recycling-program"
+      },
+      {
+        "title": "DeKalb County: Accepted items flyer",
+        "url": "https://dekalbcountyga.gov/sites/default/files/2026-07/Single-stream%20Recycling%20program%20%20%282%29.pdf"
+      },
+      {
+        "title": "City of Dunwoody: Sanitation and glass recycling",
+        "url": "https://www.dunwoodyga.gov/government/sanitation-dekalb-county"
+      },
+      {
+        "title": "CHaRM: Items accepted",
+        "url": "https://livethrive.org/charm/items-we-accept/"
+      },
+      {
+        "title": "Keep North Fulton Beautiful: What we do and don't accept",
+        "url": "https://keepnorthfultonbeautiful.org/what-we-do-%26-dont-accept"
+      },
+      {
+        "title": "Publix: Customer recycling",
+        "url": "https://csr.publix.com/customer-recycling/"
+      },
+      {
+        "title": "Home Depot: Recycling programs",
+        "url": "https://ecoactions.homedepot.com/blog/home-depot-recycling-programs/"
+      },
+      {
+        "title": "Staples: Recycling services",
+        "url": "https://www.staples.com/stores/recycling"
+      },
+      {
+        "title": "Canopy Thrift: What to donate",
+        "url": "https://ourcac.org/give-clothing-stuff/"
+      },
+      {
+        "title": "EPA: Plastics, material-specific data",
+        "url": "https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/plastics-material-specific-data"
+      },
+      {
+        "title": "EPA: Containers and packaging",
+        "url": "https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/containers-and-packaging-product-specific"
+      },
+      {
+        "title": "FDA: Microplastics and nanoplastics in foods",
+        "url": "https://www.fda.gov/food/environmental-contaminants-food/microplastics-and-nanoplastics-foods"
+      },
+      {
+        "title": "Ohio State Health: What to know about microplastics",
+        "url": "https://health.osu.edu/health/general-health/reducing-microplastics-better-health"
+      },
+      {
+        "title": "Georgia Interfaith Power & Light: Zero-Waste program",
+        "url": "https://gipl.org/zero-waste"
+      }
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "energy-efficiency",
+    "status": "verified",
+    "title": "Energy efficiency",
+    "summary": "Little things that save energy at home and on the road, and the bigger projects worth planning.",
+    "sources": [
+      {
+        "title": "U.S. Department of Energy: Why energy efficiency matters",
+        "url": "https://www.energy.gov/energysaver/why-energy-efficiency-matters"
+      },
+      {
+        "title": "Georgia Power: Energy efficiency tips",
+        "url": "https://www.georgiapower.com/residential/solutions/energy-efficiency-tips.html"
+      },
+      {
+        "title": "Rewiring America",
+        "url": "https://www.rewiringamerica.org/tools"
+      },
+      {
+        "title": "Drawdown Georgia: Buildings and materials",
+        "url": "https://www.drawdownga.org/solutions/buildings-materials/"
+      },
+      {
+        "title": "Georgia Interfaith Power & Light: Power-Wise program",
+        "url": "https://gipl.org/power-wise"
+      },
+      {
+        "title": "EPA: Transportation emissions",
+        "url": "https://www.epa.gov/greenvehicles/fast-facts-transportation-greenhouse-gas-emissions"
+      }
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "electric-vehicles",
+    "status": "verified",
+    "title": "Electric vehicles",
+    "summary": "Range, batteries, used cars and charging, before you switch to an EV.",
+    "sources": [
+      {
+        "title": "Inside Climate News: Range of 2027 models",
+        "url": "https://insideclimatenews.org/news/29102026/inside-clean-energy-ev-ranges/"
+      },
+      {
+        "title": "U.S. Department of Energy: Range of 2020 models",
+        "url": "https://www.energy.gov/node/4687144"
+      },
+      {
+        "title": "Geotab: EV battery health study",
+        "url": "https://www.geotab.com/blog/ev-battery-health/"
+      },
+      {
+        "title": "EPA: Electric vehicle myths",
+        "url": "https://www.epa.gov/greenvehicles/electric-vehicle-myths"
+      },
+      {
+        "title": "Cox Automotive: EV market, November 2026",
+        "url": "https://www.coxautoinc.com/insights/ev-market-monitor-november-2026/"
+      },
+      {
+        "title": "U.S. Department of Energy: Batteries and warranties",
+        "url": "https://afdc.energy.gov/vehicles/electric_consumers.html"
+      },
+      {
+        "title": "U.S. Department of Energy: Charging at home",
+        "url": "https://www.afdc.energy.gov/fuels/electricity-charging-home"
+      },
+      {
+        "title": "EPA: Charging basics (archived January 2025)",
+        "url": "https://19january2025snapshot.epa.gov/greenvehicles/plug-electric-vehicle-charging-basics"
+      },
+      {
+        "title": "Southern Alliance for Clean Energy: Georgia's EV market, 2026",
+        "url": "https://cleanenergy.org/wp-content/uploads/SACE-One-Pager-Georgia-2026.pdf"
+      },
+      {
+        "title": "ChargeHub: Dunwoody charging stations",
+        "url": "https://chargehub.com/en/countries/united-states/georgia/dunwoody.html"
+      }
+    ],
+    "lastChecked": "2026-12-27"
+  },
+  {
+    "id": "solar",
+    "status": "verified",
+    "title": "Solar & Batteries",
+    "summary": "Why solar and batteries cost less and do more than they used to, what's myth and what's fact, and how to start.",
+    "lastChecked": "2026-12-27",
+    "sources": [
+      {
+        "title": "Pew Research Center: Solar panel prices",
+        "url": "https://www.pewresearch.org/chart/sr_26-07-14_globalenergytrends_2/"
+      },
+      {
+        "title": "Berkeley Lab: Distributed solar, 2026 data update",
+        "url": "https://emp.lbl.gov/sites/default/files/2026-08/Distributed%20Solar%20&%20Storage-2026%20Data%20Update_FINAL.pdf"
+      },
+      {
+        "title": "Energy-Storage.News: Battery prices since 2010, from BloombergNEF",
+        "url": "https://www.energy-storage.news/battery-pack-prices-rise-for-only-second-time-on-record-as-bnef-reports-5-increase-in-2026/"
+      },
+      {
+        "title": "Our World in Data: Battery prices and storage capacity",
+        "url": "https://ourworldindata.org/battery-price-decline"
+      },
+      {
+        "title": "Climate Central: Weather-related power outages",
+        "url": "https://www.climatecentral.org/report/weather-related-power-outages-rising"
+      },
+      {
+        "title": "pv magazine: Qcells makes solar cells in Cartersville",
+        "url": "https://pv-magazine-usa.com/2026/06/09/qcells-begins-production-of-solar-cells-in-cartersville-georgia/"
+      },
+      {
+        "title": "Solar Power World: Georgia church resilience hub",
+        "url": "https://www.solarpowerworldonline.com/2026/04/georgia-church-adds-solar-storage-and-ev-chargers-to-campus-to-act-as-communitys-resilience-hub/"
+      },
+      {
+        "title": "Georgia Interfaith Power & Light: Solar program",
+        "url": "https://gipl.org/solar"
+      },
+      {
+        "title": "U.S. Department of Energy: Hail and solar panels",
+        "url": "https://www.energy.gov/cmei/femp/hail-damage-mitigation-pv-systems"
+      },
+      {
+        "title": "VPS and Kia Georgia: Solar canopy completed",
+        "url": "https://www.manilatimes.net/2026/04/23/tmt-newswire/globenewswire/vps-and-kia-georgia-complete-landmark-automotive-hail-protection-and-solar-canopy-project/2327305"
+      },
+      {
+        "title": "EPA: What solar panels are made of and how they're recycled",
+        "url": "https://www.epa.gov/hw/solar-panel-recycling"
+      },
+      {
+        "title": "RatedPower: Metals used in solar panels",
+        "url": "https://ratedpower.com/blog/rare-metals-photovoltaic/"
+      },
+      {
+        "title": "Green Stocks Research: Silver use, citing the International Energy Agency",
+        "url": "https://greenstocksresearch.com/solar-panels-silver-intensity/"
+      },
+      {
+        "title": "Hanwha Qcells: EcoRecycle launch",
+        "url": "https://www.hanwha.com/newsroom/news/press-releases/hanwha-qcells-expands-us-manufacturing-operations-with-launch-of-solar-recycling-business-ecorecycle.do"
+      },
+      {
+        "title": "Georgia Power: Rooftop solar questions",
+        "url": "https://www.georgiapower.com/residential/solutions/solar/rooftop-installations/faqs.html"
+      },
+      {
+        "title": "Georgia Consumer Protection Division: Solar power for your home",
+        "url": "https://consumer.georgia.gov/node/4176"
+      },
+      {
+        "title": "U.S. Department of Energy: Steps to going solar",
+        "url": "https://www.energy.gov/cmei/systems/articles/walk-me-through-it-step-step-guide-consumers-going-solar"
+      },
+      {
+        "title": "House Bill 57, as passed in 2015",
+        "url": "https://legiscan.com/GA/text/HB57/id/1191571/Georgia-2015-HB57-Enrolled.pdf"
+      }
+    ]
+  }
+]

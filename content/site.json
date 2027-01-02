@@ -1,0 +1,38 @@
+{
+  "name": "Dunwoody Green Guide",
+  "tagline": "Local ways to live lighter in Dunwoody, Georgia",
+  "launched": false,
+  "contact": {
+    "name": "Anne",
+    "fullName": "Anne Hicks",
+    "role": "Sustainability Advocate",
+    "email": "dunwoodygreenguide@gmail.com",
+    "social": {
+      "LinkedIn": "https://www.linkedin.com/in/anne-hicks-9bbb669/",
+      "Facebook": "https://www.facebook.com/anne.h.hicks.7",
+      "Instagram": "https://www.instagram.com/annehicks3810/"
+    }
+  },
+  "cities": {
+    "Dunwoody": [
+      "Dunwoody"
+    ],
+    "Nearby": [
+      "Atlanta",
+      "Sandy Springs",
+      "Brookhaven",
+      "Chamblee",
+      "Doraville",
+      "Peachtree Corners",
+      "Decatur",
+      "Avondale Estates"
+    ],
+    "Elsewhere": [
+      "Lithonia",
+      "Athens",
+      "Tiger",
+      "Georgia",
+      "Online"
+    ]
+  }
+}
