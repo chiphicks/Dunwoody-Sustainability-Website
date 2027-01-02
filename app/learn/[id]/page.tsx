@@ -84,7 +84,7 @@ export default async function GuidePage({ params }: PageProps<"/learn/[id]">) {
             </section>
           )}
           {guide.sources && (
-            <section>
+            <section className="sources">
               <h2>Sources</h2>
               <ul>
                 {guide.sources.map((source) => (

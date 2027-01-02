@@ -505,6 +505,10 @@ article.prose > :first-child { margin-top: 0; }
 .prose th, .prose td { padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; overflow-wrap: break-word; }
 .prose li { max-width: 62ch; margin-bottom: 0.4rem; }
 
+/* The list of websites at the end of a Learn article, smaller than the article itself */
+.prose .sources { font-size: 0.875rem; }
+.prose .sources h2 { font-size: 1.15rem; }
+
 /* The blue cart box, to the right of the list of what goes in it, or above it on a small screen */
 article.prose > .cart-tip { max-width: none; }
 .cart-tip { display: flex; align-items: center; gap: 1.5rem; margin: 1rem 0; padding: 1.25rem 1.5rem; background: #dff0e3; border-radius: 10px; }
