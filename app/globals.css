@@ -355,7 +355,9 @@ ul { padding-left: 1.2rem; }
 @media (max-width: 60rem) { .local-news { grid-template-columns: minmax(0, 1fr); } }
 .topic { margin-top: 1.75rem; }
 .topic-head { display: flex; align-items: center; gap: 1.25rem; }
-.topic-head h3 { margin: 0; font-size: 1.3rem; }
+.topic-head h3, .topic > h3 { margin: 0; font-size: 1.3rem; }
+#local h2 + .topic { margin-top: 1rem; }
+.topic > h3 + p { margin-top: 0.35rem; }
 .topic-head .section-art { height: 4.25rem; margin: 0; }
 /* White paper wouldn't show on the white page */
 .topic-head .cal-page { fill: #dde8e2; }

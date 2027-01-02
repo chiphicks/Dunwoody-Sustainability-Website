@@ -14,7 +14,8 @@ export function LinkCards({ links }: { links: PageLink[] }) {
   );
 }
 
-function LinkCard({ link }: { link: PageLink }) {
+/** One card. Use "h4" under a smaller header. */
+export function LinkCard({ link, headingLevel: Heading = "h3" }: { link: PageLink; headingLevel?: "h3" | "h4" }) {
   const { id, status, title, summary, url, links, logo, facebook, instagram, linkedin } = link;
   return (
     <li id={id} className={status === "placeholder" ? "item is-placeholder" : "item"}>
@@ -22,7 +23,7 @@ function LinkCard({ link }: { link: PageLink }) {
       <div className="wrap-logo">
         {/* First, so the title and text wrap around it */}
         {logo && <Image className="item-logo" src={`/logos/${logo}`} alt="" width={132} height={72} />}
-        <h3>{url ? <ContentLink href={url}>{title}</ContentLink> : title}</h3>
+        <Heading>{url ? <ContentLink href={url}>{title}</ContentLink> : title}</Heading>
         <p>
           <LinkedText text={summary} links={links} />
         </p>

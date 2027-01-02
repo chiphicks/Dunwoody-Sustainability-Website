@@ -8,7 +8,7 @@ import { Nav, type NavPage } from "@/components/nav";
 import { SearchIcon } from "@/components/search";
 import { VisitorCounter } from "@/components/visitor-counter";
 import { allGuides, site } from "@/lib/content";
-import { BUSINESS_SECTIONS, OFFICES_SECTION, POLICY_SECTIONS, type Section } from "@/lib/sections";
+import { BUSINESS_SECTIONS, POLICY_SECTIONS, type Section } from "@/lib/sections";
 import logo from "./icon.svg";
 import "./globals.css";
 
@@ -27,7 +27,7 @@ const PAGES: NavPage[] = [
   {
     href: "/policy-and-grants",
     label: "Policy & Grants",
-    menu: sectionLinks("/policy-and-grants", [...POLICY_SECTIONS, OFFICES_SECTION]),
+    menu: sectionLinks("/policy-and-grants", POLICY_SECTIONS),
   },
   { href: "/news-and-stories", label: "News & Stories" },
   { href: "/gallery", label: "Gallery" },

@@ -81,6 +81,7 @@ export function Item({
   title,
   href,
   placeholder,
+  headingLevel: Heading = "h3",
   label,
   badge,
   logo,
@@ -93,6 +94,8 @@ export function Item({
   /** Turns the title into a link. */
   href?: string;
   placeholder: boolean;
+  /** "h4" for an item under a smaller header. */
+  headingLevel?: "h3" | "h4";
   label?: string;
   badge?: ReactNode;
   /** A file in public/logos. The title already names the group, so it has no alt text. */
@@ -106,7 +109,7 @@ export function Item({
   const art = logo && <Image className="item-logo" src={`/logos/${logo}`} alt="" width={132} height={72} />;
   const heading = (
     <div>
-      <h3>{href ? <ContentLink href={href}>{title}</ContentLink> : title}</h3>
+      <Heading>{href ? <ContentLink href={href}>{title}</ContentLink> : title}</Heading>
       {label && <p className="label">{label}</p>}
     </div>
   );

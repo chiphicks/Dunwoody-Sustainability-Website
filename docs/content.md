@@ -24,7 +24,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 | `programs.json` | `level`, `kind`, `state`, `appliesTo` | `deadline`, `links` |
 | `shops.json` | `category`, `city`, `address`, `website` | `address` for solar, lawn care and pickup services, which come to you; `links`, `logo`, `bCorpUrl`, `facebook`, `instagram` |
 | `groups.json` | `signUpUrl` | `city` (leave it out when the title already says it), `links`, `logo`, `facebook`, `instagram` |
-| `links.json` | `page`, `url`, `lastChecked` (no `sourceUrl`) | `links`, `logo`, `facebook`, `instagram`, `linkedin`, `x`, `youtube` |
+| `links.json` | `page`, `url`, `lastChecked` (no `sourceUrl`) | `dekalb`, `links`, `logo`, `facebook`, `instagram`, `linkedin`, `x`, `youtube` |
 | `articles.json` | `publication`, `published`, `region`, `url`, `lastChecked` (no `sourceUrl`) | `topic` (required outside Dunwoody), `column` |
 | `gallery.json` | `file`, `alt`, `permission` | `title`, `links`, `credit`, `featured` |
 | `guides.json` | `sources` (a list of `title` and `url`), `lastChecked` | |
@@ -38,7 +38,7 @@ A placeholder's title starts with "Placeholder", except for guides. It has no da
 - **`category`**: food and beverage (includes grocery stores and farmers markets), lawn care (includes regenerative landscaping), native plant nurseries, pickup services (compost and recycling picked up at home), refillery, secondhand or solar for businesses.
 - **Farmers markets**: give the days, hours and season in the summary, and update the season dates when the market posts new ones.
 - **`address`** for a business: the street address only, with no suite or unit number. The page shows it before the city.
-- **`page`**: where a link from `links.json` appears. Use a guide's id for "Who else to follow" in that article, `learn` for the main Learn page, `policy-and-grants` for "Local government support" on that page, or `news-and-stories` for the AHA Connection part of the box there.
+- **`page`**: where a link from `links.json` appears. Use a guide's id for "Who else to follow" in that article, `learn` for the main Learn page, `policy-and-grants` for "Local programs, plans and support" on that page (add `"dekalb": true` for a DeKalb County link, which puts it under "Dunwoody and DeKalb" instead of "Other nearby cities"), or `news-and-stories` for the AHA Connection part of the box there.
 - **`articles.json`** is the News & Stories page. Copy the headline exactly as `title`, and write `summary` in your own words. Never paste text or photos from the article. **`published`** is the date on the article, as `YYYY-MM-DD`. The page puts the newest first.
 - **`region`**: dunwoody, or atlanta-and-beyond for everywhere else.
 - **`topic`**: the Learn article an `atlanta-and-beyond` story goes with: native-plants (includes trees), composting, recycling, energy-efficiency, electric-vehicles or solar (includes batteries). A topic with no stories doesn't show. Each topic has a small drawing beside its name, set in `components/guide-art.tsx`.

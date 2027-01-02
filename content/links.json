@@ -149,6 +149,7 @@
     "title": "DeKalb County Office of Resilience",
     "summary": "The county office for energy efficiency, water conservation, waste, tree canopy and community resilience.",
     "page": "policy-and-grants",
+    "dekalb": true,
     "url": "https://dekalbcountyga.gov/government/chief-executive-officer/executive-cabinet/office-of-resilience",
     "lastChecked": "2026-12-27"
   },
@@ -158,6 +159,7 @@
     "title": "Resilient DeKalb",
     "summary": "DeKalb County's 2040 resilience plan and progress tracker, with a goal of net zero county operations by 2040.",
     "page": "policy-and-grants",
+    "dekalb": true,
     "url": "https://redkb2040.com/",
     "lastChecked": "2026-12-27"
   },
